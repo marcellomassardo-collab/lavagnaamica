@@ -35,8 +35,31 @@
   .ricorda { margin: 14px 0 0; font-size: 1.08em; }
   .fonti { text-align: center; color: #888; font-size: 0.58em; margin: 14px 0 0; }
   .piede { text-align: center; color: #4E5866; font-size: 0.7em; }
+  .m-titolo { background: #1F3A5F; color: #fff; font-weight: 800; text-align: center; border-radius: 16px; padding: 14px; font-size: 1.15em; }
+  .mappa-c { list-style: none; margin: 0; padding: 0; }
+  .mappa-c > li { display: grid; grid-template-columns: 17% 27% 11% 1fr; align-items: center; position: relative; padding-top: 44px; }
+  .mappa-c > li::before { content: "↓"; position: absolute; top: 0; left: 30.5%; transform: translateX(-50%); font-size: 1.6em; line-height: 44px; color: #444; font-weight: 700; }
+  .mappa-c > li + li::after { content: "POI"; position: absolute; top: 0; left: calc(30.5% + 22px); line-height: 44px; font-style: italic; color: #555; font-size: 0.7em; }
+  .m-img { padding-right: 12px; }
+  .m-img img, .m-img svg { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 4px solid var(--c); border-radius: 14px; background: #fff; }
+  .m-nodo { background: var(--bg); border: 4px solid var(--c); border-radius: 16px; color: var(--c); text-align: center; padding: 12px 8px; }
+  .m-nodo strong { display: block; font-size: 1.02em; line-height: 1.2; }
+  .m-nodo span { display: block; font-size: 0.62em; font-weight: 700; margin-top: 8px; }
+  .m-lega { text-align: center; font-style: italic; color: #555; font-size: 0.68em; line-height: 1.2; }
+  .m-lega::after { content: ""; display: block; height: 3px; background: #444; margin: 4px 8px 0 4px; position: relative; }
+  .m-det { list-style: none; margin: 0; padding: 10px 12px; border: 4px solid var(--c); border-radius: 16px; text-align: center; font-size: 0.72em; }
+  .m-det li + li { margin-top: 4px; }
+  .m-fine { margin-top: 44px; position: relative; border: 4px solid #555; background: #F0F2F5; border-radius: 16px; text-align: center; font-weight: 800; padding: 14px; font-size: 0.95em; }
+  .m-fine::before { content: "↓"; position: absolute; top: -44px; left: 30.5%; transform: translateX(-50%); font-size: 1.6em; line-height: 40px; color: #444; }
+  @media (max-width: 620px) {
+    .mappa-c > li { grid-template-columns: 34% 1fr; row-gap: 6px; }
+    .mappa-c > li::before, .m-fine::before { left: 50%; }
+    .mappa-c > li + li::after { left: calc(50% + 22px); }
+    .m-lega { grid-column: 1 / -1; } .m-lega::after { display: none; }
+    .m-det { grid-column: 1 / -1; }
+  }
   @media (max-width: 620px) { .punto { grid-template-columns: 1fr; } }
-  @media print { body { background: #fff; } .barra, .piede { display: none; } .foglio { box-shadow: none; padding: 0; break-after: page; } }
+  @media print { body { background: #fff; } .barra, .piede { display: none; } .foglio { box-shadow: none; padding: 0; break-after: page; } .mappa-c > li { break-inside: avoid; } }
 </style>
 </head>
 <body>
@@ -78,7 +101,58 @@
 
   <section class="foglio mappa">
     <h3>MAPPA CONCETTUALE</h3>
-    <p class="grande"><img src="mappa-concettuale.png" alt="MAPPA CONCETTUALE" loading="lazy"></p>
+    <div class="m-titolo">LA NASCITA DELLA VITA SULLA TERRA</div>
+    <ol class="mappa-c">
+      <li style="--c:#D32F2F;--bg:#FFE3E3">
+        <div class="m-img"><img src="terra-primitiva.jpg" alt=""></div>
+        <div class="m-nodo"><strong>LA TERRA PRIMITIVA</strong><span>4,5 MILIARDI DI ANNI FA</span></div>
+        <div class="m-lega">ERA</div>
+        <ul class="m-det"><li>COPERTA DI MAGMA (ROCCIA FUSA)</li><li>COLPITA DA METEORITI</li><li>UN GRANDE IMPATTO FORMA LA LUNA</li></ul>
+      </li>
+      <li style="--c:#1976D2;--bg:#D6EBFF">
+        <div class="m-img"><img src="vulcano-oceano.jpg" alt=""></div>
+        <div class="m-nodo"><strong>ATMOSFERA E OCEANI</strong><span>4 MILIARDI DI ANNI FA</span></div>
+        <div class="m-lega">COME?</div>
+        <ul class="m-det"><li>I VULCANI LIBERANO GAS E VAPORE (NIENTE OSSIGENO)</li><li>LA TERRA SI RAFFREDDA: SI FORMA LA CROSTA</li><li>IL VAPORE SI CONDENSA, PIOVE: NASCONO GLI OCEANI</li></ul>
+      </li>
+      <li style="--c:#E67E00;--bg:#FFF0C2">
+        <div class="m-img"><img src="prima-cellula.jpg" alt=""></div>
+        <div class="m-nodo"><strong>LA PRIMA CELLULA</strong><span>NEGLI OCEANI</span></div>
+        <div class="m-lega">COME?</div>
+        <ul class="m-det"><li>FULMINI E VULCANI DANNO ENERGIA</li><li>SI FORMANO I MATTONI DELLA VITA (MOLECOLE)</li><li>UNA MEMBRANA LI RACCHIUDE</li><li>GLI SCIENZIATI LO STANNO ANCORA STUDIANDO</li></ul>
+      </li>
+      <li style="--c:#2E8B3D;--bg:#D9F7DC">
+        <div class="m-img"><img src="unicellulare.jpg" alt=""></div>
+        <div class="m-nodo"><strong>UNICELLULARI</strong><span>3,5 MILIARDI DI ANNI FA</span></div>
+        <div class="m-lega">SONO</div>
+        <ul class="m-det"><li>FATTI DI UNA SOLA CELLULA</li><li>SI VEDONO SOLO AL MICROSCOPIO</li><li>TRA LORO CI SONO I CIANOBATTERI</li></ul>
+      </li>
+      <li style="--c:#0E9F8A;--bg:#D5F5EF">
+        <div class="m-img"><svg viewBox="0 0 160 120" role="img" aria-label="BOLLE DI OSSIGENO CHE SALGONO DAL MARE"><rect width="160" height="120" fill="#DFF3FB"/><path d="M0 62q20-10 40 0t40 0 40 0 40 0v58H0z" fill="#3E9BD3"/><g fill="#fff" stroke="#0E9F8A" stroke-width="3"><circle cx="38" cy="92" r="9"/><circle cx="62" cy="74" r="7"/><circle cx="90" cy="96" r="8"/><circle cx="112" cy="70" r="10"/><circle cx="80" cy="40" r="12"/><circle cx="124" cy="30" r="8"/><circle cx="44" cy="28" r="9"/></g><text x="80" y="45" font-size="11" font-weight="700" text-anchor="middle" fill="#0B7F6E" font-family="Arial,sans-serif">O₂</text></svg></div>
+        <div class="m-nodo"><strong>L&#x27;OSSIGENO NELL&#x27;ARIA</strong><span>2,4 MILIARDI DI ANNI FA</span></div>
+        <div class="m-lega">GRAZIE A</div>
+        <ul class="m-det"><li>I CIANOBATTERI FANNO LA FOTOSINTESI</li><li>PRODUCONO OSSIGENO</li><li>L&#x27;OSSIGENO ENTRA NELL&#x27;ARIA</li></ul>
+      </li>
+      <li style="--c:#6A3FD8;--bg:#E6DEFF">
+        <div class="m-img"><img src="vita-nel-mare.jpg" alt=""></div>
+        <div class="m-nodo"><strong>PLURICELLULARI</strong><span>600 MILIONI DI ANNI FA</span></div>
+        <div class="m-lega">SONO</div>
+        <ul class="m-det"><li>FATTI DI TANTE CELLULE</li><li>VIVONO NEL MARE</li><li>540 MILIONI DI ANNI FA: TANTI ANIMALI MARINI</li></ul>
+      </li>
+      <li style="--c:#A0612B;--bg:#F6E6D3">
+        <div class="m-img"><svg viewBox="0 0 160 120" role="img" aria-label="UNA PIANTA SULLA TERRAFERMA VICINO AL MARE"><rect width="160" height="120" fill="#E6F4FB"/><circle cx="130" cy="24" r="13" fill="#F6C544"/><path d="M0 78q20-8 40 0t40 0v42H0z" fill="#3E9BD3"/><path d="M62 120q8-52 98-48v48z" fill="#B98A52"/><g stroke="#2E8B3D" stroke-width="5" fill="none" stroke-linecap="round"><path d="M116 84V46"/><path d="M116 66q-16-2-20-16"/><path d="M116 58q16-2 20-16"/><path d="M116 76q-12 0-16-8"/></g><path d="M84 96q8-8 18-2l8-5-2 9q-8 8-24-2z" fill="#D9782D"/></svg></div>
+        <div class="m-nodo"><strong>DAL MARE ALLA TERRAFERMA</strong><span>DA 470 MILIONI DI ANNI FA</span></div>
+        <div class="m-lega">CHI?</div>
+        <ul class="m-det"><li>470 MILIONI DI ANNI FA: LE PIANTE</li><li>375 MILIONI DI ANNI FA: I VERTEBRATI</li><li>230 MILIONI DI ANNI FA: I DINOSAURI</li></ul>
+      </li>
+      <li style="--c:#E0531A;--bg:#FFE4D6">
+        <div class="m-img"><img src="primate.jpg" alt=""></div>
+        <div class="m-nodo"><strong>PRIMATI ED ESSERE UMANO</strong><span>GLI ULTIMI 60 MILIONI DI ANNI</span></div>
+        <div class="m-lega">QUANDO?</div>
+        <ul class="m-det"><li>60 MILIONI DI ANNI FA: I PRIMATI</li><li>300.000 ANNI FA: L&#x27;ESSERE UMANO</li></ul>
+      </li>
+    </ol>
+    <div class="m-fine">L'EVOLUZIONE: DA UNA CELLULA A TUTTI GLI ESSERI VIVENTI DI OGGI</div>
   </section>
 
   <p class="piede"><a href="../../">Lavagna Amica</a> · <a href="crediti.html">Crediti delle immagini</a></p>
