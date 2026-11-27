@@ -36,13 +36,14 @@
   .fonti { text-align: center; color: #888; font-size: 0.58em; margin: 14px 0 0; }
   .piede { text-align: center; color: #4E5866; font-size: 0.7em; }
   .m-titolo { background: #1F3A5F; color: #fff; font-weight: 800; text-align: center; border-radius: 16px; padding: 14px; font-size: 1.15em; }
-  .mappa-c { list-style: none; margin: 0; padding: 0; }
+  .mappa-c { list-style: none; margin: 0; padding: 0; counter-reset: tappa; }
   .mappa-c > li { display: grid; grid-template-columns: 17% 27% 11% 1fr; align-items: center; position: relative; padding-top: 44px; }
   .mappa-c > li::before { content: "↓"; position: absolute; top: 0; left: 30.5%; transform: translateX(-50%); font-size: 1.6em; line-height: 44px; color: #444; font-weight: 700; }
-  .mappa-c > li + li::after { content: "POI"; position: absolute; top: 0; left: calc(30.5% + 22px); line-height: 44px; font-style: italic; color: #555; font-size: 0.7em; }
+  .mappa-c > li::after { content: attr(data-p); position: absolute; top: 0; left: calc(30.5% + 22px); line-height: 44px; font-weight: 800; color: #1F3A5F; font-size: 0.8em; }
   .m-img { padding-right: 12px; }
   .m-img img, .m-img svg { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 4px solid var(--c); border-radius: 14px; background: #fff; }
-  .m-nodo { background: var(--bg); border: 4px solid var(--c); border-radius: 16px; color: var(--c); text-align: center; padding: 12px 8px; }
+  .m-nodo { background: var(--bg); border: 4px solid var(--c); border-radius: 16px; color: var(--c); text-align: center; padding: 12px 8px; position: relative; counter-increment: tappa; }
+  .m-nodo::before { content: counter(tappa); position: absolute; top: -16px; left: -16px; width: 34px; height: 34px; line-height: 34px; border-radius: 50%; background: var(--c); color: #fff; font-weight: 800; font-size: 0.9em; }
   .m-nodo strong { display: block; font-size: 1.02em; line-height: 1.2; }
   .m-nodo span { display: block; font-size: 0.62em; font-weight: 700; margin-top: 8px; }
   .m-lega { text-align: center; font-style: italic; color: #555; font-size: 0.68em; line-height: 1.2; }
@@ -54,7 +55,7 @@
   @media (max-width: 620px) {
     .mappa-c > li { grid-template-columns: 34% 1fr; row-gap: 6px; }
     .mappa-c > li::before, .m-fine::before { left: 50%; }
-    .mappa-c > li + li::after { left: calc(50% + 22px); }
+    .mappa-c > li::after { left: calc(50% + 22px); }
     .m-lega { grid-column: 1 / -1; } .m-lega::after { display: none; }
     .m-det { grid-column: 1 / -1; }
   }
@@ -103,41 +104,41 @@
     <h3>MAPPA CONCETTUALE</h3>
     <div class="m-titolo">LA NASCITA DELLA VITA SULLA TERRA</div>
     <ol class="mappa-c">
-      <li style="--c:#D32F2F;--bg:#FFE3E3">
+      <li data-p="ALL&#x27;INIZIO" style="--c:#D32F2F;--bg:#FFE3E3">
         <div class="m-img"><img src="terra-primitiva.jpg" alt=""></div>
         <div class="m-nodo"><strong>LA TERRA PRIMITIVA</strong></div>
         <div class="m-lega">ERA</div>
         <ul class="m-det"><li>COPERTA DI MAGMA (ROCCIA FUSA)</li><li>COLPITA DA METEORITI</li><li>UN GRANDE IMPATTO FORMA LA LUNA</li></ul>
       </li>
-      <li style="--c:#1976D2;--bg:#D6EBFF">
+      <li data-p="POI" style="--c:#1976D2;--bg:#D6EBFF">
         <div class="m-img"><img src="vulcano-oceano.jpg" alt=""></div>
         <div class="m-nodo"><strong>ATMOSFERA E OCEANI</strong></div>
         <div class="m-lega">COME?</div>
-        <ul class="m-det"><li>I VULCANI LIBERANO GAS E VAPORE (NIENTE OSSIGENO)</li><li>LA TERRA SI RAFFREDDA: SI FORMA LA CROSTA</li><li>IL VAPORE SI CONDENSA, PIOVE: NASCONO GLI OCEANI</li></ul>
+        <ul class="m-det"><li><b>ATMOSFERA = I GAS CHE AVVOLGONO LA TERRA</b></li><li>I VULCANI LIBERANO GAS E VAPORE (NIENTE OSSIGENO)</li><li>LA TERRA SI RAFFREDDA: SI FORMA LA CROSTA</li><li>IL VAPORE SI CONDENSA, PIOVE: NASCONO GLI OCEANI</li></ul>
       </li>
-      <li style="--c:#E67E00;--bg:#FFF0C2">
+      <li data-p="POI" style="--c:#E67E00;--bg:#FFF0C2">
         <div class="m-img"><img src="prima-cellula.jpg" alt=""></div>
         <div class="m-nodo"><strong>LA PRIMA CELLULA</strong><span>NEGLI OCEANI</span></div>
         <div class="m-lega">È FATTA DI</div>
         <ul class="m-det"><li>MATTONI DELLA VITA (MOLECOLE)</li><li>UNA MEMBRANA CHE LI RACCHIUDE</li></ul>
       </li>
-      <li style="--c:#2E8B3D;--bg:#D9F7DC">
+      <li data-p="POI" style="--c:#2E8B3D;--bg:#D9F7DC">
         <div class="m-img"><img src="unicellulare.jpg" alt=""></div>
         <div class="m-nodo"><strong>UNICELLULARI</strong></div>
         <div class="m-lega">SONO</div>
         <ul class="m-det"><li>FATTI DI UNA SOLA CELLULA</li><li>I CIANOBATTERI FANNO LA FOTOSINTESI</li><li>PRODUCONO OSSIGENO</li></ul>
       </li>
-      <li style="--c:#6A3FD8;--bg:#E6DEFF">
+      <li data-p="POI" style="--c:#6A3FD8;--bg:#E6DEFF">
         <div class="m-img"><img src="vita-nel-mare.jpg" alt=""></div>
         <div class="m-nodo"><strong>PLURICELLULARI</strong></div>
         <div class="m-lega">SONO</div>
         <ul class="m-det"><li>FATTI DI TANTE CELLULE</li><li>VIVONO NEL MARE</li></ul>
       </li>
-      <li style="--c:#E0531A;--bg:#FFE4D6">
+      <li data-p="INFINE" style="--c:#E0531A;--bg:#FFE4D6">
         <div class="m-img"><img src="primate.jpg" alt=""></div>
         <div class="m-nodo"><strong>DAL MARE ALLA TERRAFERMA</strong><span>FINO ALL&#x27;ESSERE UMANO</span></div>
         <div class="m-lega">CHI?</div>
-        <ul class="m-det"><li>PIANTE E ANIMALI ESCONO DAL MARE</li><li>COMPAIONO I PRIMATI</li><li>POI L&#x27;ESSERE UMANO</li></ul>
+        <ul class="m-det"><li>PIANTE E ANIMALI ESCONO DAL MARE</li><li>CON LE PIANTE L&#x27;ARIA DIVENTA RESPIRABILE</li><li>COMPAIONO I PRIMATI</li><li>POI L&#x27;ESSERE UMANO</li></ul>
       </li>
     </ol>
     <div class="m-fine">L'EVOLUZIONE: DA UNA CELLULA A TUTTI GLI ESSERI VIVENTI DI OGGI</div>
