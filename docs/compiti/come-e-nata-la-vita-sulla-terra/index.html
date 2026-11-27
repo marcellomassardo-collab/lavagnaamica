@@ -59,8 +59,12 @@
     .m-lega { grid-column: 1 / -1; } .m-lega::after { display: none; }
     .m-det { grid-column: 1 / -1; }
   }
+  main img, .mappa img { cursor: zoom-in; }
+  .grande-vista { position: fixed; inset: 0; z-index: 10; background: rgba(0,0,0,.88); display: flex; align-items: center; justify-content: center; padding: 12px; cursor: zoom-out; border: 0; width: 100%; }
+  .grande-vista img { max-width: 100%; max-height: 100%; border-radius: 8px; background: #fff; cursor: zoom-out; }
+  .grande-vista[hidden] { display: none; }
   @media (max-width: 620px) { .punto { grid-template-columns: 1fr; } }
-  @media print { body { background: #fff; } .barra, .piede { display: none; } .foglio { box-shadow: none; padding: 0; break-after: page; } .mappa-c > li { break-inside: avoid; } }
+  @media print { body { background: #fff; } .barra, .piede, .grande-vista { display: none; } .foglio { box-shadow: none; padding: 0; break-after: page; } .mappa-c > li { break-inside: avoid; } }
 </style>
 </head>
 <body>
@@ -146,5 +150,20 @@
 
   <p class="piede"><a href="../../">Lavagna Amica</a> · <a href="crediti.html">Crediti delle immagini</a></p>
 </div>
+<button class="grande-vista" id="vista" hidden aria-label="CHIUDI L'IMMAGINE"><img alt=""></button>
+<script>
+(function () {
+  var vista = document.getElementById("vista"), grande = vista.querySelector("img");
+  document.querySelectorAll(".foglio img").forEach(function (img) {
+    img.tabIndex = 0;
+    img.setAttribute("role", "button");
+    function apri() { grande.src = img.currentSrc || img.src; grande.alt = img.alt; vista.hidden = false; vista.focus(); }
+    img.addEventListener("click", apri);
+    img.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); apri(); } });
+  });
+  vista.addEventListener("click", function () { vista.hidden = true; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") vista.hidden = true; });
+})();
+</script>
 </body>
 </html>
