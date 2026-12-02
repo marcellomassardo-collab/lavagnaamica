@@ -190,6 +190,59 @@ async function vistaMateria(m) {
   if (ultimo) ultimo.scrollIntoView({ block: "center" });
 }
 
+// La mini ricerca: per nome e per parole chiave (materia, consegna, gioco e le parole dentro l'esercizio).
+// Senza accenti e senza maiuscole; tutte le parole scritte devono esserci. Prima chi le ha nel titolo.
+const piano = t => String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const indici = new WeakMap();
+function indiceDi(es) {
+  if (indici.has(es)) return indici.get(es);
+  const parole = [];
+  const raccogli = v => {
+    if (parole.length > 400) return;
+    if (typeof v === "string") parole.push(v);
+    else if (Array.isArray(v)) v.forEach(raccogli);
+    else if (v && typeof v === "object") Object.values(v).forEach(raccogli);
+  };
+  raccogli(es.dati);
+  const i = { titolo: piano(es.titolo), intorno: piano([materiaDi(es), es.consegna, GIOCHI[es.gioco] && GIOCHI[es.gioco].nome, TIPI[es.tipo] && TIPI[es.tipo].nome].join(" ")),
+    dentro: piano(parole.join(" ")) };
+  indici.set(es, i);
+  return i;
+}
+function cerca(testo, esempi) {
+  // le parole lunghe si cercano senza l'ultima vocale: «animali» trova anche «animale» e «animals»
+  const chiavi = piano(testo).split(/\s+/).filter(Boolean).map(c => (c.length >= 5 ? c.replace(/[aeiou]$/, "") : c));
+  if (!chiavi.length) return [];
+  const tutti = esempi.map(e => ({ e, o: "es" })).concat(elencoMiei().map(e => ({ e, o: "mio" })));
+  return tutti.map(x => {
+    const i = indiceDi(x.e);
+    let punti = 0;
+    for (const c of chiavi) {
+      if (i.titolo.includes(c)) punti += 10;
+      else if (i.intorno.includes(c)) punti += 4;
+      else if (i.dentro.includes(c)) punti += 1;
+      else return null;
+    }
+    return Object.assign(x, { punti });
+  }).filter(Boolean).sort((a, b) => b.punti - a.punti);
+}
+function miniRicerca(esempi) {
+  const campo = el("input", { type: "search", class: "cerca-campo", placeholder: "🔎 Cerca un esercizio: nome o parole chiave (es. tabellina 7, fossile, inglese animali)",
+    "aria-label": "Cerca un esercizio per nome o parole chiave", autocomplete: "off" });
+  const esito = el("div", { class: "cerca-esito", "aria-live": "polite" });
+  let attesa = null;
+  const mostra = () => {
+    const trovati = cerca(campo.value, esempi);
+    if (!campo.value.trim()) return esito.replaceChildren();
+    esito.replaceChildren(
+      el("p", { class: "tenue", text: trovati.length ? trovati.length + (trovati.length === 1 ? " esercizio trovato" : " esercizi trovati") + (trovati.length > 30 ? ": ecco i primi 30" : "") : "Nessun esercizio trovato: prova con un'altra parola." }),
+      trovati.length ? el("ul", { class: "schede" }, trovati.slice(0, 30).map(x => schedaEsercizio(x.e, x.o))) : null);
+  };
+  campo.addEventListener("input", () => { clearTimeout(attesa); attesa = setTimeout(mostra, 150); });
+  campo.addEventListener("keydown", e => { if (e.key === "Escape") { campo.value = ""; mostra(); } });
+  return el("section", { class: "cerca" }, campo, esito);
+}
+
 // gli esercizi da rivedere oggi: gli esempi e i miei (quelli del catalogo no, possono cambiare)
 function sezioneRipasso(esempi) {
   const schede = daRipassare().map(k => {
@@ -226,6 +279,7 @@ async function casa() {
         el("a", { class: "pulsante secondario", href: "#/strumenti", text: "🧰 Strumenti per la LIM" }),
         el("button", { type: "button", class: "pulsante secondario", text: "📂 Apri un file", on: { click: () => file.click() } }),
         file)),
+    miniRicerca(esempi),
     sezioneRipasso(esempi),
     el("section", {},
       el("h2", { text: "Esercizi pronti" }),
