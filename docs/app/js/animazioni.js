@@ -3095,7 +3095,81 @@ const EQUIVALENZE = {
   }
 };
 
-const SPIEGAZIONI = { "stati-materia": STATI, cambio: CAMBIO, "salti-numeri": SALTI_NUMERI, raddoppi: RADDOPPI, "per-10": PER_DIECI, "divisione-pezzi": DIVISIONE_PEZZI, misure: MISURE, equivalenze: EQUIVALENZE, tastiera: TASTIERA, suona: SUONA, "a-an": A_AN, "pronomi-inglese": PRONOMI_EN, "ing-inglese": ING_EN, "maiuscolo-minuscolo": MAIUSCOLO_MINUSCOLO, quadrilinea: QUADRILINEA, "togliere-10": TOGLIERE_10, "moltiplicazione-colonna": MOLTIPLICAZIONE_COLONNA, "fare-10": FARE_10, "linea-vuota": LINEA_VUOTA, "moltiplicazione-giapponese": GIAPPONESE, divisione: DIVISIONE, "divisione-colonna": DIVISIONE_COLONNA, emozioni: EMOZIONI, "analisi-grammaticale": ANALISI_GRAMMATICALE, "facce-emozioni": FACCE_EMOZIONI, "corpo-emozioni": CORPO_EMOZIONI, calmarsi: CALMARSI, empatia: EMPATIA, "analisi-logica": ANALISI_LOGICA, barre: BARRE, "linee-rette": LINEE_RETTE, angoli: ANGOLI, simmetria: SIMMETRIA, perimetro: PERIMETRO, "valore-posizionale": VALORE, frazioni: FRAZIONI, "pari-dispari": PARI, "retta-numeri": RETTA, riporto: RIPORTO, prestito: PRESTITO, "tavola-pitagorica": TAVOLA,
+/* ---------- la moltiplicazione in colonna con due cifre per due cifre ---------- */
+// 27 × 14: il 14 si spezza in 4 e 10. Prima riga 27 × 4 = 108, seconda riga 27 × 10 = 270 (con lo 0 nelle unità), poi si somma.
+// A sinistra il rettangolo diviso in quattro pezzi mostra perché funziona: 200 + 70 + 80 + 28 = 378.
+const MOLTIPLICAZIONE_DUE_CIFRE = {
+  passi: [
+    "Facciamo 27 × 14. Il 14 è fatto di 1 decina e 4 unità: moltiplichiamo 27 prima per 4, poi per 10, e alla fine sommiamo.",
+    "Prima riga: 27 × 4. Si comincia dalle unità: 4 × 7 = 28. Si scrive 8 e si riporta 2, scritto piccolo sopra il 2.",
+    "Poi 4 × 2 = 8, più 2 di riporto, fa 10. La prima riga è 108: è 27 × 4.",
+    "Seconda riga: 27 × 10, perché l'1 del 14 vale 1 decina. Il risultato sono decine: nelle unità si scrive 0. Poi 1 × 7 = 7 e 1 × 2 = 2. La seconda riga è 270.",
+    "Ora si sommano le due righe: 8 + 0 = 8, 0 + 7 = 7, 1 + 2 = 3. Il risultato è 378.",
+    "Il rettangolo dice lo stesso: i quattro pezzi sono 200, 70, 80 e 28. Insieme fanno 378. Quindi 27 × 14 = 378."
+  ],
+  crea(svg) {
+    svg.append(s("rect", { width: 800, height: 450, fill: "#FBF8F1" }));
+    // il rettangolo: 27 di base (20 + 7), 14 di altezza (10 + 4)
+    const X0 = 70, Y0 = 85, A = 11, B = 15;   // pixel per unità in larghezza e in altezza
+    const pezzo = (x, y, w, h, colore, testo, misura) => {
+      const g = s("g", { class: "sp-sfuma" },
+        s("rect", { x: X0 + x * A, y: Y0 + y * B, width: w * A, height: h * B, fill: colore, stroke: INCHIOSTRO, "stroke-width": 2 }),
+        scritta(X0 + (x + w / 2) * A, Y0 + (y + h / 2) * B + 8, testo, { "font-size": misura || 22, "font-weight": 800, fill: INCHIOSTRO }));
+      return g;
+    };
+    const p200 = pezzo(0, 0, 20, 10, "#BEE3F8", "20 × 10 = 200");
+    const p70 = pezzo(20, 0, 7, 10, "#C6F0C2", "70", 24);
+    const p80 = pezzo(0, 10, 20, 4, "#FFE0A3", "20 × 4 = 80", 20);
+    const p28 = pezzo(20, 10, 7, 4, "#FFC2BD", "28", 22);
+    const pezzi = [p200, p70, p80, p28];
+    svg.append(...pezzi,
+      etichetta(X0 + 10 * A, Y0 - 14, "20", 22), etichetta(X0 + 23.5 * A, Y0 - 14, "7", 22),
+      etichetta(X0 - 24, Y0 + 5 * B + 8, "10", 22), etichetta(X0 - 24, Y0 + 12 * B + 8, "4", 22),
+      etichetta(X0 + 13.5 * A, Y0 + 14 * B + 40, "27 × 14", 26));
+    const nota7 = nascosto(etichetta(X0 + 23.5 * A, Y0 + 5 * B - 22, "7 × 10", 18));
+    svg.append(nota7);
+    // la colonna scritta
+    const CX = [560, 620, 680], R = { a: 130, b: 190, r1: 262, r2: 318, ris: 400 };
+    svg.append(s("rect", { x: 495, y: 70, width: 240, height: 350, rx: 16, fill: "#fff", stroke: "#DDD5C3", "stroke-width": 3 }),
+      cifraScritta(CX[1], R.a, "2"), cifraScritta(CX[2], R.a, "7"),
+      cifraScritta(CX[0] - 10, R.b, "×"), cifraScritta(CX[1], R.b, "1"), cifraScritta(CX[2], R.b, "4"),
+      s("line", { x1: 515, x2: 715, y1: 210, y2: 210, stroke: INCHIOSTRO, "stroke-width": 4 }));
+    const cifra = (i, y, t, colore) => nascosto(cifraScritta(CX[i], y, t, 52, colore || "#1E6B52"));
+    const r1 = [cifra(0, R.r1, "1"), cifra(1, R.r1, "0"), cifra(2, R.r1, "8")];
+    const r2 = [cifra(0, R.r2, "2"), cifra(1, R.r2, "7"), cifra(2, R.r2, "0", "#C0282B")];
+    const ris = [cifra(0, R.ris, "3", "#1D2329"), cifra(1, R.ris, "7", "#1D2329"), cifra(2, R.ris, "8", "#1D2329")];
+    const piu = nascosto(cifraScritta(CX[0] - 50, R.r2, "+", 44));
+    const linea2 = nascosto(s("line", { x1: 515, x2: 715, y1: 342, y2: 342, stroke: INCHIOSTRO, "stroke-width": 4 }));
+    const riporto = nascosto(cifraScritta(CX[1], 88, "2", 28, "#C0282B"));
+    const freccia4 = nascosto(s("circle", { cx: CX[2], cy: R.b - 18, r: 30, fill: "none", stroke: "#E0332B", "stroke-width": 4 }));
+    const freccia1 = nascosto(s("circle", { cx: CX[1], cy: R.b - 18, r: 30, fill: "none", stroke: "#2B7FC4", "stroke-width": 4 }));
+    svg.append(...r1, ...r2, ...ris, piu, linea2, riporto, freccia4, freccia1);
+    const somma = nascosto(etichetta(X0 + 13.5 * A, 435, "200 + 70 + 80 + 28 = 378", 26));
+    svg.append(somma);
+    const r = regista();
+    const accendi = lista => pezzi.forEach(p => vedi(p, true) || (p.style.opacity = lista.includes(p) ? 1 : 0.22));
+    return {
+      vai(k) {
+        r.pulisci();
+        [...r1, ...r2, ...ris].forEach(c => vedi(c, false));
+        [piu, linea2, riporto, freccia4, freccia1, somma, nota7].forEach(c => vedi(c, false));
+        if (k === 0) accendi(pezzi);
+        if (k === 1) { accendi([p28]); vedi(freccia4, true); r.dopo(900, () => vedi(r1[2], true)); r.dopo(1600, () => vedi(riporto, true)); }
+        if (k === 2) { accendi([p80, p28]); vedi(freccia4, true); vedi(riporto, true); vedi(r1[2], true);
+          r.dopo(900, () => { vedi(r1[1], true); vedi(r1[0], true); }); }
+        if (k >= 3) r1.forEach(c => vedi(c, true));
+        if (k === 3) { accendi([p200, p70]); vedi(freccia1, true); vedi(nota7, true); vedi(piu, true);
+          r.dopo(800, () => vedi(r2[2], true)); r.dopo(1700, () => vedi(r2[1], true)); r.dopo(2400, () => vedi(r2[0], true)); }
+        if (k >= 4) { r2.forEach(c => vedi(c, true)); vedi(piu, true); vedi(linea2, true); }
+        if (k === 4) { accendi(pezzi); [2, 1, 0].forEach((i, n) => r.dopo(700 + n * 900, () => vedi(ris[i], true))); }
+        if (k === 5) { accendi(pezzi); ris.forEach(c => vedi(c, true)); r.dopo(500, () => vedi(somma, true)); }
+      },
+      ferma() { r.pulisci(); }
+    };
+  }
+};
+
+const SPIEGAZIONI = { "stati-materia": STATI, "moltiplicazione-due-cifre": MOLTIPLICAZIONE_DUE_CIFRE, cambio: CAMBIO, "salti-numeri": SALTI_NUMERI, raddoppi: RADDOPPI, "per-10": PER_DIECI, "divisione-pezzi": DIVISIONE_PEZZI, misure: MISURE, equivalenze: EQUIVALENZE, tastiera: TASTIERA, suona: SUONA, "a-an": A_AN, "pronomi-inglese": PRONOMI_EN, "ing-inglese": ING_EN, "maiuscolo-minuscolo": MAIUSCOLO_MINUSCOLO, quadrilinea: QUADRILINEA, "togliere-10": TOGLIERE_10, "moltiplicazione-colonna": MOLTIPLICAZIONE_COLONNA, "fare-10": FARE_10, "linea-vuota": LINEA_VUOTA, "moltiplicazione-giapponese": GIAPPONESE, divisione: DIVISIONE, "divisione-colonna": DIVISIONE_COLONNA, emozioni: EMOZIONI, "analisi-grammaticale": ANALISI_GRAMMATICALE, "facce-emozioni": FACCE_EMOZIONI, "corpo-emozioni": CORPO_EMOZIONI, calmarsi: CALMARSI, empatia: EMPATIA, "analisi-logica": ANALISI_LOGICA, barre: BARRE, "linee-rette": LINEE_RETTE, angoli: ANGOLI, simmetria: SIMMETRIA, perimetro: PERIMETRO, "valore-posizionale": VALORE, frazioni: FRAZIONI, "pari-dispari": PARI, "retta-numeri": RETTA, riporto: RIPORTO, prestito: PRESTITO, "tavola-pitagorica": TAVOLA,
   moltiplicazione: MOLTIPLICAZIONE, tabelline: insieme(MOLTIPLICAZIONE, TAVOLA), "ciclo-acqua": ACQUA, pianta: PIANTA, "sistema-solare": SISTEMA, universo: UNIVERSO,
   fonti: FONTI, "linea-del-tempo": LINEA, "punti-cardinali": PUNTI, carte: CARTE,
   "proprieta-addizione": insieme(COMMUTATIVA_ADD, ASSOCIATIVA_ADD, DISSOCIATIVA_ADD), "proprieta-sottrazione": INVARIANTIVA,
