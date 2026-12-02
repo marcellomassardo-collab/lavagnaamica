@@ -161,7 +161,7 @@ function pulsantiMaterie(esempi) {
 // Molti si montano sui piatti di carta. Stanno nella pagina di Arte e immagine, in ordine di calendario scolastico.
 const LAVORETTI = [
   { festa: "Natale", icona: "🎄", titolo: "Renna, pupazzo di neve, Babbo Natale e pinguino sui piatti di carta", file: "NATALE_PIATTI_SAGOME_DA_RITAGLIARE.pdf", fogli: 4,
-    cosa: "corna della renna, cappello e carota del pupazzo, cappello di Babbo Natale con bordo e pompon, pinguino (sagoma nera, sagoma bianca, becco), occhi per tutti" },
+    cosa: "corna e orecchie bicolori della renna, cappello e carota del pupazzo, cappello di Babbo Natale con bordo a nuvoletta e pompon, pinguino (sagoma nera, sagoma bianca, becco), occhi bianchi e pupille nere per tutti" },
   { festa: "Capodanno", icona: "🎉", titolo: "Cappellino a cono e occhiali con le stelle", file: "CAPODANNO_CAPPELLINO_E_OCCHIALI.pdf", fogli: 2,
     cosa: "cappellino da arrotolare e incollare, occhiali a stella con il bastoncino, cartellino per l'anno nuovo" },
   { festa: "Epifania", icona: "🧹", titolo: "La Befana sul piatto di carta", file: "EPIFANIA_BEFANA_PIATTO.pdf", fogli: 1,
