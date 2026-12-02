@@ -157,6 +157,33 @@ function pulsantiMaterie(esempi) {
   }));
 }
 
+// I lavoretti delle feste: sagome grandi da stampare (A4, bianco e nero) con il contorno tratteggiato da ritagliare.
+// Molti si montano sui piatti di carta. Stanno nella pagina di Arte e immagine, in ordine di calendario scolastico.
+const LAVORETTI = [
+  { festa: "Natale", icona: "🎄", titolo: "Renna, pupazzo di neve, Babbo Natale e pinguino sui piatti di carta", file: "NATALE_PIATTI_SAGOME_DA_RITAGLIARE.pdf", fogli: 4,
+    cosa: "corna della renna, cappello e carota del pupazzo, cappello di Babbo Natale con bordo e pompon, pinguino (sagoma nera, sagoma bianca, becco), occhi per tutti" },
+  { festa: "Capodanno", icona: "🎉", titolo: "Cappellino a cono e occhiali con le stelle", file: "CAPODANNO_CAPPELLINO_E_OCCHIALI.pdf", fogli: 2,
+    cosa: "cappellino da arrotolare e incollare, occhiali a stella con il bastoncino, cartellino per l'anno nuovo" },
+  { festa: "Epifania", icona: "🧹", titolo: "La Befana sul piatto di carta", file: "EPIFANIA_BEFANA_PIATTO.pdf", fogli: 1,
+    cosa: "fazzoletto, nodo, naso lungo, scopa, occhi" },
+  { festa: "Carnevale", icona: "🎭", titolo: "Mascherina da colorare", file: "CARNEVALE_MASCHERINA.pdf", fogli: 1, cosa: "mascherina con i buchi per gli occhi e i forellini per l'elastico" },
+  { festa: "Pasqua", icona: "🐣", titolo: "Coniglio e pulcino sui piatti di carta", file: "PASQUA_CONIGLIO_E_PULCINO_PIATTO.pdf", fogli: 2,
+    cosa: "orecchie, naso, dentoni e baffi del coniglio; ciuffo, becco, ali, zampette e guscio del pulcino; occhi" },
+  { festa: "Festa della mamma e del papà", icona: "💝", titolo: "Biglietto a cuore e cravatta", file: "FESTA_MAMMA_E_PAPA_BIGLIETTI.pdf", fogli: 2, cosa: "cuore da piegare con la scritta dentro, cravatta da decorare" },
+  { festa: "2 giugno, Festa della Repubblica", icona: "🇮🇹", titolo: "Coccarda tricolore e bandiera", file: "2_GIUGNO_COCCARDA_E_BANDIERA.pdf", fogli: 1,
+    cosa: "coccarda (verde al centro, bianco, rosso fuori) e bandiera con l'asta: il verde va vicino all'asta" }
+];
+function sezioneLavoretti() {
+  return el("section", { class: "livello lavoretti", id: "lavoretti" },
+    el("h2", {}, "✂️ Lavoretti da stampare", el("small", { text: "per le feste della scuola primaria" })),
+    el("p", { class: "tenue", text: "Sagome grandi su fogli A4, da stampare in bianco e nero su carta bianca: si colorano, si ritagliano lungo il tratteggio e si incollano. Molte si montano sui piatti di carta." }),
+    el("ul", { class: "schede" }, LAVORETTI.map(l => el("li", { class: "scheda" },
+      el("a", { class: "scheda-apri", href: "lavoretti/" + l.file, target: "_blank", rel: "noopener" },
+        el("span", { class: "scheda-icona", "aria-hidden": "true", text: l.icona }),
+        el("span", { class: "scheda-titolo", text: l.festa + ": " + l.titolo }),
+        el("span", { class: "scheda-info", text: "🖨 PDF · " + l.fogli + (l.fogli === 1 ? " foglio" : " fogli") + " · " + l.cosa }))))));
+}
+
 async function vistaMateria(m) {
   const qui = (await caricaEsempi()).filter(e => materiaDi(e) === m);
   if (!qui.length) {
@@ -185,7 +212,9 @@ async function vistaMateria(m) {
     livelli.length > 1 ? el("nav", { class: "livelli-indice", "aria-label": "Vai al livello" }, livelli.map(n =>
       el("button", { type: "button", class: "tasto-piccolo", on: { click: () => document.getElementById("livello-" + n).scrollIntoView({ behavior: "smooth" }) } },
         n ? "Livello " + n : "Altri", el("span", { class: "tenue", text: " · " + qui.filter(e => livelloDi(e) === n).length })))) : null,
-    sezioni)));
+    m === "Arte e immagine" ? el("a", { class: "tasto-piccolo", href: "#/materia/" + encodeURIComponent(m), on: { click: e => { e.preventDefault(); document.getElementById("lavoretti").scrollIntoView({ behavior: "smooth" }); } } }, "✂️ Lavoretti da stampare") : null,
+    sezioni,
+    m === "Arte e immagine" ? sezioneLavoretti() : null)));
   const ultimo = ultimoGiocato && document.querySelector('.livello a[href="#/gioca/es/' + ultimoGiocato + '"]');
   if (ultimo) ultimo.scrollIntoView({ block: "center" });
 }
