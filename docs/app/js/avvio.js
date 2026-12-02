@@ -160,8 +160,8 @@ function pulsantiMaterie(esempi) {
 // I lavoretti delle feste: sagome grandi da stampare (A4, bianco e nero) con il contorno tratteggiato da ritagliare.
 // Molti si montano sui piatti di carta. Stanno nella pagina di Arte e immagine, in ordine di calendario scolastico.
 const LAVORETTI = [
-  { festa: "Natale", icona: "🎄", titolo: "Renna, pupazzo di neve, Babbo Natale e pinguino sui piatti di carta", file: "NATALE_PIATTI_SAGOME_DA_RITAGLIARE.pdf", fogli: 4,
-    cosa: "corna e orecchie bicolori della renna, cappello e carota del pupazzo, cappello di Babbo Natale con bordo a nuvoletta e pompon, pinguino (sagoma nera, sagoma bianca, becco), occhi bianchi e pupille nere per tutti" },
+  { festa: "Natale", icona: "🎄", titolo: "Renna, pupazzo di neve e Babbo Natale sui piatti di carta, e un pinguino in piedi", file: "NATALE_PIATTI_SAGOME_DA_RITAGLIARE.pdf", fogli: 3,
+    cosa: "renna (corna, orecchie bicolori, naso, sorriso), pupazzo (cilindro, carota, bocca), Babbo Natale (cappello, bordo a nuvoletta, pompon, naso), pinguino intero; occhi bianchi e pupille nere per tutti; il colore è scritto su ogni pezzo" },
   { festa: "Capodanno", icona: "🎉", titolo: "Cappellino a cono e occhiali con le stelle", file: "CAPODANNO_CAPPELLINO_E_OCCHIALI.pdf", fogli: 2,
     cosa: "cappellino da arrotolare e incollare, occhiali a stella con il bastoncino, cartellino per l'anno nuovo" },
   { festa: "Epifania", icona: "🧹", titolo: "La Befana sul piatto di carta", file: "EPIFANIA_BEFANA_PIATTO.pdf", fogli: 1,
