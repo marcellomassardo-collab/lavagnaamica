@@ -44,6 +44,9 @@ export const SCRITTURE = {
 // Le spiegazioni animate che si possono mettere prima di un esercizio (sono in animazioni.js).
 export const ANIMAZIONI = {
   "stati-materia": "Solidi, liquidi e gas",
+  vita: "La nascita della vita sulla Terra",
+  dinosauri: "I dinosauri",
+  "paleolitico-neolitico": "Paleolitico e Neolitico",
   "maiuscolo-minuscolo": "Maiuscolo e minuscolo",
   quadrilinea: "Le righe: la quadrilinea",
   "moltiplicazione-due-cifre": "La moltiplicazione in colonna con due cifre per due cifre",

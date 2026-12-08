@@ -9125,7 +9125,10 @@
   "epoca": [
    -3000000,
    -3500
-  ]
+  ],
+  "scopri": {
+   "animazione": "vita"
+  }
  },
  {
   "id": "paleolitico-neolitico",
@@ -9197,7 +9200,10 @@
   "epoca": [
    -3000000,
    -3500
-  ]
+  ],
+  "scopri": {
+   "animazione": "paleolitico-neolitico"
+  }
  },
  {
   "id": "preistoria-storia",
@@ -23980,6 +23986,757 @@
   }
  },
  {
+  "id": "universo-tappe",
+  "materia": "Storia",
+  "livello": 2,
+  "titolo": "L'universo, tappa per tappa",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine, da quello che è successo prima.",
+  "dati": {
+   "passi": [
+    {
+     "t": "il Big Bang: nasce l'universo"
+    },
+    {
+     "t": "le nubi di gas"
+    },
+    {
+     "t": "le stelle"
+    },
+    {
+     "t": "le galassie"
+    },
+    {
+     "t": "il Sistema solare"
+    },
+    {
+     "t": "la Terra",
+     "p": 30015
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "universo"
+  }
+ },
+ {
+  "id": "vita-tappe",
+  "materia": "Storia",
+  "livello": 2,
+  "titolo": "La nascita della vita, tappa per tappa",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine, da quello che è successo prima.",
+  "dati": {
+   "passi": [
+    {
+     "t": "la Terra è coperta di magma"
+    },
+    {
+     "t": "piove a lungo: nascono gli oceani"
+    },
+    {
+     "t": "nasce la prima cellula"
+    },
+    {
+     "t": "gli unicellulari"
+    },
+    {
+     "t": "i pluricellulari nel mare"
+    },
+    {
+     "t": "piante e animali escono dal mare"
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "vita"
+  }
+ },
+ {
+  "id": "vita-parole",
+  "materia": "Storia",
+  "livello": 3,
+  "titolo": "Le parole della nascita della vita",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Porta ogni parola vicino a quello che vuol dire.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "magma"
+     },
+     {
+      "t": "roccia fusa"
+     }
+    ],
+    [
+     {
+      "t": "atmosfera"
+     },
+     {
+      "t": "i gas che avvolgono la Terra"
+     }
+    ],
+    [
+     {
+      "t": "unicellulare"
+     },
+     {
+      "t": "fatto di una sola cellula"
+     }
+    ],
+    [
+     {
+      "t": "pluricellulare"
+     },
+     {
+      "t": "fatto di tante cellule"
+     }
+    ],
+    [
+     {
+      "t": "membrana"
+     },
+     {
+      "t": "racchiude la cellula come un sacchetto"
+     }
+    ],
+    [
+     {
+      "t": "evoluzione"
+     },
+     {
+      "t": "i viventi cambiano piano piano"
+     }
+    ]
+   ]
+  },
+  "scopri": {
+   "animazione": "vita"
+  }
+ },
+ {
+  "id": "dinosauri-cosa-mangiavano",
+  "materia": "Storia",
+  "livello": 1,
+  "titolo": "Dinosauri: erbivori o carnivori?",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "Che cosa mangiava questo dinosauro? Le piante o la carne?",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "erbivori",
+     "elementi": [
+      {
+       "t": "diplodoco",
+       "f": "dino-diplodoco.png"
+      },
+      {
+       "t": "triceratopo",
+       "f": "dino-triceratopo.png"
+      },
+      {
+       "t": "stegosauro"
+      },
+      {
+       "t": "brachiosauro"
+      }
+     ]
+    },
+    {
+     "nome": "carnivori",
+     "elementi": [
+      {
+       "t": "tirannosauro",
+       "f": "dino-tirannosauro.png"
+      },
+      {
+       "t": "velociraptor",
+       "f": "dino-velociraptor.png"
+      },
+      {
+       "t": "allosauro"
+      },
+      {
+       "t": "spinosauro"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "dinosauri"
+  }
+ },
+ {
+  "id": "dinosauri-vero-falso",
+  "materia": "Storia",
+  "livello": 2,
+  "titolo": "I dinosauri: vero o falso?",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Leggi la frase: è vera o falsa?",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "I dinosauri erano rettili."
+     },
+     "giusta": {
+      "t": "vero"
+     },
+     "sbagliate": [
+      {
+       "t": "falso"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "I dinosauri nascevano dalle uova."
+     },
+     "giusta": {
+      "t": "vero"
+     },
+     "sbagliate": [
+      {
+       "t": "falso"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Le persone hanno visto i dinosauri vivi."
+     },
+     "giusta": {
+      "t": "falso"
+     },
+     "sbagliate": [
+      {
+       "t": "vero"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "I fossili sono resti diventati pietra."
+     },
+     "giusta": {
+      "t": "vero"
+     },
+     "sbagliate": [
+      {
+       "t": "falso"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Il paleontologo studia le stelle."
+     },
+     "giusta": {
+      "t": "falso"
+     },
+     "sbagliate": [
+      {
+       "t": "vero"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Gli uccelli di oggi discendono dai dinosauri."
+     },
+     "giusta": {
+      "t": "vero"
+     },
+     "sbagliate": [
+      {
+       "t": "falso"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "dinosauri"
+  }
+ },
+ {
+  "id": "paleolitico-neolitico-parole",
+  "materia": "Storia",
+  "livello": 3,
+  "titolo": "Le parole del Paleolitico e del Neolitico",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Porta ogni parola vicino a quello che vuol dire.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "Paleolitico"
+     },
+     {
+      "t": "età della pietra antica"
+     }
+    ],
+    [
+     {
+      "t": "Neolitico"
+     },
+     {
+      "t": "età della pietra nuova"
+     }
+    ],
+    [
+     {
+      "t": "nomade"
+     },
+     {
+      "t": "si sposta spesso"
+     }
+    ],
+    [
+     {
+      "t": "sedentario"
+     },
+     {
+      "t": "vive sempre nello stesso posto"
+     }
+    ],
+    [
+     {
+      "t": "agricoltura"
+     },
+     {
+      "t": "seminare e raccogliere"
+     }
+    ],
+    [
+     {
+      "t": "allevamento"
+     },
+     {
+      "t": "crescere e curare gli animali"
+     }
+    ],
+    [
+     {
+      "t": "amigdala",
+      "f": "amigdala.jpg"
+     },
+     {
+      "t": "pietra scheggiata"
+     }
+    ]
+   ]
+  },
+  "epoca": [
+   -3000000,
+   -3500
+  ],
+  "scopri": {
+   "animazione": "paleolitico-neolitico"
+  }
+ },
+ {
+  "id": "verifica-storia-1",
+  "materia": "Storia",
+  "livello": 1,
+  "titolo": "Verifica · Tanto tempo fa",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Verifica: leggi bene e scegli la risposta giusta. Alla fine vedi quante ne hai fatte giuste.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Chi è vissuto prima?"
+     },
+     "giusta": {
+      "t": "i dinosauri"
+     },
+     "sbagliate": [
+      {
+       "t": "le persone"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Questo è un dinosauro?",
+      "f": "dino-triceratopo.png"
+     },
+     "giusta": {
+      "t": "sì"
+     },
+     "sbagliate": [
+      {
+       "t": "no"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Questo è un dinosauro?",
+      "p": 7114
+     },
+     "giusta": {
+      "t": "no"
+     },
+     "sbagliate": [
+      {
+       "t": "sì"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "I dinosauri nascevano dalle uova."
+     },
+     "giusta": {
+      "t": "vero"
+     },
+     "sbagliate": [
+      {
+       "t": "falso"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Oggi ci sono ancora il tirannosauro e il diplodoco."
+     },
+     "giusta": {
+      "t": "falso"
+     },
+     "sbagliate": [
+      {
+       "t": "vero"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Le persone hanno visto i dinosauri vivi."
+     },
+     "giusta": {
+      "t": "falso"
+     },
+     "sbagliate": [
+      {
+       "t": "vero"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Il diplodoco mangiava…",
+      "f": "dino-diplodoco.png"
+     },
+     "giusta": {
+      "t": "le piante"
+     },
+     "sbagliate": [
+      {
+       "t": "la carne"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "verifica-storia-2",
+  "materia": "Storia",
+  "livello": 2,
+  "titolo": "Verifica · Dalla Terra primitiva ai dinosauri",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Verifica: leggi bene e scegli la risposta giusta. Alla fine vedi quante ne hai fatte giuste.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Che cosa viene prima?"
+     },
+     "giusta": {
+      "t": "la Terra coperta di magma"
+     },
+     "sbagliate": [
+      {
+       "t": "gli oceani"
+      },
+      {
+       "t": "la vita nel mare"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Come nascono gli oceani?"
+     },
+     "giusta": {
+      "t": "piove a lungo"
+     },
+     "sbagliate": [
+      {
+       "t": "nevica una volta"
+      },
+      {
+       "t": "arrivano i dinosauri"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "I dinosauri erano rettili."
+     },
+     "giusta": {
+      "t": "vero"
+     },
+     "sbagliate": [
+      {
+       "t": "falso"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Le persone hanno visto i dinosauri vivi."
+     },
+     "giusta": {
+      "t": "falso"
+     },
+     "sbagliate": [
+      {
+       "t": "vero"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Le ossa e le impronte diventate pietra si chiamano…"
+     },
+     "giusta": {
+      "t": "fossili"
+     },
+     "sbagliate": [
+      {
+       "t": "uova"
+      },
+      {
+       "t": "pianeti"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Il tirannosauro era…",
+      "f": "dino-tirannosauro.png"
+     },
+     "giusta": {
+      "t": "carnivoro"
+     },
+     "sbagliate": [
+      {
+       "t": "erbivoro"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Il triceratopo era…",
+      "f": "dino-triceratopo.png"
+     },
+     "giusta": {
+      "t": "erbivoro"
+     },
+     "sbagliate": [
+      {
+       "t": "carnivoro"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Che cosa ha colpito la Terra al tempo dei dinosauri?"
+     },
+     "giusta": {
+      "t": "un grande asteroide"
+     },
+     "sbagliate": [
+      {
+       "t": "un fulmine"
+      },
+      {
+       "t": "un'onda"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "verifica-storia-3",
+  "materia": "Storia",
+  "livello": 3,
+  "titolo": "Verifica · Dall'universo ai dinosauri",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Verifica: leggi bene e scegli la risposta giusta. Alla fine vedi quante ne hai fatte giuste.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Qual è la prima tappa?"
+     },
+     "giusta": {
+      "t": "il Big Bang"
+     },
+     "sbagliate": [
+      {
+       "t": "nasce la Terra"
+      },
+      {
+       "t": "nasce la prima cellula"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "L'atmosfera è…"
+     },
+     "giusta": {
+      "t": "i gas che avvolgono la Terra"
+     },
+     "sbagliate": [
+      {
+       "t": "la roccia fusa"
+      },
+      {
+       "t": "l'acqua degli oceani"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Gli unicellulari sono fatti di…"
+     },
+     "giusta": {
+      "t": "una sola cellula"
+     },
+     "sbagliate": [
+      {
+       "t": "tante cellule"
+      },
+      {
+       "t": "roccia"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Con le alghe e le piante l'aria diventa respirabile."
+     },
+     "giusta": {
+      "t": "vero"
+     },
+     "sbagliate": [
+      {
+       "t": "falso"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "I dinosauri sono vissuti insieme alle persone."
+     },
+     "giusta": {
+      "t": "falso"
+     },
+     "sbagliate": [
+      {
+       "t": "vero"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Gli uccelli di oggi discendono dai dinosauri."
+     },
+     "giusta": {
+      "t": "vero"
+     },
+     "sbagliate": [
+      {
+       "t": "falso"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Che cosa sono i fossili?"
+     },
+     "giusta": {
+      "t": "resti e tracce diventati pietra"
+     },
+     "sbagliate": [
+      {
+       "t": "pietre preziose"
+      },
+      {
+       "t": "disegni nelle grotte"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Perché i dinosauri sono scomparsi?"
+     },
+     "giusta": {
+      "t": "un asteroide ha cambiato il clima"
+     },
+     "sbagliate": [
+      {
+       "t": "li hanno cacciati le persone"
+      },
+      {
+       "t": "è finita l'acqua"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Il velociraptor era…",
+      "f": "dino-velociraptor.png"
+     },
+     "giusta": {
+      "t": "carnivoro"
+     },
+     "sbagliate": [
+      {
+       "t": "erbivoro"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
   "id": "fossili-parti-dure",
   "materia": "Scienze",
   "livello": 2,
@@ -24425,6 +25182,376 @@
   },
   "scopri": {
    "animazione": "equivalenze"
+  }
+ },
+ {
+  "id": "verifica-scienze-1",
+  "materia": "Scienze",
+  "livello": 1,
+  "titolo": "Verifica · Misuro",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Verifica: leggi bene e scegli la risposta giusta. Alla fine vedi quante ne hai fatte giuste.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Per misurare quanto è lungo il banco uso…"
+     },
+     "giusta": {
+      "t": "il righello"
+     },
+     "sbagliate": [
+      {
+       "t": "la bilancia"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Chi pesa di più?"
+     },
+     "giusta": {
+      "t": "l'elefante"
+     },
+     "sbagliate": [
+      {
+       "t": "il topo"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Chi pesa di più?"
+     },
+     "giusta": {
+      "t": "il cane"
+     },
+     "sbagliate": [
+      {
+       "t": "la formica"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Che cosa è più lungo?"
+     },
+     "giusta": {
+      "t": "il treno"
+     },
+     "sbagliate": [
+      {
+       "t": "la matita"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Per sapere quanto pesa la frutta uso…"
+     },
+     "giusta": {
+      "t": "la bilancia"
+     },
+     "sbagliate": [
+      {
+       "t": "il righello"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "verifica-scienze-2",
+  "materia": "Scienze",
+  "livello": 2,
+  "titolo": "Verifica · La misura",
+  "scrittura": "minuscolo",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Verifica: leggi bene e scegli la risposta giusta. Alla fine vedi quante ne hai fatte giuste.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Per misurare la lunghezza uso…"
+     },
+     "giusta": {
+      "t": "il righello"
+     },
+     "sbagliate": [
+      {
+       "t": "la bilancia"
+      },
+      {
+       "t": "il termometro"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Per misurare il peso uso…"
+     },
+     "giusta": {
+      "t": "la bilancia"
+     },
+     "sbagliate": [
+      {
+       "t": "il righello"
+      },
+      {
+       "t": "l'orologio"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "L'acqua nella bottiglia si misura in…"
+     },
+     "giusta": {
+      "t": "litri"
+     },
+     "sbagliate": [
+      {
+       "t": "metri"
+      },
+      {
+       "t": "chili"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Il banco è lungo 60…"
+     },
+     "giusta": {
+      "t": "centimetri"
+     },
+     "sbagliate": [
+      {
+       "t": "chili"
+      },
+      {
+       "t": "litri"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Il metro serve per misurare le lunghezze."
+     },
+     "giusta": {
+      "t": "vero"
+     },
+     "sbagliate": [
+      {
+       "t": "falso"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Con la bilancia misuro quanto è alto un bambino."
+     },
+     "giusta": {
+      "t": "falso"
+     },
+     "sbagliate": [
+      {
+       "t": "vero"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Il latte si misura con il righello."
+     },
+     "giusta": {
+      "t": "falso"
+     },
+     "sbagliate": [
+      {
+       "t": "vero"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "verifica-scienze-3",
+  "materia": "Scienze",
+  "livello": 3,
+  "titolo": "Verifica · La misura e le unità di misura",
+  "scrittura": "minuscolo",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Verifica: leggi bene e scegli la risposta giusta. Alla fine vedi quante ne hai fatte giuste.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Il simbolo del chilogrammo è…"
+     },
+     "giusta": {
+      "t": "kg"
+     },
+     "sbagliate": [
+      {
+       "t": "km"
+      },
+      {
+       "t": "l"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Il litro misura…"
+     },
+     "giusta": {
+      "t": "la capacità"
+     },
+     "sbagliate": [
+      {
+       "t": "la lunghezza"
+      },
+      {
+       "t": "il peso"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "La distanza fra due città si misura in…"
+     },
+     "giusta": {
+      "t": "km"
+     },
+     "sbagliate": [
+      {
+       "t": "cm"
+      },
+      {
+       "t": "l"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "La lunghezza di una matita si misura in…"
+     },
+     "giusta": {
+      "t": "cm"
+     },
+     "sbagliate": [
+      {
+       "t": "km"
+      },
+      {
+       "t": "kg"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Il peso di un bambino si misura in…"
+     },
+     "giusta": {
+      "t": "kg"
+     },
+     "sbagliate": [
+      {
+       "t": "l"
+      },
+      {
+       "t": "m"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "1 m ="
+     },
+     "giusta": {
+      "t": "100 cm"
+     },
+     "sbagliate": [
+      {
+       "t": "10 cm"
+      },
+      {
+       "t": "1000 cm"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "2 m ="
+     },
+     "giusta": {
+      "t": "200 cm"
+     },
+     "sbagliate": [
+      {
+       "t": "20 cm"
+      },
+      {
+       "t": "2000 cm"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "1 km ="
+     },
+     "giusta": {
+      "t": "1000 m"
+     },
+     "sbagliate": [
+      {
+       "t": "100 m"
+      },
+      {
+       "t": "10 m"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "1 kg ="
+     },
+     "giusta": {
+      "t": "1000 g"
+     },
+     "sbagliate": [
+      {
+       "t": "100 g"
+      },
+      {
+       "t": "10 g"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Luca è alto 130 cm, Sara 125 cm. Di quanto Luca è più alto?"
+     },
+     "giusta": {
+      "t": "5 cm"
+     },
+     "sbagliate": [
+      {
+       "t": "15 cm"
+      },
+      {
+       "t": "255 cm"
+      }
+     ]
+    }
+   ]
   }
  },
  {
@@ -25329,6 +26456,273 @@
   }
  },
  {
+  "id": "verifica-italiano-1",
+  "materia": "Italiano",
+  "livello": 1,
+  "titolo": "Verifica · Leggo le parole",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Verifica: leggi bene e scegli la risposta giusta. Alla fine vedi quante ne hai fatte giuste.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Quale parola è uguale a MARE?"
+     },
+     "giusta": {
+      "t": "mare"
+     },
+     "sbagliate": [
+      {
+       "t": "rame"
+      },
+      {
+       "t": "more"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Quale parola è uguale a CASA?"
+     },
+     "giusta": {
+      "t": "casa"
+     },
+     "sbagliate": [
+      {
+       "t": "cosa"
+      },
+      {
+       "t": "sasa"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Quale parola è uguale a LUNA?"
+     },
+     "giusta": {
+      "t": "luna"
+     },
+     "sbagliate": [
+      {
+       "t": "lana"
+      },
+      {
+       "t": "nula"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Quale parola è uguale a TOPO?"
+     },
+     "giusta": {
+      "t": "topo"
+     },
+     "sbagliate": [
+      {
+       "t": "pota"
+      },
+      {
+       "t": "tipo"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Che vocale manca?  s _ le"
+     },
+     "giusta": {
+      "t": "o"
+     },
+     "sbagliate": [
+      {
+       "t": "a"
+      },
+      {
+       "t": "u"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Che vocale manca?  m _ re"
+     },
+     "giusta": {
+      "t": "a"
+     },
+     "sbagliate": [
+      {
+       "t": "o"
+      },
+      {
+       "t": "i"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Il topo va a casa. Chi va a casa?"
+     },
+     "giusta": {
+      "t": "il topo"
+     },
+     "sbagliate": [
+      {
+       "t": "il gatto"
+      },
+      {
+       "t": "la mamma"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "verifica-italiano-2",
+  "materia": "Italiano",
+  "livello": 2,
+  "titolo": "Verifica · Il gatto Milo",
+  "scrittura": "doppio",
+  "tipo": "brano",
+  "gioco": "brano",
+  "consegna": "Verifica: leggi con calma, poi rispondi alle domande.",
+  "dati": {
+   "livello": 2,
+   "testo": [
+    "Milo è un gatto nero. Ogni giorno dorme sul divano.",
+    "Un giorno vede un topo vicino alla porta.",
+    "Milo salta giù dal divano e corre.",
+    "Ma il topo è veloce: entra nel suo buco.",
+    "Milo torna a dormire."
+   ],
+   "domande": [
+    {
+     "d": "Milo è un…",
+     "giusta": "gatto",
+     "sbagliate": [
+      "cane",
+      "topo"
+     ]
+    },
+    {
+     "d": "Di che colore è Milo?",
+     "giusta": "nero",
+     "sbagliate": [
+      "bianco",
+      "rosso"
+     ]
+    },
+    {
+     "d": "Dove dorme Milo?",
+     "giusta": "sul divano",
+     "sbagliate": [
+      "sul letto",
+      "in giardino"
+     ]
+    },
+    {
+     "d": "Dove vede il topo?",
+     "giusta": "vicino alla porta",
+     "sbagliate": [
+      "sul tetto",
+      "nel giardino"
+     ]
+    },
+    {
+     "d": "Milo prende il topo?",
+     "giusta": "no",
+     "sbagliate": [
+      "sì"
+     ]
+    },
+    {
+     "d": "Dove entra il topo?",
+     "giusta": "nel suo buco",
+     "sbagliate": [
+      "nel mare",
+      "nella scatola"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "verifica-italiano-3",
+  "materia": "Italiano",
+  "livello": 3,
+  "titolo": "Verifica · Aracne",
+  "scrittura": "doppio",
+  "tipo": "brano",
+  "gioco": "brano",
+  "consegna": "Verifica: leggi con calma, poi rispondi alle domande.",
+  "dati": {
+   "livello": 3,
+   "autore": "Ovidio",
+   "opera": "Metamorfosi, libro VI (adattamento)",
+   "testo": [
+    "Aracne era una ragazza che tesseva tele bellissime. Tutti venivano a guardare il suo lavoro.",
+    "Aracne diceva: «Sono più brava della dea Atena!»",
+    "Atena si arrabbiò e la sfidò a una gara. Le due tesserono per tutto il giorno.",
+    "La tela di Aracne era perfetta, ma prendeva in giro gli dèi.",
+    "Allora Atena trasformò Aracne in un ragno. Da quel giorno Aracne tesse la sua tela in un angolo."
+   ],
+   "domande": [
+    {
+     "d": "Che cosa faceva Aracne?",
+     "giusta": "tesseva tele bellissime",
+     "sbagliate": [
+      "cucinava",
+      "cantava"
+     ]
+    },
+    {
+     "d": "Che cosa diceva Aracne?",
+     "giusta": "di essere più brava di Atena",
+     "sbagliate": [
+      "di essere stanca",
+      "di non saper tessere"
+     ]
+    },
+    {
+     "d": "Perché Atena si arrabbia?",
+     "giusta": "Aracne si vanta di essere più brava",
+     "sbagliate": [
+      "Aracne è in ritardo",
+      "Aracne rompe la tela"
+     ]
+    },
+    {
+     "d": "Com'era la tela di Aracne?",
+     "giusta": "perfetta",
+     "sbagliate": [
+      "brutta",
+      "piccola"
+     ]
+    },
+    {
+     "d": "In che cosa viene trasformata Aracne?",
+     "giusta": "in un ragno",
+     "sbagliate": [
+      "in una farfalla",
+      "in un uccello"
+     ]
+    },
+    {
+     "d": "Che cosa viene prima?",
+     "giusta": "Aracne si vanta",
+     "sbagliate": [
+      "Atena la sfida",
+      "Aracne diventa un ragno"
+     ]
+    }
+   ]
+  }
+ },
+ {
   "id": "moltiplicazione-gruppi-uguali",
   "materia": "Matematica",
   "livello": 1,
@@ -25785,6 +27179,634 @@
   },
   "scopri": {
    "animazione": "divisione-pezzi"
+  }
+ },
+ {
+  "id": "verifica-matematica-1",
+  "materia": "Matematica",
+  "livello": 1,
+  "titolo": "Verifica · I numeri fino a 10",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Verifica: leggi bene e scegli la risposta giusta. Alla fine vedi quante ne hai fatte giuste.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Che numero viene dopo il 3?"
+     },
+     "giusta": {
+      "t": "4"
+     },
+     "sbagliate": [
+      {
+       "t": "2"
+      },
+      {
+       "t": "5"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Che numero viene dopo il 6?"
+     },
+     "giusta": {
+      "t": "7"
+     },
+     "sbagliate": [
+      {
+       "t": "5"
+      },
+      {
+       "t": "8"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "2 + 3 ="
+     },
+     "giusta": {
+      "t": "5"
+     },
+     "sbagliate": [
+      {
+       "t": "4"
+      },
+      {
+       "t": "6"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "4 + 2 ="
+     },
+     "giusta": {
+      "t": "6"
+     },
+     "sbagliate": [
+      {
+       "t": "5"
+      },
+      {
+       "t": "7"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "5 + 4 ="
+     },
+     "giusta": {
+      "t": "9"
+     },
+     "sbagliate": [
+      {
+       "t": "8"
+      },
+      {
+       "t": "10"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "5 − 2 ="
+     },
+     "giusta": {
+      "t": "3"
+     },
+     "sbagliate": [
+      {
+       "t": "2"
+      },
+      {
+       "t": "4"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "6 − 3 ="
+     },
+     "giusta": {
+      "t": "3"
+     },
+     "sbagliate": [
+      {
+       "t": "4"
+      },
+      {
+       "t": "2"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "8 − 4 ="
+     },
+     "giusta": {
+      "t": "4"
+     },
+     "sbagliate": [
+      {
+       "t": "3"
+      },
+      {
+       "t": "5"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Qual è il numero più grande?"
+     },
+     "giusta": {
+      "t": "7"
+     },
+     "sbagliate": [
+      {
+       "t": "3"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Qual è il numero più grande?"
+     },
+     "giusta": {
+      "t": "9"
+     },
+     "sbagliate": [
+      {
+       "t": "4"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "verifica-matematica-2",
+  "materia": "Matematica",
+  "livello": 2,
+  "titolo": "Verifica · Numeri e operazioni fino a 100",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Verifica: leggi bene e scegli la risposta giusta. Alla fine vedi quante ne hai fatte giuste.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "trentadue in cifre è…"
+     },
+     "giusta": {
+      "t": "32"
+     },
+     "sbagliate": [
+      {
+       "t": "23"
+      },
+      {
+       "t": "302"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "quarantasette in cifre è…"
+     },
+     "giusta": {
+      "t": "47"
+     },
+     "sbagliate": [
+      {
+       "t": "74"
+      },
+      {
+       "t": "407"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "45 … 54"
+     },
+     "giusta": {
+      "t": "<"
+     },
+     "sbagliate": [
+      {
+       "t": ">"
+      },
+      {
+       "t": "="
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "70 … 67"
+     },
+     "giusta": {
+      "t": ">"
+     },
+     "sbagliate": [
+      {
+       "t": "<"
+      },
+      {
+       "t": "="
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "38 … 38"
+     },
+     "giusta": {
+      "t": "="
+     },
+     "sbagliate": [
+      {
+       "t": "<"
+      },
+      {
+       "t": ">"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "34 + 25 ="
+     },
+     "giusta": {
+      "t": "59"
+     },
+     "sbagliate": [
+      {
+       "t": "58"
+      },
+      {
+       "t": "69"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "47 + 36 ="
+     },
+     "giusta": {
+      "t": "83"
+     },
+     "sbagliate": [
+      {
+       "t": "73"
+      },
+      {
+       "t": "713"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "68 − 23 ="
+     },
+     "giusta": {
+      "t": "45"
+     },
+     "sbagliate": [
+      {
+       "t": "55"
+      },
+      {
+       "t": "44"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "52 − 27 ="
+     },
+     "giusta": {
+      "t": "25"
+     },
+     "sbagliate": [
+      {
+       "t": "35"
+      },
+      {
+       "t": "26"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "2 × 6 ="
+     },
+     "giusta": {
+      "t": "12"
+     },
+     "sbagliate": [
+      {
+       "t": "8"
+      },
+      {
+       "t": "14"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "5 × 4 ="
+     },
+     "giusta": {
+      "t": "20"
+     },
+     "sbagliate": [
+      {
+       "t": "9"
+      },
+      {
+       "t": "25"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "3 × 7 ="
+     },
+     "giusta": {
+      "t": "21"
+     },
+     "sbagliate": [
+      {
+       "t": "10"
+      },
+      {
+       "t": "24"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Nel cestino ci sono 24 mele. La nonna ne mette altre 18. Quante mele ci sono adesso?"
+     },
+     "giusta": {
+      "t": "42"
+     },
+     "sbagliate": [
+      {
+       "t": "6"
+      },
+      {
+       "t": "32"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "verifica-matematica-3",
+  "materia": "Matematica",
+  "livello": 3,
+  "titolo": "Verifica · Numeri e operazioni fino a 1000",
+  "scrittura": "minuscolo",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Verifica: leggi bene e scegli la risposta giusta. Alla fine vedi quante ne hai fatte giuste.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "348 è…"
+     },
+     "giusta": {
+      "t": "3 h  4 da  8 u"
+     },
+     "sbagliate": [
+      {
+       "t": "8 h  4 da  3 u"
+      },
+      {
+       "t": "3 h  8 da  4 u"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "705 è…"
+     },
+     "giusta": {
+      "t": "7 h  0 da  5 u"
+     },
+     "sbagliate": [
+      {
+       "t": "7 h  5 da  0 u"
+      },
+      {
+       "t": "5 h  0 da  7 u"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "398 … 401"
+     },
+     "giusta": {
+      "t": "<"
+     },
+     "sbagliate": [
+      {
+       "t": ">"
+      },
+      {
+       "t": "="
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "560 … 506"
+     },
+     "giusta": {
+      "t": ">"
+     },
+     "sbagliate": [
+      {
+       "t": "<"
+      },
+      {
+       "t": "="
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "345 + 278 ="
+     },
+     "giusta": {
+      "t": "623"
+     },
+     "sbagliate": [
+      {
+       "t": "523"
+      },
+      {
+       "t": "613"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "602 − 157 ="
+     },
+     "giusta": {
+      "t": "445"
+     },
+     "sbagliate": [
+      {
+       "t": "555"
+      },
+      {
+       "t": "455"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "43 × 6 ="
+     },
+     "giusta": {
+      "t": "258"
+     },
+     "sbagliate": [
+      {
+       "t": "248"
+      },
+      {
+       "t": "49"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "127 × 4 ="
+     },
+     "giusta": {
+      "t": "508"
+     },
+     "sbagliate": [
+      {
+       "t": "488"
+      },
+      {
+       "t": "131"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "6 × 7 ="
+     },
+     "giusta": {
+      "t": "42"
+     },
+     "sbagliate": [
+      {
+       "t": "36"
+      },
+      {
+       "t": "48"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "8 × 9 ="
+     },
+     "giusta": {
+      "t": "72"
+     },
+     "sbagliate": [
+      {
+       "t": "64"
+      },
+      {
+       "t": "81"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "56 : 8 ="
+     },
+     "giusta": {
+      "t": "7"
+     },
+     "sbagliate": [
+      {
+       "t": "6"
+      },
+      {
+       "t": "8"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "42 : 6 ="
+     },
+     "giusta": {
+      "t": "7"
+     },
+     "sbagliate": [
+      {
+       "t": "6"
+      },
+      {
+       "t": "8"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "A scuola ci sono 6 classi con 24 bambini ciascuna. Quanti bambini ci sono in tutto?"
+     },
+     "giusta": {
+      "t": "144"
+     },
+     "sbagliate": [
+      {
+       "t": "30"
+      },
+      {
+       "t": "124"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Dei 144 bambini, 15 sono assenti. Quanti sono presenti?"
+     },
+     "giusta": {
+      "t": "129"
+     },
+     "sbagliate": [
+      {
+       "t": "159"
+      },
+      {
+       "t": "139"
+      }
+     ]
+    }
+   ]
   }
  },
  {

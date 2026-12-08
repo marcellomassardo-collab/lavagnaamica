@@ -647,6 +647,320 @@ const CARTE = {
 // con una transizione CSS, così si vede da dove viene e dove va. Ogni passo rimette tutto al suo posto:
 // si può andare avanti e indietro.
 const RIGHE = [72, 182, 302];
+/* ---------- la nascita della vita: le stesse 6 tappe della mappa, senza date ---------- */
+// In basso la fila delle tappe con ALL'INIZIO / POI / INFINE, come nella mappa concettuale.
+function filaTappe(svg, quante, chiaro) {
+  const colore = chiaro ? "#fff" : "#1D2329";
+  const X = i => 190 + i * (420 / (quante - 1));
+  const g = s("g", {}, s("line", { x1: X(0), y1: 424, x2: X(quante - 1), y2: 424, stroke: colore, "stroke-width": 3, opacity: .5 }));
+  const pallini = [];
+  for (let i = 0; i < quante; i++) {
+    const c = s("circle", { cx: X(i), cy: 424, r: 13, fill: "#fff", stroke: colore, "stroke-width": 3 });
+    const n = scritta(X(i), 430, String(i + 1), { "font-size": 15, "font-weight": 800, fill: "#1D2329" });
+    g.append(c, n);
+    pallini.push(c);
+  }
+  const etichettaFila = chiaro ? etichettaCielo : etichetta;
+  g.append(etichettaFila(X(0) - 70, 430, "ALL'INIZIO", 15), etichettaFila(X(quante - 1) + 52, 430, "INFINE", 15));
+  svg.append(g);
+  return k => { g.style.opacity = k >= quante ? 0 : 1; pallini.forEach((c, i) => c.setAttribute("fill", i === k ? "#F2B705" : i < k ? "#BFD8C8" : "#fff")); };
+}
+
+function cellula(x, y, r, colore) {
+  return s("g", { transform: `translate(${x} ${y})` },
+    s("circle", { r, fill: colore, opacity: .85, stroke: "#1E6B52", "stroke-width": Math.max(2, r / 9) }),
+    s("circle", { cx: r * .2, cy: -r * .15, r: r * .3, fill: "#2E7D5B", opacity: .7 }));
+}
+
+const VITA = {
+  passi: [
+    "ALL'INIZIO la Terra è una palla bollente, coperta di magma, cioè roccia fusa. I meteoriti la colpiscono di continuo.",
+    "POI i vulcani liberano gas e vapore: si forma l'atmosfera, i gas che avvolgono la Terra. La Terra si raffredda e piove a lungo: nascono gli oceani.",
+    "Negli oceani si formano i mattoni della vita. Una membrana li racchiude, come un sacchetto: è la prima cellula.",
+    "Poi la vita si moltiplica: gli unicellulari sono esseri fatti di una sola cellula. Alcuni producono ossigeno.",
+    "Poi arrivano i pluricellulari, fatti di tante cellule. Per tantissimo tempo vivono solo nel mare.",
+    "INFINE piante e animali escono dal mare. Con alghe e piante l'aria diventa respirabile. Compaiono i primati e, molto dopo, l'essere umano.",
+    "Questa è l'EVOLUZIONE: piano piano, da una sola cellula sono nati tutti gli esseri viventi di oggi."
+  ],
+  crea(svg) {
+    const spazio = s("rect", { width: 800, height: 450, fill: "#0B1020" });
+    const mare = s("g", { class: "sp-sfuma" }, s("defs", {}, s("linearGradient", { id: "sp-mare-vita", x1: 0, y1: 0, x2: 0, y2: 1 },
+      s("stop", { offset: 0, "stop-color": "#4F9BC9" }), s("stop", { offset: 1, "stop-color": "#163E66" }))),
+      s("rect", { width: 800, height: 450, fill: "url(#sp-mare-vita)" }));
+    const terra = s("g", { class: "sp-sfuma" }, s("rect", { width: 800, height: 450, fill: "#CFE8F5" }),
+      s("rect", { x: 0, y: 300, width: 800, height: 150, fill: "#8DBF6A" }),
+      s("path", { d: "M0 300 Q100 285 200 300 L200 450 L0 450 Z", fill: "#3F7FB0" }));
+    svg.append(spazio, mare, terra);
+    const r = dado(41);
+    const stelle = s("g", {});
+    for (let i = 0; i < 70; i++) stelle.append(s("circle", { cx: (r() * 800).toFixed(1), cy: (r() * 400).toFixed(1), r: (0.5 + r()).toFixed(2), fill: "#fff", opacity: (0.3 + r() * 0.6).toFixed(2) }));
+    svg.append(stelle);
+
+    // 1 e 2: il pianeta, prima rovente e poi con gli oceani
+    const magma = s("g", {}, s("circle", { cx: 400, cy: 200, r: 125, fill: "#D9481F" }),
+      s("path", { d: "M300 150 Q350 120 380 160 T470 150 M320 240 Q380 210 420 250 T500 230 M360 300 Q410 280 460 300", stroke: "#FFB23F", "stroke-width": 10, fill: "none", "stroke-linecap": "round" }),
+      s("circle", { cx: 455, cy: 185, r: 22, fill: "#7A2E1B" }), s("circle", { cx: 345, cy: 205, r: 16, fill: "#7A2E1B" }));
+    const meteoriti = s("g", {}, [[640, 40], [700, 140], [580, 10]].map(([x, y], i) => s("g", { class: "sp-ronza", style: `animation-duration:${2.6 + i * .7}s` },
+      s("line", { x1: x, y1: y, x2: x + 60, y2: y - 40, stroke: "#FFD08A", "stroke-width": 5, "stroke-linecap": "round", opacity: .7 }),
+      s("circle", { cx: x, cy: y, r: 11, fill: "#8C7B6B", stroke: "#FFD08A", "stroke-width": 2 }))));
+    const scritteMagma = s("g", { class: "sp-sfuma" }, etichettaCielo(400, 368, "MAGMA = ROCCIA FUSA", 22), etichettaCielo(660, 225, "METEORITI", 18));
+    const oceani = s("g", { class: "sp-sfuma" },
+      s("circle", { cx: 400, cy: 200, r: 142, fill: "none", stroke: "#9BD3F5", "stroke-width": 14, opacity: .45 }),
+      s("circle", { cx: 400, cy: 200, r: 125, fill: "#2F6FB0" }),
+      s("path", { d: "M330 170 l25 -30 l25 30 Z M440 240 l20 -26 l22 26 Z", fill: "#6B4A33" }),
+      s("path", { d: "M355 140 q0 -20 -12 -34 M461 214 q4 -18 -6 -32", stroke: "#BBB", "stroke-width": 7, fill: "none", "stroke-linecap": "round" }),
+      s("ellipse", { cx: 400, cy: 105, rx: 70, ry: 22, fill: "#C9CED6" }),
+      s("g", {}, [370, 395, 420, 445].map((x, i) => s("line", { x1: x, y1: 125, x2: x - 6, y2: 145, stroke: "#9BD3F5", "stroke-width": 4, class: "sp-cade", style: `animation-delay:${i * .25}s;animation-duration:1.6s` }))),
+      etichettaCielo(660, 110, "ATMOSFERA", 18), etichettaCielo(400, 368, "OCEANI", 22), etichettaCielo(250, 150, "VULCANI", 18));
+
+    // 3: i mattoni della vita e la membrana
+    // i mattoni restano dentro la membrana: pulsano un poco, non vagano
+    const mattoni = s("g", {}, Array.from({ length: 18 }, (_, i) => {
+      const a = i * 2.4, d = 18 + (i * 37) % 72;
+      const col = ["#F2B705", "#E0332B", "#7FD1AE", "#fff"][i % 4];
+      return s("circle", { cx: (400 + Math.cos(a) * d).toFixed(1), cy: (205 + Math.sin(a) * d).toFixed(1), r: 8, fill: col, stroke: "#1D2329", "stroke-width": 1.5,
+        class: "sp-pulsa", style: `animation-delay:-${(i * .37).toFixed(2)}s` });
+    }));
+    const membrana = s("g", { class: "sp-sfuma" }, s("circle", { cx: 400, cy: 205, r: 120, fill: "#BFE3D0", opacity: .35, stroke: "#7FD1AE", "stroke-width": 10 }),
+      etichettaCielo(400, 60, "LA PRIMA CELLULA", 24), etichettaCielo(600, 220, "◀ MEMBRANA", 20));
+    const prima = s("g", { class: "sp-sfuma" }, membrana, mattoni);
+
+    // 4: tanti unicellulari, alcuni verdi fanno bollicine di ossigeno
+    const uni = s("g", { class: "sp-sfuma" },
+      [[150, 120, 26, "#BFE3D0"], [270, 260, 32, "#7FD1AE"], [420, 150, 24, "#BFE3D0"], [540, 280, 30, "#7FD1AE"], [650, 140, 28, "#BFE3D0"], [330, 360, 20, "#7FD1AE"], [700, 330, 22, "#BFE3D0"], [120, 300, 24, "#7FD1AE"]]
+        .map(([x, y, rr, c], i) => s("g", { class: "sp-ronza", style: `animation-duration:${6 + i % 3}s;animation-delay:-${i}s` }, cellula(x, y, rr, c))),
+      [[270, 225], [540, 245], [330, 335]].map(([x, y], i) => s("g", { transform: `translate(${x} ${y})` },
+        s("g", { class: "sp-sale", style: `animation-delay:${i * .8}s` }, s("circle", { r: 9, fill: "none", stroke: "#fff", "stroke-width": 2 }), s("text", { x: 0, y: -14, "text-anchor": "middle", "font-size": 14, fill: "#fff", "font-weight": 800 }, "O₂")))),
+      etichettaCielo(400, 50, "UNA SOLA CELLULA", 24));
+
+    // 5: i pluricellulari nel mare (medusa, alga, verme marino)
+    const medusa = (x, y, sc) => s("g", { transform: `translate(${x} ${y}) scale(${sc})` },
+      s("path", { d: "M-40 0 Q-40 -45 0 -45 Q40 -45 40 0 Z", fill: "#E8B6E0", stroke: "#8E4A86", "stroke-width": 3 }),
+      [-28, -10, 10, 28].map(t => s("path", { d: `M${t} 0 q8 20 -2 40 q-8 20 2 40`, stroke: "#8E4A86", "stroke-width": 3, fill: "none" })));
+    const alga = x => s("path", { d: `M${x} 410 q-25 -50 0 -100 q25 -50 0 -110`, stroke: "#2E7D5B", "stroke-width": 12, fill: "none", "stroke-linecap": "round" });
+    const pluri = s("g", { class: "sp-sfuma" }, alga(120), alga(160), alga(690),
+      s("g", { class: "sp-ronza", style: "animation-duration:7s" }, medusa(330, 170, 1.2)), s("g", { class: "sp-ronza", style: "animation-duration:9s;animation-delay:-3s" }, medusa(530, 230, .9)),
+      s("path", { d: "M400 380 q30 -18 60 0 t60 0 t60 0", stroke: "#C9733A", "stroke-width": 14, fill: "none", "stroke-linecap": "round" }),
+      etichettaCielo(400, 50, "TANTE CELLULE", 24));
+
+    // 6: sulla terraferma
+    const felce = x => s("g", {}, s("path", { d: `M${x} 300 q-10 -60 10 -120`, stroke: "#2E7D5B", "stroke-width": 6, fill: "none" }),
+      [0, 1, 2, 3, 4].map(i => s("ellipse", { cx: x + (i % 2 ? 22 : -14), cy: 280 - i * 24, rx: 22, ry: 8, fill: "#3E9B5F", transform: `rotate(${i % 2 ? -25 : 25} ${x} ${280 - i * 24})` })));
+    const terraferma = s("g", { class: "sp-sfuma" }, felce(260), felce(330), felce(720),
+      figura(picto(34991), 560, 170, 130, 150),
+      etichetta(130, 270, "DAL MARE", 18), etichetta(130, 294, "ALLA TERRAFERMA ▶", 18), etichetta(625, 350, "L'ESSERE UMANO", 18));
+
+    // 7: l'albero dell'evoluzione
+    const rami = [["M400 400 L400 330", 0], ["M400 330 L300 260", 1], ["M400 330 L500 260", 1], ["M300 260 L230 170", 2], ["M300 260 L340 170", 2], ["M500 260 L460 170", 2], ["M500 260 L580 170", 2], ["M580 170 L620 90", 3], ["M580 170 L540 90", 3], ["M230 170 L200 90", 3]];
+    const albero = s("g", { class: "sp-sfuma" }, s("rect", { width: 800, height: 450, fill: "#FFF8EC" }),
+      rami.map(([d]) => s("path", { d, stroke: "#B7793F", "stroke-width": 9, "stroke-linecap": "round", fill: "none" })),
+      cellula(400, 405, 18, "#BFE3D0"),
+      figura(picto(2490), 165, 30, 70, 70), figura(picto(29682), 500, 30, 80, 70), figura(picto(34991), 590, 20, 70, 80),
+      s("g", { transform: "translate(230 120) scale(.5)" }, s("path", { d: "M-40 0 Q-40 -45 0 -45 Q40 -45 40 0 Z", fill: "#E8B6E0", stroke: "#8E4A86", "stroke-width": 4 })),
+      felce(340), s("g", {}, figura("foto/dino-triceratopo.png", 410, 120, 100, 50)),
+      etichetta(400, 445, "UNA CELLULA", 16), etichetta(110, 230, "L'EVOLUZIONE", 24));
+
+    svg.append(magma, oceani, meteoriti, scritteMagma, prima, uni, pluri, terraferma, albero);
+    const fila = filaTappe(svg, 6, true);
+    return {
+      vai(k) {
+        vedi(stelle, k <= 1);
+        vedi(mare, k >= 2 && k <= 4);
+        vedi(terra, k === 5);
+        vedi(magma, k === 0);
+        vedi(meteoriti, k === 0);
+        vedi(scritteMagma, k === 0);
+        vedi(oceani, k === 1);
+        vedi(prima, k === 2);
+        anima(prima, k === 2);
+        membrana.style.opacity = k === 2 ? 1 : 0;
+        vedi(uni, k === 3);
+        vedi(pluri, k === 4);
+        vedi(terraferma, k === 5);
+        vedi(albero, k === 6);
+        fila(k);
+      },
+      ferma() {}
+    };
+  }
+};
+
+/* ---------- i dinosauri ---------- */
+const DINOSAURI = {
+  passi: [
+    "I DINOSAURI erano rettili. Sono vissuti tantissimo tempo fa, molto prima delle persone: nessun essere umano ha mai visto un dinosauro vivo.",
+    "Alcuni erano grandi come una casa, altri piccoli come una gallina. Tutti nascevano dalle uova.",
+    "Gli ERBIVORI mangiavano le piante, come il diplodoco con il suo collo lunghissimo e il triceratopo con le sue tre corna.",
+    "I CARNIVORI mangiavano la carne degli altri animali, come il tirannosauro e il velociraptor.",
+    "Come lo sappiamo? Dai FOSSILI: ossa, denti, uova e impronte che con il tempo sono diventati pietra. Li studia il PALEONTOLOGO.",
+    "Gli scienziati pensano che un grande asteroide abbia colpito la Terra. La polvere ha coperto il cielo, faceva freddo e le piante morivano. Così i dinosauri sono scomparsi.",
+    "Ma non proprio tutti: gli uccelli di oggi discendono dai dinosauri!"
+  ],
+  crea(svg) {
+    const cielo = s("rect", { width: 800, height: 450, fill: "#DCEFF7", class: "sp-cielo" });
+    const prato = s("rect", { x: 0, y: 330, width: 800, height: 120, fill: "#B9D58C", class: "sp-cielo" });
+    svg.append(cielo, prato);
+    const dino = (n, x, y, w, h, specchio) => s("g", { transform: specchio ? `translate(${2 * x + w} 0) scale(-1 1)` : "" }, figura("foto/dino-" + n + ".png", x, y, w, h));
+
+    // 1: prima i dinosauri, poi tantissimo tempo vuoto, poi le persone
+    const tempo = s("g", { class: "sp-sfuma" },
+      s("line", { x1: 40, y1: 300, x2: 760, y2: 300, stroke: "#1D2329", "stroke-width": 6 }),
+      s("rect", { x: 60, y: 292, width: 200, height: 16, rx: 8, fill: "#6B8E23" }),
+      dino("diplodoco", 60, 170, 200, 110), etichetta(160, 345, "I DINOSAURI", 22),
+      s("path", { d: "M280 270 L640 270", stroke: "#B7793F", "stroke-width": 4, "stroke-dasharray": "10 10" }),
+      etichetta(460, 255, "TANTISSIMO TEMPO", 20),
+      s("rect", { x: 712, y: 292, width: 40, height: 16, rx: 8, fill: "#B7793F" }),
+      figura(picto(34991), 680, 150, 100, 130), etichetta(700, 345, "LE PERSONE", 22),
+      etichetta(130, 400, "◀ PRIMA", 22), etichetta(690, 400, "DOPO ▶", 22));
+
+    // 2: grande come una casa, piccolo come una gallina, le uova
+    const casa = s("g", {}, s("rect", { x: 520, y: 250, width: 90, height: 80, fill: "#fff", stroke: "#1D2329", "stroke-width": 3 }),
+      s("path", { d: "M510 252 L565 205 L620 252 Z", fill: "#E0332B", stroke: "#1D2329", "stroke-width": 3 }),
+      s("rect", { x: 553, y: 290, width: 22, height: 40, fill: "#B7793F" }));
+    const uovo = (x, y) => s("ellipse", { cx: x, cy: y, rx: 18, ry: 24, fill: "#F5EBD7", stroke: "#8C7B6B", "stroke-width": 3 });
+    const misure = s("g", { class: "sp-sfuma" }, dino("diplodoco", 40, 90, 470, 248), casa,
+      etichetta(565, 190, "UNA CASA", 18), dino("velociraptor", 650, 280, 100, 46), etichetta(700, 360, "PICCOLI", 18),
+      uovo(640, 410), uovo(680, 412), uovo(720, 410), etichetta(560, 420, "UOVA ▶", 18), etichetta(260, 70, "GRANDISSIMI", 22));
+
+    // 3: erbivori
+    const foglia = (x, y, a) => s("ellipse", { cx: x, cy: y, rx: 22, ry: 10, fill: "#3E9B5F", transform: `rotate(${a} ${x} ${y})` });
+    const albero = (x) => s("g", {}, s("rect", { x: x - 10, y: 170, width: 20, height: 160, fill: "#8C5A2B" }),
+      [[-30, 170, 20], [25, 160, -20], [-10, 140, 40], [35, 190, -40], [-40, 200, 10]].map(([dx, y, a]) => foglia(x + dx, y, a)));
+    const erbivori = s("g", { class: "sp-sfuma" }, albero(110), dino("diplodoco", 130, 120, 380, 200), dino("triceratopo", 520, 230, 220, 94),
+      etichetta(320, 360, "DIPLODOCO", 20), etichetta(630, 360, "TRICERATOPO", 20), etichetta(400, 60, "MANGIANO LE PIANTE", 26));
+    // 4: carnivori
+    const carnivori = s("g", { class: "sp-sfuma" }, dino("tirannosauro", 60, 120, 400, 198), dino("velociraptor", 520, 230, 200, 91, true),
+      etichetta(260, 360, "TIRANNOSAURO", 20), etichetta(620, 360, "VELOCIRAPTOR", 20), etichetta(400, 60, "MANGIANO LA CARNE", 26));
+
+    // 5: i fossili negli strati di roccia
+    const strati = s("g", { class: "sp-sfuma" },
+      ["#E8D3A9", "#D8BC8A", "#C8A26F", "#B38A58"].map((c, i) => s("rect", { x: 0, y: 200 + i * 62, width: 800, height: 62, fill: c })),
+      s("g", { transform: "translate(120 300)" }, s("path", { d: "M0 0 L120 0 M20 -12 L20 12 M50 -12 L50 12 M80 -12 L80 12 M110 -12 L110 12", stroke: "#F7F2E6", "stroke-width": 9, "stroke-linecap": "round" }),
+        s("circle", { cx: -8, cy: 0, r: 14, fill: "#F7F2E6" }), s("circle", { cx: 128, cy: 0, r: 14, fill: "#F7F2E6" })),
+      s("g", { transform: "translate(330 380)" }, ["M0 0 l14 -26 l14 26", "M30 0 l14 -26 l14 26"].map(d => s("path", { d, fill: "#F7F2E6", stroke: "#8C7B6B", "stroke-width": 2 }))),
+      s("ellipse", { cx: 470, cy: 250, rx: 16, ry: 22, fill: "#F7F2E6", stroke: "#8C7B6B", "stroke-width": 2 }),
+      s("g", { transform: "translate(610 360)" }, s("path", { d: "M0 0 l10 -22 M0 0 l0 -24 M0 0 l-10 -22", stroke: "#6B4A33", "stroke-width": 6, "stroke-linecap": "round" }), s("ellipse", { cx: 0, cy: 6, rx: 12, ry: 9, fill: "#6B4A33" })),
+      etichetta(180, 340, "OSSA", 18), etichetta(360, 420, "DENTI", 18), etichetta(470, 295, "UOVO", 18), etichetta(610, 400, "IMPRONTA", 18),
+      figura(picto(34254), 560, 40, 200, 200), etichetta(660, 270, "IL PALEONTOLOGO", 18), etichetta(260, 120, "I FOSSILI", 30));
+
+    // 6: l'asteroide e il cielo che si scurisce
+    const asteroide = s("g", { class: "sp-blocco" }, s("line", { x1: 0, y1: 0, x2: 120, y2: -80, stroke: "#FFB23F", "stroke-width": 16, "stroke-linecap": "round", opacity: .7 }),
+      s("circle", { cx: 0, cy: 0, r: 34, fill: "#6E6259", stroke: "#FFB23F", "stroke-width": 4 }));
+    const polvere = s("rect", { width: 800, height: 330, fill: "#5C5550", class: "sp-sfuma" });
+    const fine = s("g", { class: "sp-sfuma" }, polvere, asteroide, dino("triceratopo", 500, 236, 220, 94), etichettaCielo(400, 60, "UN GRANDE ASTEROIDE", 26));
+
+    // 7: gli uccelli
+    const uccelli = s("g", { class: "sp-sfuma" }, dino("velociraptor", 90, 190, 260, 118), etichetta(220, 360, "UN DINOSAURO", 20),
+      s("path", { d: "M380 250 L460 250", stroke: "#1D2329", "stroke-width": 6, "marker-end": "url(#sp-punta-dino)" }),
+      figura(picto(2490), 500, 150, 150, 150), figura(picto(26270), 640, 60, 110, 110), etichetta(590, 360, "GLI UCCELLI DI OGGI", 20));
+    svg.append(s("defs", {}, s("marker", { id: "sp-punta-dino", viewBox: "0 0 10 10", refX: 8, refY: 5, markerWidth: 5, markerHeight: 5, orient: "auto" },
+      s("path", { d: "M0 0 L10 5 L0 10 Z", fill: "#1D2329" }))));
+    svg.append(tempo, misure, erbivori, carnivori, strati, fine, uccelli);
+    const r = regista();
+    return {
+      vai(k) {
+        r.pulisci();
+        [tempo, misure, erbivori, carnivori, strati, fine, uccelli].forEach((g, i) => vedi(g, i === k));
+        cielo.setAttribute("fill", k === 5 ? "#3F3A36" : "#DCEFF7");
+        prato.setAttribute("fill", k === 5 ? "#7C7A5C" : "#B9D58C");
+        polvere.style.opacity = 0;
+        if (k === 5) {
+          subito(asteroide, 760, 0);
+          r.dopo(300, () => mettiA(asteroide, 170, 318));
+          r.dopo(1400, () => { polvere.style.opacity = .75; });
+        }
+      },
+      ferma() { r.pulisci(); }
+    };
+  }
+};
+
+/* ---------- Paleolitico e Neolitico ---------- */
+function capanna(x, y, sc) {
+  return s("g", { transform: `translate(${x} ${y}) scale(${sc || 1})` },
+    s("rect", { x: -40, y: -50, width: 80, height: 50, fill: "#C8A26F", stroke: "#6B4A33", "stroke-width": 3 }),
+    s("path", { d: "M-55 -48 L0 -100 L55 -48 Z", fill: "#D9B44A", stroke: "#6B4A33", "stroke-width": 3 }),
+    s("rect", { x: -11, y: -32, width: 22, height: 32, fill: "#6B4A33" }));
+}
+function vaso(x, y) {
+  return s("path", { d: `M${x - 18} ${y - 70} h36 q-4 14 8 26 q20 22 0 44 h-52 q-20 -22 0 -44 q12 -12 8 -26 Z`, fill: "#C2643A", stroke: "#6B2E1B", "stroke-width": 3 });
+}
+function asciaLevigata(x, y) {
+  return s("g", { transform: `translate(${x} ${y})` }, s("rect", { x: -6, y: -80, width: 12, height: 110, rx: 5, fill: "#8C5A2B" }),
+    s("path", { d: "M-6 -70 q-50 -6 -54 22 q30 4 54 -2 Z", fill: "#7D8A8F", stroke: "#3E4A4F", "stroke-width": 3 }));
+}
+
+const PALEOLITICO = {
+  passi: [
+    "La PREISTORIA è il periodo più lungo della storia dell'uomo: va dai primi esseri umani fino all'invenzione della scrittura. Due periodi importanti sono il PALEOLITICO e il NEOLITICO.",
+    "PALEOLITICO vuol dire «età della pietra antica». Gli uomini erano NOMADI: si spostavano spesso, seguendo gli animali e cercando il cibo.",
+    "Vivevano di caccia, pesca e raccolta di frutti, radici e bacche. Costruivano attrezzi di PIETRA SCHEGGIATA, come l'amigdala.",
+    "Impararono a usare il FUOCO, per scaldarsi, cuocere il cibo e tenere lontani gli animali. Si riparavano in grotte, sotto le rocce o in capanne, e dipingevano animali sulle pareti.",
+    "NEOLITICO vuol dire «età della pietra nuova». Gli uomini scoprono l'AGRICOLTURA: seminano e raccolgono. E cominciano ad ALLEVARE gli animali.",
+    "Così diventano SEDENTARI: costruiscono villaggi di capanne vicino ai campi e ai fiumi. Fanno vasi di terracotta, imparano a tessere e levigano la pietra.",
+    "Ricapitoliamo: nel Paleolitico nomadi, caccia e raccolta, pietra scheggiata. Nel Neolitico sedentari, agricoltura e allevamento, villaggi e pietra levigata."
+  ],
+  crea(svg) {
+    svg.append(s("rect", { width: 800, height: 450, fill: "#FFF8EC" }));
+    // 1: la preistoria è lunghissima, il Neolitico ne è solo un pezzetto alla fine
+    const linea = s("g", { class: "sp-sfuma" },
+      s("rect", { x: 40, y: 200, width: 600, height: 50, rx: 10, fill: "#C8A26F" }),
+      s("rect", { x: 640, y: 200, width: 46, height: 50, fill: "#8DBF6A" }),
+      s("rect", { x: 686, y: 200, width: 24, height: 50, fill: "#A8A8A8" }),
+      s("rect", { x: 710, y: 190, width: 8, height: 70, fill: "#1D2329" }),
+      etichetta(340, 232, "PALEOLITICO", 26), etichetta(650, 290, "NEOLITICO", 18), etichetta(712, 318, "ETÀ DEI METALLI", 13),
+      etichetta(714, 175, "SCRITTURA", 16), etichetta(380, 120, "LA PREISTORIA", 30),
+      s("path", { d: "M40 150 L710 150", stroke: "#1D2329", "stroke-width": 3 }), s("path", { d: "M40 140 L40 160 M710 140 L710 160", stroke: "#1D2329", "stroke-width": 3 }),
+      etichetta(120, 300, "I PRIMI ESSERI UMANI", 16), figura(picto(34991), 60, 310, 90, 110));
+    // 2: nomadi
+    const passi = s("g", {}, [120, 200, 280, 360, 440].map((x, i) => s("ellipse", { cx: x, cy: i % 2 ? 360 : 380, rx: 10, ry: 16, fill: "#B7793F", opacity: .6 })));
+    const nomadi = s("g", { class: "sp-sfuma" }, passi, figura(picto(34991), 440, 150, 150, 200), figura(picto(29682), 610, 200, 160, 140),
+      s("path", { d: "M90 300 L400 300", stroke: "#1D2329", "stroke-width": 5, "marker-end": "url(#sp-punta-paleo)", "stroke-dasharray": "14 10", class: "sp-scorre" }),
+      etichetta(250, 270, "SI SPOSTANO", 24), etichetta(220, 100, "NOMADI", 34));
+    // 3: caccia, raccolta, pietra scheggiata
+    const bacca = (x, y) => s("circle", { cx: x, cy: y, r: 10, fill: "#9C2A4A" });
+    const caccia = s("g", { class: "sp-sfuma" }, figura(picto(29682), 40, 120, 210, 180), figura(picto(34991), 240, 110, 150, 200), etichetta(220, 345, "CACCIA", 22),
+      s("g", {}, s("path", { d: "M470 300 q30 -90 70 -120 M540 180 q30 30 60 20", stroke: "#2E7D5B", "stroke-width": 6, fill: "none" }), bacca(560, 200), bacca(580, 210), bacca(545, 215), bacca(500, 240), bacca(515, 252)),
+      etichetta(520, 345, "RACCOLTA", 22),
+      s("rect", { x: 620, y: 110, width: 160, height: 200, rx: 14, fill: "#fff", stroke: "#F2B705", "stroke-width": 5 }),
+      figura("foto/amigdala.jpg", 630, 120, 140, 150), etichetta(700, 295, "AMIGDALA", 18), etichetta(700, 345, "PIETRA SCHEGGIATA", 18));
+    // 4: fuoco, ripari, pitture
+    const fuoco = s("g", { class: "sp-sfuma" }, figura(picto(4654), 40, 110, 200, 200), etichetta(140, 345, "IL FUOCO", 22),
+      figura(picto(2729), 300, 110, 200, 200), etichetta(400, 345, "LA GROTTA", 22),
+      figura("foto/pittura-rupestre.jpg", 560, 110, 200, 200), etichetta(660, 345, "LE PITTURE", 22));
+    // 5: agricoltura e allevamento
+    const campi = s("g", { class: "sp-sfuma" }, figura(picto(38079), 80, 100, 260, 230), etichetta(210, 370, "AGRICOLTURA", 24),
+      figura(picto(38056), 450, 100, 260, 230), etichetta(580, 370, "ALLEVAMENTO", 24));
+    // 6: il villaggio
+    const villaggio = s("g", { class: "sp-sfuma" },
+      s("path", { d: "M0 380 Q200 360 400 385 T800 375 L800 450 L0 450 Z", fill: "#7FB6DA" }), etichetta(120, 430, "IL FIUME", 18),
+      capanna(110, 320, 1), capanna(230, 330, .8), capanna(340, 318, .9), etichetta(230, 160, "IL VILLAGGIO", 24),
+      vaso(460, 330), etichetta(460, 360, "VASO", 18),
+      asciaLevigata(650, 300), etichetta(620, 360, "PIETRA LEVIGATA", 18),
+      s("g", { transform: "translate(745 250)" }, s("rect", { x: -32, y: -50, width: 64, height: 80, fill: "#fff", stroke: "#6B4A33", "stroke-width": 4 }),
+        [-20, -8, 4, 16].map(x => s("line", { x1: x, y1: -50, x2: x, y2: 30, stroke: "#B7793F", "stroke-width": 3 })), [-35, -20, -5, 10].map(y => s("line", { x1: -32, y1: y, x2: 32, y2: y, stroke: "#C2643A", "stroke-width": 3 }))),
+      etichetta(745, 310, "TESSUTO", 18));
+    // 7: tabella di confronto
+    const riga = (x, testi, colore, titolo) => s("g", {}, s("rect", { x, y: 40, width: 340, height: 370, rx: 16, fill: "#fff", stroke: colore, "stroke-width": 6 }),
+      s("rect", { x, y: 40, width: 340, height: 60, rx: 16, fill: colore }), etichetta(x + 170, 82, titolo, 26),
+      testi.map((t, i) => etichetta(x + 170, 150 + i * 52, t, 20)));
+    const tabella = s("g", { class: "sp-sfuma" },
+      riga(40, ["NOMADI", "CACCIA E RACCOLTA", "PIETRA SCHEGGIATA", "GROTTE E RIPARI", "IL FUOCO"], "#C8A26F", "PALEOLITICO"),
+      riga(420, ["SEDENTARI", "AGRICOLTURA", "ALLEVAMENTO", "VILLAGGI", "PIETRA LEVIGATA E VASI"], "#8DBF6A", "NEOLITICO"));
+    svg.append(s("defs", {}, s("marker", { id: "sp-punta-paleo", viewBox: "0 0 10 10", refX: 8, refY: 5, markerWidth: 5, markerHeight: 5, orient: "auto" },
+      s("path", { d: "M0 0 L10 5 L0 10 Z", fill: "#1D2329" }))));
+    const scene = [linea, nomadi, caccia, fuoco, campi, villaggio, tabella];
+    svg.append(...scene);
+    return {
+      vai(k) {
+        scene.forEach((g, i) => vedi(g, i === k));
+        anima(nomadi, k === 1);
+      },
+      ferma() {}
+    };
+  }
+};
+
 function blocco(tipo) {
   const g = s("g", { class: "sp-blocco" });
   if (tipo === "u") g.append(s("rect", { width: 15, height: 15, rx: 2, fill: "#F7C900", stroke: "#8A6D00", "stroke-width": 1.5 }));
@@ -3170,7 +3484,7 @@ const MOLTIPLICAZIONE_DUE_CIFRE = {
 };
 
 const SPIEGAZIONI = { "stati-materia": STATI, "moltiplicazione-due-cifre": MOLTIPLICAZIONE_DUE_CIFRE, cambio: CAMBIO, "salti-numeri": SALTI_NUMERI, raddoppi: RADDOPPI, "per-10": PER_DIECI, "divisione-pezzi": DIVISIONE_PEZZI, misure: MISURE, equivalenze: EQUIVALENZE, tastiera: TASTIERA, suona: SUONA, "a-an": A_AN, "pronomi-inglese": PRONOMI_EN, "ing-inglese": ING_EN, "maiuscolo-minuscolo": MAIUSCOLO_MINUSCOLO, quadrilinea: QUADRILINEA, "togliere-10": TOGLIERE_10, "moltiplicazione-colonna": MOLTIPLICAZIONE_COLONNA, "fare-10": FARE_10, "linea-vuota": LINEA_VUOTA, "moltiplicazione-giapponese": GIAPPONESE, divisione: DIVISIONE, "divisione-colonna": DIVISIONE_COLONNA, emozioni: EMOZIONI, "analisi-grammaticale": ANALISI_GRAMMATICALE, "facce-emozioni": FACCE_EMOZIONI, "corpo-emozioni": CORPO_EMOZIONI, calmarsi: CALMARSI, empatia: EMPATIA, "analisi-logica": ANALISI_LOGICA, barre: BARRE, "linee-rette": LINEE_RETTE, angoli: ANGOLI, simmetria: SIMMETRIA, perimetro: PERIMETRO, "valore-posizionale": VALORE, frazioni: FRAZIONI, "pari-dispari": PARI, "retta-numeri": RETTA, riporto: RIPORTO, prestito: PRESTITO, "tavola-pitagorica": TAVOLA,
-  moltiplicazione: MOLTIPLICAZIONE, tabelline: insieme(MOLTIPLICAZIONE, TAVOLA), "ciclo-acqua": ACQUA, pianta: PIANTA, "sistema-solare": SISTEMA, universo: UNIVERSO,
+  moltiplicazione: MOLTIPLICAZIONE, tabelline: insieme(MOLTIPLICAZIONE, TAVOLA), "ciclo-acqua": ACQUA, pianta: PIANTA, "sistema-solare": SISTEMA, universo: UNIVERSO, vita: VITA, dinosauri: DINOSAURI, "paleolitico-neolitico": PALEOLITICO,
   fonti: FONTI, "linea-del-tempo": LINEA, "punti-cardinali": PUNTI, carte: CARTE,
   "proprieta-addizione": insieme(COMMUTATIVA_ADD, ASSOCIATIVA_ADD, DISSOCIATIVA_ADD), "proprieta-sottrazione": INVARIANTIVA,
   "proprieta-moltiplicazione": insieme(COMMUTATIVA_MOLT, ASSOCIATIVA_MOLT, DISSOCIATIVA_MOLT, DISTRIBUTIVA) };
