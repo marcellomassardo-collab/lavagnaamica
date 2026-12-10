@@ -7,6 +7,8 @@ import { parla, zitto } from "./voce.js";
 import { impostazioni } from "./impostazioni.js";
 import { movimentoRidotto } from "./scena.js";
 import { ANIMAZIONI } from "./modello.js";
+import { animazioniTerza } from "./animazioni-terza.js";
+import { frasePerBambini, chiudiParola } from "./parole.js";
 
 const NS = "http://www.w3.org/2000/svg";
 function s(tag, attr, ...figli) {
@@ -3489,6 +3491,8 @@ const SPIEGAZIONI = { "stati-materia": STATI, "moltiplicazione-due-cifre": MOLTI
   "proprieta-addizione": insieme(COMMUTATIVA_ADD, ASSOCIATIVA_ADD, DISSOCIATIVA_ADD), "proprieta-sottrazione": INVARIANTIVA,
   "proprieta-moltiplicazione": insieme(COMMUTATIVA_MOLT, ASSOCIATIVA_MOLT, DISSOCIATIVA_MOLT, DISTRIBUTIVA) };
 
+Object.assign(SPIEGAZIONI, animazioniTerza({ s, scritta, etichetta, vedi, figura, picto, regista, dado, ciclo, cellula }));
+
 // Un video libero dell'archivio Wikimedia Commons: niente pubblicità. Si carica solo quando qualcuno lo chiede,
 // e accanto c'è il link alla sua pagina, dove ci sono autore e licenza.
 function videoLibero(nome) {
@@ -3549,13 +3553,15 @@ export function spiegazione(scopri, fine) {
       scena.append(extra);
     }
     ctrl.vai(k, prima);
-    testo.textContent = p.t;
+    chiudiParola();
+    testo.replaceChildren(...frasePerBambini(p.t, scopri.animazione));
     Array.from(punti.children).forEach((x, j) => { x.className = j < k ? "fatto" : j === k ? "ora" : ""; });
     indietro.disabled = k === 0;
     avanti.textContent = k === passi.length - 1 ? "Inizia l'esercizio ▶" : "Avanti ▶";
     if (impostazioni.voce) parla(p.t, "it");
   }
   function ferma() {
+    chiudiParola();
     ctrl.ferma();
     zitto();
     if (extra) extra.remove();

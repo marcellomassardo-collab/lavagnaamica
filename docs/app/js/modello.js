@@ -100,7 +100,18 @@ export const ANIMAZIONI = {
   "fare-10": "Fare 10 con la ciliegina",
   "togliere-10": "Togliere dal 10",
   "linea-vuota": "La linea vuota dei salti",
-  "moltiplicazione-giapponese": "La moltiplicazione giapponese con le linee"
+  "moltiplicazione-giapponese": "La moltiplicazione giapponese con le linee",
+  scienziato: "Chi è lo scienziato",
+  "metodo-scientifico": "Il metodo scientifico",
+  miscugli: "I miscugli: omogenei ed eterogenei",
+  storico: "Lo storico e i suoi strumenti",
+  fossili: "Come nasce un fossile",
+  mito: "Che cos'è un mito",
+  "tempi-verbo": "I tempi del verbo: passato, presente, futuro",
+  acca: "La lettera H: ho, hai, ha, hanno",
+  doppie: "Le doppie",
+  "confronto-numeri": "Confrontare due numeri",
+  "risolvere-problemi": "Come si risolve un problema"
 };
 
 export const MATERIE = ["Italiano", "Italiano L2", "Matematica", "Scienze", "Storia", "Geografia", "Emozioni", "Inglese", "Arte e immagine", "Musica", "Altro"];

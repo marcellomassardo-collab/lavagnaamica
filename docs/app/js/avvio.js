@@ -699,7 +699,7 @@ function info() {
     el("p", { text: "Pittogrammi: autore Sergio Palao. Origine: ARASAAC (arasaac.org). Licenza: CC BY-NC-SA 4.0. Proprietà: Governo d'Aragona (Spagna)." }),
     el("p", { text: "Carattere corsivo: Playwrite IT Moderna, SIL Open Font License 1.1." }),
     el("p", { text: "Carattere per la lettura: Andika, di SIL International, SIL Open Font License 1.1." }),
-    el("p", { text: "Foto di reperti e monumenti: di pubblico dominio, salvate dentro l'app." }),
+    el("p", { text: "Foto di reperti e monumenti: di pubblico dominio, salvate dentro l'app. Da Wikimedia Commons con licenza CC BY-SA: microscopio di A. Sahoo, Terra primitiva di T. Bertelink (4.0); bilancia di N. Nijaki, termometro e cilindro graduato di Lilly_M (3.0). Australopiteco di R. Schwark, CC0." }),
     el("h2", { text: "Licenze" }),
     el("p", {}, "Il codice è libero, sotto licenza ",
       el("a", { href: "https://github.com/marcellomassardo-collab/lavagnaamica", text: "GNU AGPL-3.0" }),
