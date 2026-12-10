@@ -1150,3 +1150,20 @@ button.logica-tessera:disabled { opacity: .4; }
   font: inherit; font-size: 1.05rem; }
 .cerca-campo:focus { outline: none; border-color: var(--lavagna); box-shadow: 0 0 0 4px var(--lavagna-chiaro); }
 .cerca-esito .tenue { margin: 10px 4px; }
+
+/* ---------- le parole nuove delle spiegazioni ---------- */
+.parola-nuova { font: inherit; color: var(--lavagna); background: var(--evidenzia-chiaro); border: 0; border-bottom: 3px dotted var(--lavagna); border-radius: 8px 8px 0 0; padding: 2px 6px; cursor: pointer; line-height: inherit; }
+.parola-nuova:hover, .parola-nuova:focus-visible { background: var(--evidenzia); color: #1D2329; }
+.parola-velo { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 16px; background: rgba(0, 0, 0, .55); }
+.parola-box { position: relative; width: min(100%, 34em); max-height: 90vh; overflow: auto; padding: 26px 28px; border-radius: 24px; background: var(--carta); color: var(--testo); border: 4px solid #F2B705; text-align: center; font-family: var(--carattere); }
+.parola-box p { margin: 0 0 14px; }
+.parola-box .parola-etichetta { color: var(--tenue); font-weight: 700; }
+.parola-box .parola-nome { font-size: clamp(1.8rem, 1.2rem + 2.4vw, 3rem); font-weight: 800; color: var(--lavagna); line-height: 1.15; }
+.parola-box .parola-significato { font-size: clamp(1.2rem, 1rem + 1vw, 1.8rem); font-weight: 700; line-height: 1.35; }
+.parola-box .parola-esempio { font-size: clamp(1.05rem, .9rem + .7vw, 1.4rem); line-height: 1.4; }
+.parola-chiudi { position: absolute; top: 10px; right: 10px; width: 52px; height: 52px; font-size: 1.5rem; border-radius: 50%; border: 2px solid var(--bordo); background: var(--carta); color: var(--testo); cursor: pointer; }
+.sp-goccia { animation: sp-goccia 3s ease-out infinite; }
+@keyframes sp-goccia { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(-88px); opacity: 0; } }
+.sp-goccia-giu { animation: sp-goccia-giu 1.5s ease-in infinite; }
+@keyframes sp-goccia-giu { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(90px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .sp-goccia, .sp-goccia-giu { animation: none; } }

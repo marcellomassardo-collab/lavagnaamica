@@ -4873,6 +4873,9 @@
    "nota": "Traduzione dal greco e adattamento di Lavagna Amica.",
    "f": "leighton-persefone.jpg",
    "didascalia": "«Il ritorno di Persefone», di Frederic Leighton (1891): Ermes la riporta dalla mamma."
+  },
+  "scopri": {
+   "animazione": "mito"
   }
  },
  {
@@ -13865,6 +13868,9 @@
      "risposta": "SONO INTERE 13 UOVA."
     }
    ]
+  },
+  "scopri": {
+   "animazione": "risolvere-problemi"
   }
  },
  {
@@ -15229,7 +15235,7 @@
    ]
   },
   "scopri": {
-   "animazione": "retta-numeri"
+   "animazione": "confronto-numeri"
   }
  },
  {
@@ -23928,6 +23934,9 @@
      ]
     }
    ]
+  },
+  "scopri": {
+   "animazione": "fossili"
   }
  },
  {
@@ -23983,6 +23992,9 @@
      ]
     }
    ]
+  },
+  "scopri": {
+   "animazione": "fossili"
   }
  },
  {
@@ -24788,6 +24800,9 @@
      ]
     }
    ]
+  },
+  "scopri": {
+   "animazione": "fossili"
   }
  },
  {
@@ -28525,6 +28540,1024 @@
   },
   "scopri": {
    "animazione": "empatia"
+  }
+ },
+ {
+  "id": "scienziato-chi",
+  "materia": "Scienze",
+  "livello": 2,
+  "titolo": "Chi è lo scienziato?",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Collega ogni scienziato con quello che studia.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "il botanico"
+     },
+     {
+      "t": "le piante"
+     }
+    ],
+    [
+     {
+      "t": "lo zoologo"
+     },
+     {
+      "t": "gli animali"
+     }
+    ],
+    [
+     {
+      "t": "il chimico"
+     },
+     {
+      "t": "le sostanze"
+     }
+    ],
+    [
+     {
+      "t": "l'astronomo"
+     },
+     {
+      "t": "le stelle e i pianeti"
+     }
+    ],
+    [
+     {
+      "t": "il geologo"
+     },
+     {
+      "t": "le rocce"
+     }
+    ]
+   ]
+  },
+  "scopri": {
+   "animazione": "scienziato"
+  }
+ },
+ {
+  "id": "scienziato-strumenti",
+  "materia": "Scienze",
+  "livello": 2,
+  "titolo": "Gli strumenti dello scienziato",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Scegli lo strumento giusto.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Voglio vedere una cellula. Che cosa uso?"
+     },
+     "giusta": {
+      "t": "il microscopio"
+     },
+     "sbagliate": [
+      {
+       "t": "la bilancia"
+      },
+      {
+       "t": "il termometro"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Voglio sapere quanto pesa un sasso. Che cosa uso?"
+     },
+     "giusta": {
+      "t": "la bilancia"
+     },
+     "sbagliate": [
+      {
+       "t": "il microscopio"
+      },
+      {
+       "t": "il cilindro graduato"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Voglio sapere quanto è calda l'acqua. Che cosa uso?"
+     },
+     "giusta": {
+      "t": "il termometro"
+     },
+     "sbagliate": [
+      {
+       "t": "la bilancia"
+      },
+      {
+       "t": "il microscopio"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Voglio sapere quanta acqua c'è. Che cosa uso?"
+     },
+     "giusta": {
+      "t": "il cilindro graduato"
+     },
+     "sbagliate": [
+      {
+       "t": "il termometro"
+      },
+      {
+       "t": "il microscopio"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "scienziato"
+  }
+ },
+ {
+  "id": "metodo-scientifico",
+  "materia": "Scienze",
+  "livello": 2,
+  "titolo": "Il metodo scientifico",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine i passi dello scienziato.",
+  "dati": {
+   "passi": [
+    {
+     "t": "osservazione: guardo e mi faccio una domanda"
+    },
+    {
+     "t": "ipotesi: penso a una risposta"
+    },
+    {
+     "t": "esperimento: faccio una prova"
+    },
+    {
+     "t": "conclusione: dico che cosa ho scoperto"
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "metodo-scientifico"
+  }
+ },
+ {
+  "id": "metodo-scientifico-che-passo",
+  "materia": "Scienze",
+  "livello": 3,
+  "titolo": "Che passo è? Il metodo scientifico",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Una pianta sta male. Che passo del metodo scientifico è?",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "«La pianta ha le foglie gialle. Perché?»"
+     },
+     "giusta": {
+      "t": "osservazione"
+     },
+     "sbagliate": [
+      {
+       "t": "ipotesi"
+      },
+      {
+       "t": "conclusione"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "«Forse le manca l'acqua.»"
+     },
+     "giusta": {
+      "t": "ipotesi"
+     },
+     "sbagliate": [
+      {
+       "t": "esperimento"
+      },
+      {
+       "t": "conclusione"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "«Do l'acqua a una pianta gialla e a un'altra uguale no. Poi guardo.»"
+     },
+     "giusta": {
+      "t": "esperimento"
+     },
+     "sbagliate": [
+      {
+       "t": "ipotesi"
+      },
+      {
+       "t": "osservazione"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "«La pianta con l'acqua sta meglio: le mancava l'acqua.»"
+     },
+     "giusta": {
+      "t": "conclusione"
+     },
+     "sbagliate": [
+      {
+       "t": "ipotesi"
+      },
+      {
+       "t": "esperimento"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "metodo-scientifico"
+  }
+ },
+ {
+  "id": "miscugli-omogenei-eterogenei",
+  "materia": "Scienze",
+  "livello": 2,
+  "titolo": "Omogeneo o eterogeneo?",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "Vedi le parti diverse? Metti ogni miscuglio nel suo gruppo.",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "OMOGENEO",
+     "elementi": [
+      {
+       "t": "acqua e sale"
+      },
+      {
+       "t": "acqua e zucchero"
+      },
+      {
+       "t": "tè filtrato"
+      },
+      {
+       "t": "acqua e sciroppo"
+      }
+     ]
+    },
+    {
+     "nome": "ETEROGENEO",
+     "elementi": [
+      {
+       "t": "acqua e sabbia"
+      },
+      {
+       "t": "acqua e olio"
+      },
+      {
+       "t": "insalata mista"
+      },
+      {
+       "t": "minestrone"
+      },
+      {
+       "t": "sassi e terra"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "miscugli"
+  }
+ },
+ {
+  "id": "miscugli-separare",
+  "materia": "Scienze",
+  "livello": 3,
+  "titolo": "Come separo il miscuglio?",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Scegli il modo giusto.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Acqua e sabbia"
+     },
+     "giusta": {
+      "t": "con un filtro"
+     },
+     "sbagliate": [
+      {
+       "t": "con una calamita"
+      },
+      {
+       "t": "non si può"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Acqua e sale sciolto"
+     },
+     "giusta": {
+      "t": "faccio evaporare l'acqua"
+     },
+     "sbagliate": [
+      {
+       "t": "con un filtro"
+      },
+      {
+       "t": "con un colino"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Pasta e acqua"
+     },
+     "giusta": {
+      "t": "con uno scolapasta"
+     },
+     "sbagliate": [
+      {
+       "t": "faccio evaporare la pasta"
+      },
+      {
+       "t": "con una calamita"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Chiodi di ferro e segatura"
+     },
+     "giusta": {
+      "t": "con una calamita"
+     },
+     "sbagliate": [
+      {
+       "t": "faccio evaporare i chiodi"
+      },
+      {
+       "t": "non si può"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "miscugli"
+  }
+ },
+ {
+  "id": "miscugli-vero-falso",
+  "materia": "Scienze",
+  "livello": 3,
+  "titolo": "Verifica · I miscugli",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Scegli la risposta giusta.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Che cos'è un miscuglio?"
+     },
+     "giusta": {
+      "t": "due o più sostanze insieme"
+     },
+     "sbagliate": [
+      {
+       "t": "una sostanza sola"
+      },
+      {
+       "t": "uno strumento"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "In un miscuglio eterogeneo…"
+     },
+     "giusta": {
+      "t": "vedo le parti diverse"
+     },
+     "sbagliate": [
+      {
+       "t": "non vedo le parti diverse"
+      },
+      {
+       "t": "c'è sempre l'acqua"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "L'acqua zuccherata è un miscuglio…"
+     },
+     "giusta": {
+      "t": "omogeneo"
+     },
+     "sbagliate": [
+      {
+       "t": "eterogeneo"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Dov'è lo zucchero sciolto nell'acqua?"
+     },
+     "giusta": {
+      "t": "in tutta l'acqua, in particelle piccolissime"
+     },
+     "sbagliate": [
+      {
+       "t": "non c'è più"
+      },
+      {
+       "t": "solo sul fondo"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "L'olio nell'acqua…"
+     },
+     "giusta": {
+      "t": "resta sopra"
+     },
+     "sbagliate": [
+      {
+       "t": "si scioglie"
+      },
+      {
+       "t": "diventa acqua"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "miscugli"
+  }
+ },
+ {
+  "id": "storico-strumenti",
+  "materia": "Storia",
+  "livello": 2,
+  "titolo": "Gli strumenti dello storico",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Collega ogni strumento con quello che fa.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "la linea del tempo"
+     },
+     {
+      "t": "mette i fatti in ordine"
+     }
+    ],
+    [
+     {
+      "t": "le fonti"
+     },
+     {
+      "t": "sono le tracce del passato"
+     }
+    ],
+    [
+     {
+      "t": "gli archivi e i musei"
+     },
+     {
+      "t": "conservano documenti e reperti"
+     }
+    ],
+    [
+     {
+      "t": "la carta geostorica"
+     },
+     {
+      "t": "mostra dove sono successi i fatti"
+     }
+    ]
+   ]
+  },
+  "scopri": {
+   "animazione": "storico"
+  }
+ },
+ {
+  "id": "storico-aiutanti",
+  "materia": "Storia",
+  "livello": 2,
+  "titolo": "Chi aiuta lo storico?",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Collega ogni studioso con quello che fa.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "l'archeologo"
+     },
+     {
+      "t": "scava e trova gli oggetti"
+     }
+    ],
+    [
+     {
+      "t": "il paleontologo"
+     },
+     {
+      "t": "studia i fossili"
+     }
+    ],
+    [
+     {
+      "t": "il geologo"
+     },
+     {
+      "t": "studia le rocce"
+     }
+    ],
+    [
+     {
+      "t": "l'antropologo"
+     },
+     {
+      "t": "studia l'essere umano"
+     }
+    ]
+   ]
+  },
+  "scopri": {
+   "animazione": "storico"
+  }
+ },
+ {
+  "id": "fossili-in-ordine",
+  "materia": "Storia",
+  "livello": 2,
+  "titolo": "Come nasce un fossile: metti in ordine",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine le tappe.",
+  "dati": {
+   "passi": [
+    {
+     "t": "l'animale muore in fondo al mare"
+    },
+    {
+     "t": "le parti morbide spariscono"
+    },
+    {
+     "t": "fango e sabbia lo coprono"
+    },
+    {
+     "t": "le parti dure diventano pietra"
+    },
+    {
+     "t": "il fossile torna in superficie"
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "fossili"
+  }
+ },
+ {
+  "id": "mito-o-favola",
+  "materia": "Italiano",
+  "livello": 3,
+  "titolo": "Mito o favola?",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "Metti ogni frase nel suo gruppo.",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "MITO",
+     "elementi": [
+      {
+       "t": "spiega l'origine di una cosa"
+      },
+      {
+       "t": "ci sono dèi ed eroi"
+      },
+      {
+       "t": "Persefone e le stagioni"
+      },
+      {
+       "t": "Aracne diventa il primo ragno"
+      }
+     ]
+    },
+    {
+     "nome": "FAVOLA",
+     "elementi": [
+      {
+       "t": "gli animali parlano"
+      },
+      {
+       "t": "alla fine c'è la morale"
+      },
+      {
+       "t": "la volpe e l'uva"
+      },
+      {
+       "t": "la lepre e la tartaruga"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "mito"
+  }
+ },
+ {
+  "id": "verbi-ieri-oggi-domani",
+  "materia": "Italiano",
+  "livello": 2,
+  "titolo": "Ieri, oggi o domani?",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Quando succede?",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Io mangio la mela."
+     },
+     "giusta": {
+      "t": "oggi"
+     },
+     "sbagliate": [
+      {
+       "t": "ieri"
+      },
+      {
+       "t": "domani"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Io ho giocato a palla."
+     },
+     "giusta": {
+      "t": "ieri"
+     },
+     "sbagliate": [
+      {
+       "t": "oggi"
+      },
+      {
+       "t": "domani"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Io andrò al mare."
+     },
+     "giusta": {
+      "t": "domani"
+     },
+     "sbagliate": [
+      {
+       "t": "ieri"
+      },
+      {
+       "t": "oggi"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Sara ha letto un libro."
+     },
+     "giusta": {
+      "t": "ieri"
+     },
+     "sbagliate": [
+      {
+       "t": "oggi"
+      },
+      {
+       "t": "domani"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Noi scriveremo una lettera."
+     },
+     "giusta": {
+      "t": "domani"
+     },
+     "sbagliate": [
+      {
+       "t": "ieri"
+      },
+      {
+       "t": "oggi"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Adesso il cane dorme."
+     },
+     "giusta": {
+      "t": "oggi"
+     },
+     "sbagliate": [
+      {
+       "t": "ieri"
+      },
+      {
+       "t": "domani"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "tempi-verbo"
+  }
+ },
+ {
+  "id": "verbi-tempi",
+  "materia": "Italiano",
+  "livello": 3,
+  "titolo": "Passato, presente o futuro?",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "Metti ogni verbo nel suo tempo.",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "PASSATO",
+     "elementi": [
+      {
+       "t": "ho mangiato"
+      },
+      {
+       "t": "hai corso"
+      },
+      {
+       "t": "siamo andati"
+      },
+      {
+       "t": "giocavo"
+      }
+     ]
+    },
+    {
+     "nome": "PRESENTE",
+     "elementi": [
+      {
+       "t": "mangio"
+      },
+      {
+       "t": "corri"
+      },
+      {
+       "t": "andiamo"
+      },
+      {
+       "t": "gioco"
+      }
+     ]
+    },
+    {
+     "nome": "FUTURO",
+     "elementi": [
+      {
+       "t": "mangerò"
+      },
+      {
+       "t": "correrai"
+      },
+      {
+       "t": "andremo"
+      },
+      {
+       "t": "giocherò"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "tempi-verbo"
+  }
+ },
+ {
+  "id": "acca-ho-o",
+  "materia": "Italiano",
+  "livello": 2,
+  "titolo": "Con l'H o senza? HO, O, HA, A",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Scegli la parola giusta. Prova il trucco di «avevo».",
+  "dati": {
+   "frasi": [
+    "Io [ho] fame.",
+    "Vuoi la mela [o] la pera?",
+    "Sara [ha] un cane.",
+    "Vado [a] casa.",
+    "Io [ho] un libro nuovo.",
+    "Il gatto [ha] sete.",
+    "Andiamo [a] scuola.",
+    "Sei alto [o] basso?"
+   ]
+  },
+  "scopri": {
+   "animazione": "acca"
+  }
+ },
+ {
+  "id": "acca-hai-hanno",
+  "materia": "Italiano",
+  "livello": 3,
+  "titolo": "Con l'H o senza? HAI, AI, HANNO, ANNO",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Scegli la parola giusta. Prova il trucco di «avevi» e «avevano».",
+  "dati": {
+   "frasi": [
+    "Tu [hai] una penna.",
+    "Andiamo [ai] giardini.",
+    "I bambini [hanno] sete.",
+    "Un [anno] ha dodici mesi.",
+    "Tu [hai] ragione.",
+    "Do il latte [ai] gatti.",
+    "I cani [hanno] la coda.",
+    "L'[anno] prossimo vado in quarta."
+   ]
+  },
+  "scopri": {
+   "animazione": "acca"
+  }
+ },
+ {
+  "id": "doppie-quale",
+  "materia": "Italiano",
+  "livello": 2,
+  "titolo": "Una o due? Le doppie",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Guarda la figura: quale parola è giusta?",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "",
+      "p": 3241
+     },
+     "giusta": {
+      "t": "palla"
+     },
+     "sbagliate": [
+      {
+       "t": "pala"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "",
+      "p": 2867
+     },
+     "giusta": {
+      "t": "pala"
+     },
+     "sbagliate": [
+      {
+       "t": "palla"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "",
+      "p": 6964
+     },
+     "giusta": {
+      "t": "casa"
+     },
+     "sbagliate": [
+      {
+       "t": "cassa"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "",
+      "p": 2677
+     },
+     "giusta": {
+      "t": "cassa"
+     },
+     "sbagliate": [
+      {
+       "t": "casa"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "",
+      "p": 7114
+     },
+     "giusta": {
+      "t": "gatto"
+     },
+     "sbagliate": [
+      {
+       "t": "gato"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "",
+      "p": 2462
+     },
+     "giusta": {
+      "t": "mela"
+     },
+     "sbagliate": [
+      {
+       "t": "mella"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "",
+      "p": 2572
+     },
+     "giusta": {
+      "t": "cappello"
+     },
+     "sbagliate": [
+      {
+       "t": "capello"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "",
+      "p": 2633
+     },
+     "giusta": {
+      "t": "sette"
+     },
+     "sbagliate": [
+      {
+       "t": "sete"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "doppie"
   }
  }
 ]
