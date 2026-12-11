@@ -29559,5 +29559,913 @@
   "scopri": {
    "animazione": "doppie"
   }
+ },
+ {
+  "id": "lettura-corvo-volpe",
+  "titolo": "Favola · Il corvo e la volpe",
+  "scrittura": "doppio",
+  "tipo": "brano",
+  "gioco": "brano",
+  "consegna": "Leggi con calma, poi rispondi alle domande.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "livello": 3,
+   "testo": [
+    "Un corvo aveva rubato un pezzo di formaggio e si era posato sul ramo di un albero per mangiarlo in pace.",
+    "Una volpe affamata lo vide. Voleva quel formaggio, ma non sapeva arrampicarsi. Allora pensò a un trucco.",
+    "«Che belle penne lucide hai!» gli disse. «Sei l'uccello più bello del bosco. Se anche la tua voce è bella, devi essere il re degli uccelli!»",
+    "Il corvo era così contento dei complimenti che volle subito far sentire la sua voce. Aprì il becco e gridò: «Cra! Cra!»",
+    "Il formaggio cadde a terra. La volpe lo prese al volo e disse ridendo: «Caro corvo, la voce ce l'hai. Ti manca un po' di cervello!»",
+    "Non fidarti di chi ti fa troppi complimenti: forse vuole qualcosa da te."
+   ],
+   "domande": [
+    {
+     "d": "Dove si era posato il corvo?",
+     "giusta": "su un ramo",
+     "sbagliate": [
+      "su un tetto",
+      "a terra"
+     ]
+    },
+    {
+     "d": "Perché la volpe fa i complimenti al corvo?",
+     "giusta": "vuole il formaggio",
+     "sbagliate": [
+      "vuole un amico",
+      "ama la musica"
+     ]
+    },
+    {
+     "d": "Perché cade il formaggio?",
+     "giusta": "il corvo apre il becco",
+     "sbagliate": [
+      "tira vento",
+      "la volpe scuote l'albero"
+     ]
+    },
+    {
+     "d": "Che cosa insegna la favola?",
+     "giusta": "non fidarti di troppi complimenti",
+     "sbagliate": [
+      "non mangiare sugli alberi",
+      "canta sempre forte"
+     ]
+    }
+   ],
+   "autore": "Esopo",
+   "opera": "Favole",
+   "anno": "VI secolo a.C.",
+   "nota": "Adattamento di Lavagna Amica.",
+   "f": "lettura-corvo-volpe.jpg",
+   "didascalia": "Illustrazione di Grandville (1838)."
+  }
+ },
+ {
+  "id": "riordina-corvo-volpe",
+  "titolo": "Il corvo e la volpe: riordina la storia",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine la storia.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "passi": [
+    {
+     "t": "Il corvo ruba un pezzo di formaggio."
+    },
+    {
+     "t": "La volpe vede il corvo sul ramo."
+    },
+    {
+     "t": "La volpe fa tanti complimenti al corvo."
+    },
+    {
+     "t": "Il corvo apre il becco per cantare."
+    },
+    {
+     "t": "La volpe prende il formaggio."
+    }
+   ]
+  }
+ },
+ {
+  "id": "parole-corvo-volpe",
+  "titolo": "Il corvo e la volpe: la parola che manca",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Scegli dalla lista la parola che manca.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "frasi": [
+    "Il corvo era su un [ramo].",
+    "La volpe era molto [affamata].",
+    "Le penne del corvo erano [lucide].",
+    "Il corvo aprì il [becco].",
+    "Il formaggio cadde a [terra]."
+   ],
+   "extra": [
+    "nido"
+   ]
+  }
+ },
+ {
+  "id": "lettura-volpe-cicogna",
+  "titolo": "Favola · La volpe e la cicogna",
+  "scrittura": "doppio",
+  "tipo": "brano",
+  "gioco": "brano",
+  "consegna": "Leggi con calma, poi rispondi alle domande.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "livello": 3,
+   "testo": [
+    "Un giorno la volpe invitò a cena la cicogna. Voleva farle uno scherzo: servì la minestra in un piatto largo e basso.",
+    "La cicogna, con il suo becco lungo e sottile, non riuscì a prendere nemmeno un goccio. La volpe invece leccò tutto il piatto.",
+    "La cicogna tornò a casa con la pancia vuota, ma non si arrabbiò. «Domani vieni tu a cena da me» disse alla volpe.",
+    "La sera dopo la cicogna preparò un cibo profumato e lo mise in un vaso alto, con il collo stretto.",
+    "La cicogna infilava il becco nel vaso e mangiava. La volpe poteva solo leccare il vaso da fuori: il suo muso non entrava!",
+    "Allora la volpe capì. Non fare agli altri quello che non vuoi che gli altri facciano a te."
+   ],
+   "domande": [
+    {
+     "d": "Dove mette la minestra la volpe?",
+     "giusta": "in un piatto basso",
+     "sbagliate": [
+      "in un vaso alto",
+      "in un bicchiere"
+     ]
+    },
+    {
+     "d": "Perché la cicogna non riesce a mangiare?",
+     "giusta": "ha il becco lungo",
+     "sbagliate": [
+      "non ha fame",
+      "la minestra scotta"
+     ]
+    },
+    {
+     "d": "Perché la cicogna usa un vaso stretto?",
+     "giusta": "per rispondere allo scherzo",
+     "sbagliate": [
+      "non ha piatti",
+      "il vaso è più bello"
+     ]
+    },
+    {
+     "d": "Che cosa capisce la volpe alla fine?",
+     "giusta": "che ha sbagliato",
+     "sbagliate": [
+      "che ama la minestra",
+      "che la cicogna è cattiva"
+     ]
+    }
+   ],
+   "autore": "Fedro",
+   "opera": "Favole",
+   "anno": "I secolo d.C.",
+   "nota": "Adattamento di Lavagna Amica.",
+   "f": "lettura-volpe-cicogna.jpg",
+   "didascalia": "Illustrazione di Arthur Rackham (1912)."
+  }
+ },
+ {
+  "id": "riordina-volpe-cicogna",
+  "titolo": "La volpe e la cicogna: riordina la storia",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine la storia.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "passi": [
+    {
+     "t": "La volpe invita a cena la cicogna."
+    },
+    {
+     "t": "La cicogna non riesce a mangiare nel piatto."
+    },
+    {
+     "t": "La cicogna invita a cena la volpe."
+    },
+    {
+     "t": "La cicogna mette il cibo in un vaso stretto."
+    },
+    {
+     "t": "La volpe resta senza cena."
+    }
+   ]
+  }
+ },
+ {
+  "id": "parole-volpe-cicogna",
+  "titolo": "La volpe e la cicogna: la parola che manca",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Scegli dalla lista la parola che manca.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "frasi": [
+    "Il piatto della volpe era [basso].",
+    "Il becco della cicogna è [lungo].",
+    "La cicogna tornò a casa con la pancia [vuota].",
+    "Il vaso aveva il collo [stretto].",
+    "Il muso della volpe non [entrava]."
+   ],
+   "extra": [
+    "pieno"
+   ]
+  }
+ },
+ {
+  "id": "lettura-cornacchia-brocca",
+  "titolo": "Favola · La cornacchia e la brocca",
+  "scrittura": "doppio",
+  "tipo": "brano",
+  "gioco": "brano",
+  "consegna": "Leggi con calma, poi rispondi alle domande.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "livello": 3,
+   "testo": [
+    "Era estate e faceva molto caldo. Una cornacchia volava da ore e aveva una gran sete.",
+    "Finalmente vide una brocca, cioè un vaso per l'acqua. Dentro c'era l'acqua, ma era poca, proprio sul fondo.",
+    "La cornacchia infilò il becco, ma non arrivava all'acqua. Provò a rovesciare la brocca, ma era troppo pesante.",
+    "Allora si fermò a pensare. Vicino alla brocca c'erano tanti sassolini. Ne prese uno con il becco e lo fece cadere dentro. Poi un altro, e un altro ancora.",
+    "A ogni sassolino l'acqua saliva un poco. Alla fine arrivò vicino al bordo, e la cornacchia bevve felice.",
+    "Con la pazienza e con l'intelligenza si risolvono anche i problemi difficili."
+   ],
+   "domande": [
+    {
+     "d": "Perché la cornacchia cercava l'acqua?",
+     "giusta": "aveva sete",
+     "sbagliate": [
+      "voleva lavarsi",
+      "voleva pescare"
+     ]
+    },
+    {
+     "d": "Perché non riusciva a bere?",
+     "giusta": "l'acqua era sul fondo",
+     "sbagliate": [
+      "l'acqua era sporca",
+      "la brocca era rotta"
+     ]
+    },
+    {
+     "d": "Che cosa mette nella brocca?",
+     "giusta": "dei sassolini",
+     "sbagliate": [
+      "delle foglie",
+      "altra acqua"
+     ]
+    },
+    {
+     "d": "Com'è la cornacchia della favola?",
+     "giusta": "paziente e intelligente",
+     "sbagliate": [
+      "pigra e triste",
+      "furba e cattiva"
+     ]
+    }
+   ],
+   "autore": "Esopo",
+   "opera": "Favole",
+   "anno": "VI secolo a.C.",
+   "nota": "Adattamento di Lavagna Amica.",
+   "f": "lettura-cornacchia-brocca.jpg",
+   "didascalia": "Illustrazione di Arthur Rackham (1912)."
+  }
+ },
+ {
+  "id": "riordina-cornacchia-brocca",
+  "titolo": "La cornacchia e la brocca: riordina la storia",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine la storia.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "passi": [
+    {
+     "t": "La cornacchia ha molta sete."
+    },
+    {
+     "t": "Trova una brocca con poca acqua."
+    },
+    {
+     "t": "Prova a rovesciare la brocca."
+    },
+    {
+     "t": "Fa cadere i sassolini nella brocca."
+    },
+    {
+     "t": "L'acqua sale e la cornacchia beve."
+    }
+   ]
+  }
+ },
+ {
+  "id": "parole-cornacchia-brocca",
+  "titolo": "La cornacchia e la brocca: la parola che manca",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Scegli dalla lista la parola che manca.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "frasi": [
+    "La cornacchia aveva una gran [sete].",
+    "L'acqua era sul [fondo] della brocca.",
+    "La brocca era troppo [pesante].",
+    "La cornacchia prese un [sassolino].",
+    "A poco a poco l'acqua [saliva]."
+   ],
+   "extra": [
+    "ramo"
+   ]
+  }
+ },
+ {
+  "id": "lettura-al-lupo",
+  "titolo": "Favola · Al lupo! Al lupo!",
+  "scrittura": "doppio",
+  "tipo": "brano",
+  "gioco": "brano",
+  "consegna": "Leggi con calma, poi rispondi alle domande.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "livello": 3,
+   "testo": [
+    "Un giovane pastore portava ogni giorno le pecore al pascolo, vicino al villaggio. Ma si annoiava.",
+    "Un giorno, per fare uno scherzo, gridò: «Al lupo! Al lupo!» La gente del villaggio lasciò il lavoro e corse ad aiutarlo. Ma il lupo non c'era, e il pastore rideva.",
+    "Qualche giorno dopo lo fece di nuovo. La gente corse ancora, e ancora il pastore rise di loro.",
+    "Poi, una sera, il lupo arrivò davvero. Il pastore, spaventato, gridò con tutta la voce: «Al lupo! Al lupo! Aiuto!»",
+    "Ma nessuno si mosse. «Sarà un altro scherzo» pensò la gente. E il lupo portò via le pecore.",
+    "Chi dice sempre bugie non viene creduto nemmeno quando dice la verità."
+   ],
+   "domande": [
+    {
+     "d": "Perché il pastore grida la prima volta?",
+     "giusta": "per fare uno scherzo",
+     "sbagliate": [
+      "vede il lupo",
+      "ha perso una pecora"
+     ]
+    },
+    {
+     "d": "Che cosa fa la gente la prima volta?",
+     "giusta": "corre ad aiutarlo",
+     "sbagliate": [
+      "resta a casa",
+      "chiama il lupo"
+     ]
+    },
+    {
+     "d": "Perché alla fine nessuno lo aiuta?",
+     "giusta": "non gli credono più",
+     "sbagliate": [
+      "dormono tutti",
+      "hanno paura"
+     ]
+    },
+    {
+     "d": "Che cosa insegna la favola?",
+     "giusta": "a dire la verità",
+     "sbagliate": [
+      "a correre veloce",
+      "a gridare forte"
+     ]
+    }
+   ],
+   "autore": "Esopo",
+   "opera": "Favole",
+   "anno": "VI secolo a.C.",
+   "nota": "Adattamento di Lavagna Amica.",
+   "f": "lettura-al-lupo.jpg",
+   "didascalia": "Illustrazione di Francis Barlow (1687)."
+  }
+ },
+ {
+  "id": "riordina-al-lupo",
+  "titolo": "Al lupo! Al lupo!: riordina la storia",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine la storia.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "passi": [
+    {
+     "t": "Il pastore si annoia con le pecore."
+    },
+    {
+     "t": "Grida «Al lupo!» per scherzo e la gente corre."
+    },
+    {
+     "t": "Fa lo stesso scherzo un'altra volta."
+    },
+    {
+     "t": "Il lupo arriva davvero."
+    },
+    {
+     "t": "Nessuno crede al pastore."
+    }
+   ]
+  }
+ },
+ {
+  "id": "parole-al-lupo",
+  "titolo": "Al lupo! Al lupo!: la parola che manca",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Scegli dalla lista la parola che manca.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "frasi": [
+    "Il pastore portava le [pecore] al pascolo.",
+    "Per [scherzo] gridò: «Al lupo!»",
+    "La gente lasciò il [lavoro] e corse.",
+    "Una sera il [lupo] arrivò davvero.",
+    "Chi dice bugie non viene [creduto]."
+   ],
+   "extra": [
+    "gatto"
+   ]
+  }
+ },
+ {
+  "id": "lettura-prometeo",
+  "titolo": "Mito · Prometeo e il fuoco",
+  "scrittura": "doppio",
+  "tipo": "brano",
+  "gioco": "brano",
+  "consegna": "Leggi con calma, poi rispondi alle domande.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "livello": 3,
+   "testo": [
+    "Tanto tempo fa gli uomini non avevano il fuoco. Di notte avevano freddo e paura, e mangiavano solo cibo crudo.",
+    "Il fuoco era degli dèi. Zeus, il re degli dèi, non voleva darlo agli uomini.",
+    "Il titano Prometeo voleva bene agli uomini e decise di aiutarli. In segreto rubò una scintilla di fuoco e la nascose dentro il gambo vuoto di una pianta.",
+    "Poi la portò sulla terra. Gli uomini impararono a scaldarsi, a cuocere il cibo e a lavorare i metalli.",
+    "Quando Zeus vide i fuochi accesi sulla terra, si arrabbiò moltissimo. Fece legare Prometeo a una montagna. Solo molto tempo dopo l'eroe Eracle lo liberò.",
+    "Così gli antichi Greci spiegavano come gli uomini avevano avuto il fuoco."
+   ],
+   "domande": [
+    {
+     "d": "Di chi era il fuoco all'inizio?",
+     "giusta": "degli dèi",
+     "sbagliate": [
+      "degli uomini",
+      "dei mostri"
+     ]
+    },
+    {
+     "d": "Dove nasconde il fuoco Prometeo?",
+     "giusta": "nel gambo di una pianta",
+     "sbagliate": [
+      "in una grotta",
+      "sotto un sasso"
+     ]
+    },
+    {
+     "d": "Perché Prometeo ruba il fuoco?",
+     "giusta": "vuole aiutare gli uomini",
+     "sbagliate": [
+      "ha freddo",
+      "vuole diventare re"
+     ]
+    },
+    {
+     "d": "Che cosa spiega questo mito?",
+     "giusta": "l'origine del fuoco",
+     "sbagliate": [
+      "perché c'è la notte",
+      "come nascono le piante"
+     ]
+    }
+   ],
+   "autore": "Esiodo",
+   "opera": "Teogonia; Opere e giorni",
+   "anno": "VIII-VII secolo a.C.",
+   "nota": "Adattamento di Lavagna Amica.",
+   "f": "lettura-prometeo.jpg",
+   "didascalia": "«Prometeo porta il fuoco agli uomini», di Heinrich Füger (1817)."
+  },
+  "scopri": {
+   "animazione": "mito"
+  }
+ },
+ {
+  "id": "riordina-prometeo",
+  "titolo": "Prometeo e il fuoco: riordina la storia",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine la storia.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "passi": [
+    {
+     "t": "Gli uomini vivono senza il fuoco."
+    },
+    {
+     "t": "Prometeo ruba una scintilla agli dèi."
+    },
+    {
+     "t": "Gli uomini imparano a usare il fuoco."
+    },
+    {
+     "t": "Zeus si arrabbia e punisce Prometeo."
+    },
+    {
+     "t": "Eracle libera Prometeo."
+    }
+   ]
+  }
+ },
+ {
+  "id": "parole-prometeo",
+  "titolo": "Prometeo e il fuoco: la parola che manca",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Scegli dalla lista la parola che manca.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "frasi": [
+    "Senza fuoco gli uomini avevano [freddo].",
+    "Il re degli dèi era [Zeus].",
+    "Prometeo rubò una [scintilla].",
+    "Con il fuoco gli uomini cuociono il [cibo].",
+    "Prometeo fu legato a una [montagna]."
+   ],
+   "extra": [
+    "mare"
+   ]
+  }
+ },
+ {
+  "id": "lettura-pandora",
+  "titolo": "Mito · Il vaso di Pandora",
+  "scrittura": "doppio",
+  "tipo": "brano",
+  "gioco": "brano",
+  "consegna": "Leggi con calma, poi rispondi alle domande.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "livello": 3,
+   "testo": [
+    "All'inizio, raccontavano gli antichi Greci, sulla terra non c'erano malattie né dolori.",
+    "Zeus era arrabbiato con gli uomini, perché avevano avuto il fuoco. Allora fece creare una ragazza bellissima, Pandora, e le diede un grande vaso chiuso.",
+    "«Non aprirlo mai!» le ordinò. Pandora però era molto curiosa. Che cosa c'era dentro? Ci pensava tutto il giorno.",
+    "Un giorno non resistette più e sollevò il coperchio. Subito uscirono dal vaso tutti i mali: le malattie, la fatica, la tristezza, l'invidia. E volarono per tutto il mondo.",
+    "Pandora, spaventata, richiuse il vaso in fretta. Dentro era rimasta una cosa sola: la speranza.",
+    "Così gli antichi spiegavano perché nel mondo ci sono i mali, e perché anche nei momenti difficili ci resta la speranza."
+   ],
+   "domande": [
+    {
+     "d": "Che cosa ordina Zeus a Pandora?",
+     "giusta": "di non aprire il vaso",
+     "sbagliate": [
+      "di rompere il vaso",
+      "di regalare il vaso"
+     ]
+    },
+    {
+     "d": "Perché Pandora apre il vaso?",
+     "giusta": "è curiosa",
+     "sbagliate": [
+      "ha fame",
+      "è arrabbiata"
+     ]
+    },
+    {
+     "d": "Che cosa esce dal vaso?",
+     "giusta": "tutti i mali",
+     "sbagliate": [
+      "dei fiori",
+      "il fuoco"
+     ]
+    },
+    {
+     "d": "Che cosa resta dentro il vaso?",
+     "giusta": "la speranza",
+     "sbagliate": [
+      "la tristezza",
+      "niente"
+     ]
+    }
+   ],
+   "autore": "Esiodo",
+   "opera": "Opere e giorni",
+   "anno": "VIII-VII secolo a.C.",
+   "nota": "Adattamento di Lavagna Amica.",
+   "f": "lettura-pandora.jpg",
+   "didascalia": "«Pandora», di John William Waterhouse (1896). Nel mito era un vaso: il pittore ha dipinto una cassetta."
+  },
+  "scopri": {
+   "animazione": "mito"
+  }
+ },
+ {
+  "id": "riordina-pandora",
+  "titolo": "Il vaso di Pandora: riordina la storia",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine la storia.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "passi": [
+    {
+     "t": "Sulla terra non ci sono i mali."
+    },
+    {
+     "t": "Zeus dà a Pandora un vaso chiuso."
+    },
+    {
+     "t": "Pandora solleva il coperchio."
+    },
+    {
+     "t": "I mali volano per tutto il mondo."
+    },
+    {
+     "t": "Nel vaso resta la speranza."
+    }
+   ]
+  }
+ },
+ {
+  "id": "parole-pandora",
+  "titolo": "Il vaso di Pandora: la parola che manca",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Scegli dalla lista la parola che manca.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "frasi": [
+    "Zeus diede a Pandora un [vaso] chiuso.",
+    "Pandora era molto [curiosa].",
+    "Pandora sollevò il [coperchio].",
+    "Dal vaso uscirono tutti i [mali].",
+    "Dentro rimase la [speranza]."
+   ],
+   "extra": [
+    "chiave"
+   ]
+  }
+ },
+ {
+  "id": "lettura-eco-narciso",
+  "titolo": "Mito · Eco e Narciso",
+  "scrittura": "doppio",
+  "tipo": "brano",
+  "gioco": "brano",
+  "consegna": "Leggi con calma, poi rispondi alle domande.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "livello": 3,
+   "testo": [
+    "Eco era una ninfa, cioè una giovane dea dei boschi, e parlava sempre. Un giorno fece arrabbiare la dea Giunone, che la punì: da allora poteva ripetere solo le ultime parole degli altri.",
+    "Eco si innamorò di Narciso, un ragazzo bellissimo. Narciso però non voleva bene a nessuno.",
+    "Un giorno Narciso, nel bosco, gridò: «C'è qualcuno qui?» «Qui!» rispose Eco, e gli corse incontro. Ma lui la mandò via.",
+    "Eco, triste, si nascose tra le montagne. Di lei rimase solo la voce, che ripete le nostre ultime parole.",
+    "Narciso, invece, si chinò a bere in uno specchio d'acqua e vide il suo viso. Gli piacque tanto che non riuscì più ad andare via.",
+    "Restò lì a guardarsi, finché al suo posto nacque un fiore. Quel fiore si chiama ancora narciso."
+   ],
+   "domande": [
+    {
+     "d": "Che punizione riceve Eco?",
+     "giusta": "ripete le ultime parole",
+     "sbagliate": [
+      "non vede più",
+      "diventa un fiore"
+     ]
+    },
+    {
+     "d": "Perché Eco si nasconde?",
+     "giusta": "Narciso la manda via",
+     "sbagliate": [
+      "ha freddo",
+      "ha paura del buio"
+     ]
+    },
+    {
+     "d": "Che cosa vede Narciso nell'acqua?",
+     "giusta": "il suo viso",
+     "sbagliate": [
+      "un pesce",
+      "Eco"
+     ]
+    },
+    {
+     "d": "Che cosa spiega questo mito?",
+     "giusta": "l'eco e il fiore narciso",
+     "sbagliate": [
+      "la pioggia",
+      "le stagioni"
+     ]
+    }
+   ],
+   "autore": "Ovidio",
+   "opera": "Metamorfosi, libro III",
+   "anno": "I secolo d.C.",
+   "nota": "Adattamento di Lavagna Amica.",
+   "f": "lettura-eco-narciso.jpg",
+   "didascalia": "Narciso, da «Eco e Narciso» di John William Waterhouse (1903)."
+  },
+  "scopri": {
+   "animazione": "mito"
+  }
+ },
+ {
+  "id": "riordina-eco-narciso",
+  "titolo": "Eco e Narciso: riordina la storia",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine la storia.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "passi": [
+    {
+     "t": "Giunone punisce Eco."
+    },
+    {
+     "t": "Eco si innamora di Narciso."
+    },
+    {
+     "t": "Narciso manda via Eco."
+    },
+    {
+     "t": "Narciso vede il suo viso nell'acqua."
+    },
+    {
+     "t": "Al posto di Narciso nasce un fiore."
+    }
+   ]
+  }
+ },
+ {
+  "id": "parole-eco-narciso",
+  "titolo": "Eco e Narciso: la parola che manca",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Scegli dalla lista la parola che manca.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "frasi": [
+    "Eco ripete le ultime [parole].",
+    "Narciso era un ragazzo [bellissimo].",
+    "Eco si nascose tra le [montagne].",
+    "Narciso vide il suo viso nell'[acqua].",
+    "Al suo posto nacque un [fiore]."
+   ],
+   "extra": [
+    "leone"
+   ]
+  }
+ },
+ {
+  "id": "lettura-teseo-minotauro",
+  "titolo": "Mito · Teseo e il Minotauro",
+  "scrittura": "doppio",
+  "tipo": "brano",
+  "gioco": "brano",
+  "consegna": "Leggi con calma, poi rispondi alle domande.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "livello": 3,
+   "testo": [
+    "Sull'isola di Creta viveva il Minotauro, un mostro con il corpo di uomo e la testa di toro. Stava chiuso nel labirinto, un palazzo pieno di corridoi dove tutti si perdevano.",
+    "Ogni nove anni la città di Atene doveva mandare a Creta quattordici ragazzi per il mostro.",
+    "Il giovane eroe Teseo disse: «Andrò io, e sconfiggerò il Minotauro!»",
+    "A Creta, Arianna, la figlia del re, si innamorò di lui e volle aiutarlo. Gli diede un gomitolo: «Lega il filo all'entrata e srotolalo mentre cammini».",
+    "Teseo entrò nel labirinto, trovò il Minotauro e lo sconfisse. Poi seguì il filo all'indietro e ritrovò l'uscita.",
+    "Così i ragazzi furono salvi. Ancora oggi diciamo «il filo di Arianna» per dire un aiuto che ci guida in una situazione difficile."
+   ],
+   "domande": [
+    {
+     "d": "Com'è il Minotauro?",
+     "giusta": "uomo con testa di toro",
+     "sbagliate": [
+      "un cavallo con le ali",
+      "un gigante con un occhio"
+     ]
+    },
+    {
+     "d": "Perché è difficile uscire dal labirinto?",
+     "giusta": "ha tanti corridoi",
+     "sbagliate": [
+      "è sott'acqua",
+      "è sempre buio"
+     ]
+    },
+    {
+     "d": "A che cosa serve il filo?",
+     "giusta": "a ritrovare l'uscita",
+     "sbagliate": [
+      "a legare il mostro",
+      "a cucire un vestito"
+     ]
+    },
+    {
+     "d": "Perché Arianna aiuta Teseo?",
+     "giusta": "si è innamorata",
+     "sbagliate": [
+      "è sua sorella",
+      "lo ordina il re"
+     ]
+    }
+   ],
+   "autore": "Plutarco",
+   "opera": "Vita di Teseo",
+   "anno": "I-II secolo d.C.",
+   "nota": "Adattamento di Lavagna Amica.",
+   "f": "lettura-teseo-minotauro.jpg",
+   "didascalia": "Disegno di Willy Pogány (1921)."
+  },
+  "scopri": {
+   "animazione": "mito"
+  }
+ },
+ {
+  "id": "riordina-teseo-minotauro",
+  "titolo": "Teseo e il Minotauro: riordina la storia",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine la storia.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "passi": [
+    {
+     "t": "Atene deve mandare i ragazzi a Creta."
+    },
+    {
+     "t": "Teseo parte per sconfiggere il mostro."
+    },
+    {
+     "t": "Arianna dà a Teseo un gomitolo."
+    },
+    {
+     "t": "Teseo sconfigge il Minotauro."
+    },
+    {
+     "t": "Teseo segue il filo ed esce."
+    }
+   ]
+  }
+ },
+ {
+  "id": "parole-teseo-minotauro",
+  "titolo": "Teseo e il Minotauro: la parola che manca",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Scegli dalla lista la parola che manca.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "frasi": [
+    "Il Minotauro aveva la testa di [toro].",
+    "Il mostro viveva nel [labirinto].",
+    "Arianna diede a Teseo un [gomitolo].",
+    "Teseo seguì il [filo].",
+    "Alla fine ritrovò l'[uscita]."
+   ],
+   "extra": [
+    "cane"
+   ]
+  }
  }
 ]
