@@ -31225,5 +31225,1470 @@
   "scopri": {
    "animazione": "termometro-emozioni"
   }
+ },
+ {
+  "id": "ita-cu-qu-cqu",
+  "materia": "Italiano",
+  "livello": 2,
+  "titolo": "CU, QU o CQU?",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Scegli il gruppo giusto per completare la parola.",
+  "dati": {
+   "frasi": [
+    "Bevo un bicchiere d'a[cqu]a.",
+    "Il [cu]oco prepara la pasta.",
+    "Ho [qu]attro matite.",
+    "Ascolto con il [cu]ore.",
+    "Scrivo sul [qu]aderno.",
+    "Nell'a[cqu]ario nuotano i pesci.",
+    "Vado a s[cu]ola.",
+    "La [qu]ercia è un albero."
+   ],
+   "extra": []
+  }
+ },
+ {
+  "id": "ita-gn-gl-sc",
+  "materia": "Italiano",
+  "livello": 2,
+  "titolo": "GN, GL o SC?",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "In che gruppo va ogni parola?",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "con GN",
+     "elementi": [
+      {
+       "t": "ragno"
+      },
+      {
+       "t": "bagno"
+      },
+      {
+       "t": "lavagna"
+      },
+      {
+       "t": "castagna"
+      },
+      {
+       "t": "sogno"
+      }
+     ]
+    },
+    {
+     "nome": "con GL",
+     "elementi": [
+      {
+       "t": "foglia"
+      },
+      {
+       "t": "famiglia"
+      },
+      {
+       "t": "coniglio"
+      },
+      {
+       "t": "maglia"
+      },
+      {
+       "t": "aglio"
+      }
+     ]
+    },
+    {
+     "nome": "con SC",
+     "elementi": [
+      {
+       "t": "sciarpa"
+      },
+      {
+       "t": "pesce"
+      },
+      {
+       "t": "scimmia"
+      },
+      {
+       "t": "uscita"
+      },
+      {
+       "t": "ascensore"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ita-accento",
+  "materia": "Italiano",
+  "livello": 2,
+  "titolo": "Con l'accento o senza?",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Scegli la frase scritta bene.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Quale frase è scritta bene?"
+     },
+     "giusta": {
+      "t": "Il gatto è nero."
+     },
+     "sbagliate": [
+      {
+       "t": "Il gatto e nero."
+      },
+      {
+       "t": "Il gatto é nero."
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Quale frase è scritta bene?"
+     },
+     "giusta": {
+      "t": "Mamma e papà sono a casa."
+     },
+     "sbagliate": [
+      {
+       "t": "Mamma è papà sono a casa."
+      },
+      {
+       "t": "Mamma e papa sono a casa."
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Quale frase è scritta bene?"
+     },
+     "giusta": {
+      "t": "Domani andrò al mare."
+     },
+     "sbagliate": [
+      {
+       "t": "Domani andro al mare."
+      },
+      {
+       "t": "Domani àndro al mare."
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Quale frase è scritta bene?"
+     },
+     "giusta": {
+      "t": "Perché piangi?"
+     },
+     "sbagliate": [
+      {
+       "t": "Perche piangi?"
+      },
+      {
+       "t": "Perchè piangi?"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Quale frase è scritta bene?"
+     },
+     "giusta": {
+      "t": "Questa città è bella."
+     },
+     "sbagliate": [
+      {
+       "t": "Questa citta è bella."
+      },
+      {
+       "t": "Questa città e bella."
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Quale frase è scritta bene?"
+     },
+     "giusta": {
+      "t": "Non ho più fame."
+     },
+     "sbagliate": [
+      {
+       "t": "Non ho piu fame."
+      },
+      {
+       "t": "Non ò più fame."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ita-apostrofo",
+  "materia": "Italiano",
+  "livello": 2,
+  "titolo": "L'apostrofo",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Due parole diventano una con l'apostrofo. Abbina.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "lo albero"
+     },
+     {
+      "t": "l'albero"
+     }
+    ],
+    [
+     {
+      "t": "la ape"
+     },
+     {
+      "t": "l'ape"
+     }
+    ],
+    [
+     {
+      "t": "una amica"
+     },
+     {
+      "t": "un'amica"
+     }
+    ],
+    [
+     {
+      "t": "lo orso"
+     },
+     {
+      "t": "l'orso"
+     }
+    ],
+    [
+     {
+      "t": "la erba"
+     },
+     {
+      "t": "l'erba"
+     }
+    ],
+    [
+     {
+      "t": "lo uovo"
+     },
+     {
+      "t": "l'uovo"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ita-sinonimi",
+  "materia": "Italiano",
+  "livello": 2,
+  "titolo": "Parole che vogliono dire la stessa cosa: i sinonimi",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Abbina ogni parola al suo sinonimo.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "allegro"
+     },
+     {
+      "t": "contento"
+     }
+    ],
+    [
+     {
+      "t": "veloce"
+     },
+     {
+      "t": "rapido"
+     }
+    ],
+    [
+     {
+      "t": "paura"
+     },
+     {
+      "t": "spavento"
+     }
+    ],
+    [
+     {
+      "t": "casa"
+     },
+     {
+      "t": "abitazione"
+     }
+    ],
+    [
+     {
+      "t": "iniziare"
+     },
+     {
+      "t": "cominciare"
+     }
+    ],
+    [
+     {
+      "t": "bello"
+     },
+     {
+      "t": "grazioso"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ita-contrari",
+  "materia": "Italiano",
+  "livello": 1,
+  "titolo": "Parole al contrario: i contrari",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Abbina ogni parola al suo contrario.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "alto"
+     },
+     {
+      "t": "basso"
+     }
+    ],
+    [
+     {
+      "t": "caldo"
+     },
+     {
+      "t": "freddo"
+     }
+    ],
+    [
+     {
+      "t": "pieno"
+     },
+     {
+      "t": "vuoto"
+     }
+    ],
+    [
+     {
+      "t": "aperto"
+     },
+     {
+      "t": "chiuso"
+     }
+    ],
+    [
+     {
+      "t": "vicino"
+     },
+     {
+      "t": "lontano"
+     }
+    ],
+    [
+     {
+      "t": "entrare"
+     },
+     {
+      "t": "uscire"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ita-comuni-propri",
+  "materia": "Italiano",
+  "livello": 2,
+  "titolo": "Nomi comuni e nomi propri",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "I nomi propri si scrivono con la lettera maiuscola. Metti ogni nome nel suo gruppo.",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "nome comune",
+     "elementi": [
+      {
+       "t": "città"
+      },
+      {
+       "t": "cane"
+      },
+      {
+       "t": "fiume"
+      },
+      {
+       "t": "bambina"
+      },
+      {
+       "t": "mare"
+      },
+      {
+       "t": "maestra"
+      }
+     ]
+    },
+    {
+     "nome": "nome proprio",
+     "elementi": [
+      {
+       "t": "Roma"
+      },
+      {
+       "t": "Fido"
+      },
+      {
+       "t": "Po"
+      },
+      {
+       "t": "Giulia"
+      },
+      {
+       "t": "Adriatico"
+      },
+      {
+       "t": "Italia"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ita-maschile-femminile",
+  "materia": "Italiano",
+  "livello": 1,
+  "titolo": "Maschile e femminile",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Abbina il maschile al suo femminile.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "il maestro"
+     },
+     {
+      "t": "la maestra"
+     }
+    ],
+    [
+     {
+      "t": "il re"
+     },
+     {
+      "t": "la regina"
+     }
+    ],
+    [
+     {
+      "t": "il gallo"
+     },
+     {
+      "t": "la gallina"
+     }
+    ],
+    [
+     {
+      "t": "il dottore"
+     },
+     {
+      "t": "la dottoressa"
+     }
+    ],
+    [
+     {
+      "t": "il fratello"
+     },
+     {
+      "t": "la sorella"
+     }
+    ],
+    [
+     {
+      "t": "il papà"
+     },
+     {
+      "t": "la mamma"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ita-essere-avere",
+  "materia": "Italiano",
+  "livello": 3,
+  "titolo": "Il verbo essere e il verbo avere",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Completa con il verbo giusto.",
+  "dati": {
+   "frasi": [
+    "Io [sono] stanco.",
+    "Tu [hai] un cane.",
+    "Lui [è] il mio amico.",
+    "Noi [abbiamo] fame.",
+    "Voi [siete] in classe.",
+    "Loro [hanno] gli occhi verdi.",
+    "Io [ho] otto anni."
+   ],
+   "extra": [
+    "ha",
+    "sei"
+   ]
+  }
+ },
+ {
+  "id": "ita-punteggiatura",
+  "materia": "Italiano",
+  "livello": 3,
+  "titolo": "Punto, punto di domanda o punto esclamativo?",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Che segno serve alla fine della frase?",
+  "dati": {
+   "frasi": [
+    "Come ti chiami[?]",
+    "Oggi piove[.]",
+    "Che bella sorpresa[!]",
+    "Dove abiti[?]",
+    "Il gatto dorme sul divano[.]",
+    "Aiuto, scappa il cane[!]"
+   ],
+   "extra": [
+    ","
+   ]
+  }
+ },
+ {
+  "id": "geo-fiume",
+  "materia": "Geografia",
+  "livello": 2,
+  "titolo": "Le parti del fiume",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Abbina ogni parola alla sua spiegazione.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "sorgente"
+     },
+     {
+      "t": "il punto dove il fiume nasce"
+     }
+    ],
+    [
+     {
+      "t": "foce"
+     },
+     {
+      "t": "il punto dove il fiume finisce nel mare o in un lago"
+     }
+    ],
+    [
+     {
+      "t": "affluente"
+     },
+     {
+      "t": "un fiume più piccolo che si getta in un altro fiume"
+     }
+    ],
+    [
+     {
+      "t": "letto"
+     },
+     {
+      "t": "il fondo dove scorre l'acqua"
+     }
+    ],
+    [
+     {
+      "t": "argini"
+     },
+     {
+      "t": "i bordi del fiume, a destra e a sinistra"
+     }
+    ],
+    [
+     {
+      "t": "delta"
+     },
+     {
+      "t": "una foce divisa in tanti rami"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-montagna",
+  "materia": "Geografia",
+  "livello": 2,
+  "titolo": "Le parti della montagna",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Abbina ogni parola alla sua spiegazione.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "vetta"
+     },
+     {
+      "t": "la punta più alta della montagna"
+     }
+    ],
+    [
+     {
+      "t": "versante"
+     },
+     {
+      "t": "il fianco della montagna"
+     }
+    ],
+    [
+     {
+      "t": "valle"
+     },
+     {
+      "t": "lo spazio basso tra due montagne"
+     }
+    ],
+    [
+     {
+      "t": "catena"
+     },
+     {
+      "t": "tante montagne una vicina all'altra"
+     }
+    ],
+    [
+     {
+      "t": "ghiacciaio"
+     },
+     {
+      "t": "una grande massa di ghiaccio sulle montagne alte"
+     }
+    ],
+    [
+     {
+      "t": "passo"
+     },
+     {
+      "t": "il punto più basso per passare da una valle all'altra"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-mare-costa",
+  "materia": "Geografia",
+  "livello": 3,
+  "titolo": "Il mare e la costa",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Abbina ogni parola alla sua spiegazione.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "isola"
+     },
+     {
+      "t": "terra circondata dall'acqua da tutte le parti"
+     }
+    ],
+    [
+     {
+      "t": "penisola"
+     },
+     {
+      "t": "terra circondata dall'acqua da tre parti"
+     }
+    ],
+    [
+     {
+      "t": "golfo"
+     },
+     {
+      "t": "il mare che entra nella terra con una grande curva"
+     }
+    ],
+    [
+     {
+      "t": "promontorio"
+     },
+     {
+      "t": "la terra che entra nel mare"
+     }
+    ],
+    [
+     {
+      "t": "spiaggia"
+     },
+     {
+      "t": "costa bassa di sabbia o di ciottoli"
+     }
+    ],
+    [
+     {
+      "t": "scogliera"
+     },
+     {
+      "t": "costa alta di rocce"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-legenda",
+  "materia": "Geografia",
+  "livello": 2,
+  "titolo": "La legenda della carta",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Sulla carta i colori e i simboli hanno un significato. Scegli.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Sulla carta fisica, che colore hanno le pianure?"
+     },
+     "giusta": {
+      "t": "verde"
+     },
+     "sbagliate": [
+      {
+       "t": "marrone"
+      },
+      {
+       "t": "azzurro"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Sulla carta fisica, che colore hanno le montagne?"
+     },
+     "giusta": {
+      "t": "marrone"
+     },
+     "sbagliate": [
+      {
+       "t": "verde"
+      },
+      {
+       "t": "giallo"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Che colore ha l'acqua di mari, laghi e fiumi?"
+     },
+     "giusta": {
+      "t": "azzurro"
+     },
+     "sbagliate": [
+      {
+       "t": "rosso"
+      },
+      {
+       "t": "nero"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Che cos'è la legenda?"
+     },
+     "giusta": {
+      "t": "la spiegazione dei colori e dei simboli"
+     },
+     "sbagliate": [
+      {
+       "t": "il titolo della carta"
+      },
+      {
+       "t": "il nome di una città"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Su una carta, un pallino nero di solito indica…"
+     },
+     "giusta": {
+      "t": "una città"
+     },
+     "sbagliate": [
+      {
+       "t": "un lago"
+      },
+      {
+       "t": "una montagna"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "geo-riduzione",
+  "materia": "Geografia",
+  "livello": 3,
+  "titolo": "La pianta e la riduzione in scala",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Leggi e scegli.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Che cos'è la pianta di un'aula?"
+     },
+     "giusta": {
+      "t": "il disegno dell'aula vista dall'alto"
+     },
+     "sbagliate": [
+      {
+       "t": "il disegno dell'aula vista di lato"
+      },
+      {
+       "t": "una fotografia dell'aula"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Perché si rimpicciolisce il disegno?"
+     },
+     "giusta": {
+      "t": "perché l'aula vera non entra nel foglio"
+     },
+     "sbagliate": [
+      {
+       "t": "per farlo più colorato"
+      },
+      {
+       "t": "per sbaglio"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Rimpicciolire tutto nello stesso modo si chiama…"
+     },
+     "giusta": {
+      "t": "riduzione in scala"
+     },
+     "sbagliate": [
+      {
+       "t": "ingrandimento"
+      },
+      {
+       "t": "legenda"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Se 1 quadretto vale 1 metro, una lavagna lunga 3 quadretti è lunga…"
+     },
+     "giusta": {
+      "t": "3 metri"
+     },
+     "sbagliate": [
+      {
+       "t": "1 metro"
+      },
+      {
+       "t": "30 metri"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Sulla pianta, il banco è disegnato come…"
+     },
+     "giusta": {
+      "t": "un rettangolo"
+     },
+     "sbagliate": [
+      {
+       "t": "un cerchio grande"
+      },
+      {
+       "t": "una montagna"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "sci-galleggia",
+  "materia": "Scienze",
+  "livello": 1,
+  "titolo": "Galleggia o affonda?",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "Che cosa succede se lo metto in una bacinella d'acqua?",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "galleggia",
+     "elementi": [
+      {
+       "t": "tappo di sughero"
+      },
+      {
+       "t": "foglia secca"
+      },
+      {
+       "t": "pallina di plastica"
+      },
+      {
+       "t": "pezzetto di legno"
+      },
+      {
+       "t": "cubetto di ghiaccio"
+      }
+     ]
+    },
+    {
+     "nome": "affonda",
+     "elementi": [
+      {
+       "t": "sasso"
+      },
+      {
+       "t": "chiave"
+      },
+      {
+       "t": "moneta"
+      },
+      {
+       "t": "biglia di vetro"
+      },
+      {
+       "t": "chiodo"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "sci-calamita",
+  "materia": "Scienze",
+  "livello": 1,
+  "titolo": "La calamita lo attira?",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "La calamita attira il ferro. Metti ogni oggetto nel suo gruppo.",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "la calamita lo attira",
+     "elementi": [
+      {
+       "t": "graffetta"
+      },
+      {
+       "t": "chiodo"
+      },
+      {
+       "t": "spilla da balia"
+      },
+      {
+       "t": "vite di ferro"
+      }
+     ]
+    },
+    {
+     "nome": "la calamita non lo attira",
+     "elementi": [
+      {
+       "t": "gomma"
+      },
+      {
+       "t": "matita di legno"
+      },
+      {
+       "t": "foglio di carta"
+      },
+      {
+       "t": "bicchiere di vetro"
+      },
+      {
+       "t": "tappo di plastica"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "sci-materiali",
+  "materia": "Scienze",
+  "livello": 2,
+  "titolo": "Di che materiale è?",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "Metti ogni oggetto sotto il suo materiale.",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "legno",
+     "elementi": [
+      {
+       "t": "matita"
+      },
+      {
+       "t": "tavolo"
+      },
+      {
+       "t": "tagliere"
+      }
+     ]
+    },
+    {
+     "nome": "metallo",
+     "elementi": [
+      {
+       "t": "forchetta"
+      },
+      {
+       "t": "chiave"
+      },
+      {
+       "t": "pentola"
+      }
+     ]
+    },
+    {
+     "nome": "plastica",
+     "elementi": [
+      {
+       "t": "bottiglia dell'acqua"
+      },
+      {
+       "t": "righello trasparente"
+      },
+      {
+       "t": "secchiello"
+      }
+     ]
+    },
+    {
+     "nome": "vetro",
+     "elementi": [
+      {
+       "t": "bicchiere"
+      },
+      {
+       "t": "finestra"
+      },
+      {
+       "t": "barattolo della marmellata"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "sci-invertebrati",
+  "materia": "Scienze",
+  "livello": 2,
+  "titolo": "Gli invertebrati",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "Gli invertebrati non hanno lo scheletro con la colonna vertebrale. Raggruppali.",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "insetti: 6 zampe",
+     "elementi": [
+      {
+       "t": "formica"
+      },
+      {
+       "t": "ape"
+      },
+      {
+       "t": "farfalla"
+      },
+      {
+       "t": "coccinella"
+      }
+     ]
+    },
+    {
+     "nome": "aracnidi: 8 zampe",
+     "elementi": [
+      {
+       "t": "ragno"
+      },
+      {
+       "t": "scorpione"
+      }
+     ]
+    },
+    {
+     "nome": "molluschi: corpo molle",
+     "elementi": [
+      {
+       "t": "chiocciola"
+      },
+      {
+       "t": "polpo"
+      },
+      {
+       "t": "cozza"
+      }
+     ]
+    },
+    {
+     "nome": "anellidi: corpo ad anelli",
+     "elementi": [
+      {
+       "t": "lombrico"
+      },
+      {
+       "t": "sanguisuga"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "sci-fotosintesi",
+  "materia": "Scienze",
+  "livello": 3,
+  "titolo": "Come si nutre la pianta?",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Completa con le parole giuste.",
+  "dati": {
+   "frasi": [
+    "Le [radici] assorbono l'acqua e i sali minerali dal terreno.",
+    "Il [fusto] porta l'acqua fino alle foglie.",
+    "Le [foglie] prendono l'anidride carbonica dall'aria.",
+    "Con la luce del [sole] la pianta fabbrica il suo cibo.",
+    "Questo lavoro si chiama [fotosintesi].",
+    "Intanto la pianta libera nell'aria l'[ossigeno], che serve a noi per respirare."
+   ],
+   "extra": [
+    "fiore",
+    "sabbia"
+   ]
+  }
+ },
+ {
+  "id": "sci-habitat",
+  "materia": "Scienze",
+  "livello": 2,
+  "titolo": "Dove vive?",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "L'habitat è il posto dove un animale vive. Abbina.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "cammello"
+     },
+     {
+      "t": "deserto"
+     }
+    ],
+    [
+     {
+      "t": "orso polare"
+     },
+     {
+      "t": "ghiacci del Polo Nord"
+     }
+    ],
+    [
+     {
+      "t": "delfino"
+     },
+     {
+      "t": "mare"
+     }
+    ],
+    [
+     {
+      "t": "scoiattolo"
+     },
+     {
+      "t": "bosco"
+     }
+    ],
+    [
+     {
+      "t": "rana"
+     },
+     {
+      "t": "stagno"
+     }
+    ],
+    [
+     {
+      "t": "camoscio"
+     },
+     {
+      "t": "montagna"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "id": "sto-scoperte-preistoria",
+  "materia": "Storia",
+  "livello": 2,
+  "titolo": "Le scoperte dell'uomo preistorico",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine, dalla più antica alla più recente.",
+  "dati": {
+   "passi": [
+    {
+     "t": "i primi strumenti di pietra scheggiata"
+    },
+    {
+     "t": "l'uso del fuoco"
+    },
+    {
+     "t": "le pitture nelle grotte"
+    },
+    {
+     "t": "l'agricoltura e l'allevamento"
+    },
+    {
+     "t": "la lavorazione dei metalli"
+    },
+    {
+     "t": "la scrittura"
+    }
+   ]
+  }
+ },
+ {
+  "id": "sto-paleo-neo-vita",
+  "materia": "Storia",
+  "livello": 2,
+  "titolo": "Come vivevano? Paleolitico e Neolitico",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "Metti ogni frase nel periodo giusto.",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "Paleolitico",
+     "elementi": [
+      {
+       "t": "erano nomadi: si spostavano"
+      },
+      {
+       "t": "cacciavano e raccoglievano frutti"
+      },
+      {
+       "t": "vivevano in grotte e capanne"
+      },
+      {
+       "t": "usavano la pietra scheggiata"
+      }
+     ]
+    },
+    {
+     "nome": "Neolitico",
+     "elementi": [
+      {
+       "t": "erano sedentari: vivevano in villaggi"
+      },
+      {
+       "t": "coltivavano i campi"
+      },
+      {
+       "t": "allevavano gli animali"
+      },
+      {
+       "t": "usavano la pietra levigata e la ceramica"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "sto-fuoco",
+  "materia": "Storia",
+  "livello": 2,
+  "titolo": "Perché il fuoco era importante?",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Leggi e scegli.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Come trovavano il fuoco i primi uomini?"
+     },
+     "giusta": {
+      "t": "da un fulmine o da un incendio"
+     },
+     "sbagliate": [
+      {
+       "t": "da un accendino"
+      },
+      {
+       "t": "da una stufa"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Più tardi impararono ad accenderlo…"
+     },
+     "giusta": {
+      "t": "strofinando legnetti o battendo pietre"
+     },
+     "sbagliate": [
+      {
+       "t": "con l'elettricità"
+      },
+      {
+       "t": "soffiando forte"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "A che cosa serviva il fuoco?"
+     },
+     "giusta": {
+      "t": "a scaldarsi, cuocere il cibo e tenere lontani gli animali"
+     },
+     "sbagliate": [
+      {
+       "t": "a fare la doccia"
+      },
+      {
+       "t": "a guardare la televisione"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Perché cuocere la carne era utile?"
+     },
+     "giusta": {
+      "t": "era più facile da masticare e da digerire"
+     },
+     "sbagliate": [
+      {
+       "t": "diventava blu"
+      },
+      {
+       "t": "durava cent'anni"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "mus-durata",
+  "materia": "Musica",
+  "livello": 2,
+  "titolo": "Suoni lunghi e suoni brevi",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "La durata è quanto tempo dura un suono. Raggruppa.",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "suono lungo",
+     "elementi": [
+      {
+       "t": "la sirena dell'ambulanza"
+      },
+      {
+       "t": "il fischio del treno"
+      },
+      {
+       "t": "una nota tenuta con la voce"
+      }
+     ]
+    },
+    {
+     "nome": "suono breve",
+     "elementi": [
+      {
+       "t": "un battito di mani"
+      },
+      {
+       "t": "il tic dell'orologio"
+      },
+      {
+       "t": "il colpo sul tamburo"
+      }
+     ]
+    }
+   ]
+  }
  }
 ]
