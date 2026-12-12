@@ -64,6 +64,12 @@ export const ANIMAZIONI = {
   pianta: "Dal seme al frutto",
   "sistema-solare": "Il sistema solare",
   universo: "Dove siamo nell'universo",
+  "zoom-universo": "Dallo zoom su di te all'universo intero",
+  "zoom-materia": "Dentro la materia: cellule, molecole, atomi, quark",
+  quanti: "La meccanica quantistica per bambini",
+  computer: "Com'è fatto un computer",
+  binario: "Il codice binario: bit e byte",
+  algoritmo: "L'algoritmo e il coding",
   fonti: "Le fonti storiche",
   "linea-del-tempo": "La linea del tempo",
   "punti-cardinali": "I punti cardinali",
@@ -116,7 +122,7 @@ export const ANIMAZIONI = {
   "risolvere-problemi": "Come si risolve un problema"
 };
 
-export const MATERIE = ["Italiano", "Italiano L2", "Matematica", "Scienze", "Storia", "Geografia", "Emozioni", "Inglese", "Arte e immagine", "Musica", "Altro"];
+export const MATERIE = ["Italiano", "Italiano L2", "Matematica", "Scienze", "Storia", "Geografia", "Emozioni", "Inglese", "Arte e immagine", "Musica", "Informatica", "Altro"];
 
 export function giochiPer(tipo) {
   return Object.keys(GIOCHI).filter(g => GIOCHI[g].tipi.includes(tipo));

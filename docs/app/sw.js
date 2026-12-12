@@ -2,14 +2,14 @@
 // I file dell'app si chiedono prima alla rete (così si vede sempre l'ultima versione)
 // e solo se la rete non risponde in tempo si prendono dalla copia salvata.
 
-const VERSIONE = "app-67";
+const VERSIONE = "app-68";
 const PITTOGRAMMI = "pittogrammi";
 const MAX_PITTOGRAMMI = 400;
 const ATTESA_RETE = 3500;
 
 const FILE = [
   "./", "index.html", "stile.css", "manifest.webmanifest",
-  "js/animazioni.js", "js/animazioni-terza.js", "js/parole.js", "js/avvio.js", "js/catalogo.js", "js/config.js", "js/dati.js", "js/editor.js", "js/impostazioni.js", "js/insegnanti.js", "js/linea.js",
+  "js/animazioni.js", "js/animazioni-terza.js", "js/animazioni-scienza.js", "js/parole.js", "js/avvio.js", "js/catalogo.js", "js/config.js", "js/dati.js", "js/editor.js", "js/impostazioni.js", "js/insegnanti.js", "js/linea.js",
   "js/modello.js", "js/pagine.js", "js/picto.js", "js/scena.js", "js/strumenti.js", "js/ripasso.js", "js/sensore.js", "js/sillabe.js", "js/stampa.js", "js/suoni.js", "js/trascina.js", "js/ui.js", "js/voce.js",
   "js/giochi/abbina.js", "js/giochi/ascolta.js", "js/giochi/brano.js", "js/giochi/completa.js", "js/giochi/lettura.js", "js/giochi/matematica.js", "js/giochi/memory.js", "js/giochi/palloncini.js", "js/giochi/quiz.js", "js/giochi/raggruppa.js", "js/giochi/ruota.js", "js/giochi/scelta.js", "js/giochi/sequenza.js", "js/giochi/talpa.js", "js/giochi/scatole.js", "js/giochi/girare.js", "js/giochi/labirinto.js", "js/giochi/vero.js",
   "esempi/esempi.json", "font/corsivo-scuola.woff2", "font/andika-400.woff2", "font/andika-700.woff2",

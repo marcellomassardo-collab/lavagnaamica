@@ -8,6 +8,7 @@ import { impostazioni } from "./impostazioni.js";
 import { movimentoRidotto } from "./scena.js";
 import { ANIMAZIONI } from "./modello.js";
 import { animazioniTerza } from "./animazioni-terza.js";
+import { animazioniScienza } from "./animazioni-scienza.js";
 import { frasePerBambini, chiudiParola } from "./parole.js";
 
 const NS = "http://www.w3.org/2000/svg";
@@ -3576,6 +3577,7 @@ const SPIEGAZIONI = { "stati-materia": STATI, "moltiplicazione-due-cifre": MOLTI
   "proprieta-moltiplicazione": insieme(COMMUTATIVA_MOLT, ASSOCIATIVA_MOLT, DISSOCIATIVA_MOLT, DISTRIBUTIVA) };
 
 Object.assign(SPIEGAZIONI, animazioniTerza({ s, scritta, etichetta, vedi, figura, picto, regista, dado, ciclo, cellula }));
+Object.assign(SPIEGAZIONI, animazioniScienza({ s, scritta, vedi, ciclo, dado, movimentoRidotto }));
 
 // Un video libero dell'archivio Wikimedia Commons: niente pubblicità. Si carica solo quando qualcuno lo chiede,
 // e accanto c'è il link alla sua pagina, dove ci sono autore e licenza.
