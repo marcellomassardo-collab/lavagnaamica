@@ -92,6 +92,8 @@ export const ANIMAZIONI = {
   "corpo-emozioni": "Le emozioni nel corpo",
   calmarsi: "Come tornare calmi",
   empatia: "Capire come si sentono gli altri",
+  confini: "I confini: lo spazio personale e il corpo è mio",
+  "termometro-emozioni": "Il termometro delle emozioni",
   "analisi-grammaticale": "Che cos'è l'analisi grammaticale",
   "analisi-logica": "Che cos'è l'analisi logica",
   divisione: "Che cos'è la divisione",

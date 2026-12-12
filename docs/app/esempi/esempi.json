@@ -30467,5 +30467,763 @@
     "cane"
    ]
   }
+ },
+ {
+  "id": "confini-spazio-personale",
+  "materia": "Emozioni",
+  "livello": 1,
+  "titolo": "Lo spazio personale",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Leggi e scegli la cosa giusta da fare.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Vuoi abbracciare un amico."
+     },
+     "giusta": {
+      "t": "gli chiedo prima se gli va"
+     },
+     "sbagliate": [
+      {
+       "t": "lo abbraccio forte all'improvviso"
+      },
+      {
+       "t": "lo tiro per la maglia"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Un compagno ti dice: «Non mi abbracciare, adesso non mi va.»"
+     },
+     "giusta": {
+      "t": "rispetto il suo no"
+     },
+     "sbagliate": [
+      {
+       "t": "lo abbraccio lo stesso"
+      },
+      {
+       "t": "mi offendo e lo spingo"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "In fila un compagno ti sta troppo addosso e ti dà fastidio."
+     },
+     "giusta": {
+      "t": "gli dico: «Per favore, fai un passo indietro»"
+     },
+     "sbagliate": [
+      {
+       "t": "gli do una gomitata"
+      },
+      {
+       "t": "sto zitto e mi arrabbio"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Vuoi giocare con lo zaino di un compagno."
+     },
+     "giusta": {
+      "t": "gli chiedo il permesso"
+     },
+     "sbagliate": [
+      {
+       "t": "lo apro senza chiedere"
+      },
+      {
+       "t": "lo nascondo per scherzo"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Il nonno ti chiede un bacio, ma oggi non ti va."
+     },
+     "giusta": {
+      "t": "dico che preferisco dargli il cinque"
+     },
+     "sbagliate": [
+      {
+       "t": "scappo urlando"
+      },
+      {
+       "t": "faccio finta di piangere"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "confini"
+  }
+ },
+ {
+  "id": "confini-va-bene-non-va-bene",
+  "materia": "Emozioni",
+  "livello": 2,
+  "titolo": "Rispettare i confini: va bene o non va bene?",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "Metti ogni azione nel gruppo giusto.",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "rispetta i confini",
+     "elementi": [
+      {
+       "t": "chiedo «posso?» prima di toccare"
+      },
+      {
+       "t": "busso prima di entrare in bagno"
+      },
+      {
+       "t": "chiedo prima di prendere le cose degli altri"
+      },
+      {
+       "t": "mi fermo quando un amico dice basta"
+      },
+      {
+       "t": "lascio spazio a chi è in fila"
+      }
+     ]
+    },
+    {
+     "nome": "non rispetta i confini",
+     "elementi": [
+      {
+       "t": "continuo il solletico anche se lui dice basta"
+      },
+      {
+       "t": "guardo nello zaino di un altro"
+      },
+      {
+       "t": "abbraccio chi ha detto di no"
+      },
+      {
+       "t": "leggo il diario di mia sorella"
+      },
+      {
+       "t": "tiro i capelli per gioco"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "confini"
+  }
+ },
+ {
+  "id": "confini-il-mio-corpo",
+  "materia": "Emozioni",
+  "livello": 2,
+  "titolo": "Il mio corpo è mio",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Metti ogni parola al suo posto.",
+  "dati": {
+   "frasi": [
+    "Il mio corpo è [mio].",
+    "Prima di toccare qualcuno chiedo il [permesso].",
+    "Se un gioco non mi piace più, posso dire [basta].",
+    "Le parti coperte dal costume da bagno sono [private].",
+    "Se qualcuno mi tocca in un modo che non mi piace, dico [no] e mi allontano.",
+    "Un segreto che mi fa stare male lo racconto a un [adulto] di cui mi fido.",
+    "Se succede una cosa brutta, non è mai [colpa] mia."
+   ],
+   "extra": [
+    "sempre",
+    "nessuno"
+   ]
+  },
+  "scopri": {
+   "animazione": "confini"
+  }
+ },
+ {
+  "id": "confini-adulti-fiducia",
+  "materia": "Emozioni",
+  "livello": 2,
+  "titolo": "La mano della fiducia",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Gli adulti di fiducia sono le persone grandi che ci ascoltano e ci aiutano. Leggi e scegli.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Che cos'è un adulto di fiducia?"
+     },
+     "giusta": {
+      "t": "una persona grande che mi ascolta e mi aiuta"
+     },
+     "sbagliate": [
+      {
+       "t": "una persona che non conosco"
+      },
+      {
+       "t": "un bambino più piccolo"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Quanti adulti di fiducia è bene avere?"
+     },
+     "giusta": {
+      "t": "più di uno, anche fuori casa"
+     },
+     "sbagliate": [
+      {
+       "t": "nessuno"
+      },
+      {
+       "t": "solo uno, e basta"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Al parco uno sconosciuto ti chiede di andare con lui a vedere un cagnolino."
+     },
+     "giusta": {
+      "t": "dico di no e torno dal mio adulto"
+     },
+     "sbagliate": [
+      {
+       "t": "vado con lui"
+      },
+      {
+       "t": "gli do la mano"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Un adulto ti dice: «Questo è il nostro segreto, non dirlo a nessuno», e tu ti senti strano."
+     },
+     "giusta": {
+      "t": "lo racconto a un adulto di cui mi fido"
+     },
+     "sbagliate": [
+      {
+       "t": "tengo il segreto per sempre"
+      },
+      {
+       "t": "mi sento in colpa e sto zitto"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Hai raccontato una cosa brutta e l'adulto non ti ha ascoltato."
+     },
+     "giusta": {
+      "t": "lo racconto a un altro adulto di fiducia"
+     },
+     "sbagliate": [
+      {
+       "t": "non lo dico più a nessuno"
+      },
+      {
+       "t": "penso che sia colpa mia"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "confini"
+  }
+ },
+ {
+  "id": "termometro-ordina",
+  "materia": "Emozioni",
+  "livello": 1,
+  "titolo": "Il termometro della rabbia",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine: dalla rabbia più piccola alla più grande.",
+  "dati": {
+   "passi": [
+    {
+     "t": "tranquillo"
+    },
+    {
+     "t": "infastidito"
+    },
+    {
+     "t": "arrabbiato"
+    },
+    {
+     "t": "furioso"
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "termometro-emozioni"
+  }
+ },
+ {
+  "id": "emozioni-piccole-grandi",
+  "materia": "Emozioni",
+  "livello": 2,
+  "titolo": "Emozioni piccole e grandi",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Abbina l'emozione piccola alla stessa emozione quando è grande.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "contento"
+     },
+     {
+      "t": "felicissimo"
+     }
+    ],
+    [
+     {
+      "t": "infastidito"
+     },
+     {
+      "t": "furioso"
+     }
+    ],
+    [
+     {
+      "t": "preoccupato"
+     },
+     {
+      "t": "terrorizzato"
+     }
+    ],
+    [
+     {
+      "t": "un po' giù"
+     },
+     {
+      "t": "disperato"
+     }
+    ],
+    [
+     {
+      "t": "stupito"
+     },
+     {
+      "t": "sbalordito"
+     }
+    ]
+   ]
+  },
+  "scopri": {
+   "animazione": "termometro-emozioni"
+  }
+ },
+ {
+  "id": "emozioni-nuove-parole",
+  "materia": "Emozioni",
+  "livello": 3,
+  "titolo": "Altre emozioni: come si chiamano?",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Leggi la storia e scegli il nome dell'emozione.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "La maestra dà un adesivo solo a Sara. Luca vorrebbe che lo desse anche a lui."
+     },
+     "giusta": {
+      "t": "gelosia"
+     },
+     "sbagliate": [
+      {
+       "t": "orgoglio"
+      },
+      {
+       "t": "noia"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Tutti ridono perché a Marta è caduto il vassoio. Marta diventa rossa e vorrebbe sparire."
+     },
+     "giusta": {
+      "t": "vergogna"
+     },
+     "sbagliate": [
+      {
+       "t": "gioia"
+      },
+      {
+       "t": "disgusto"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Dopo tanti allenamenti, Omar riesce a fare la ruota. Si sente fiero di sé."
+     },
+     "giusta": {
+      "t": "orgoglio"
+     },
+     "sbagliate": [
+      {
+       "t": "paura"
+      },
+      {
+       "t": "gelosia"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Aspettavi la gita da una settimana, ma piove e la gita salta."
+     },
+     "giusta": {
+      "t": "delusione"
+     },
+     "sbagliate": [
+      {
+       "t": "sorpresa"
+      },
+      {
+       "t": "calma"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Il pomeriggio è lungo e non c'è niente da fare."
+     },
+     "giusta": {
+      "t": "noia"
+     },
+     "sbagliate": [
+      {
+       "t": "rabbia"
+      },
+      {
+       "t": "vergogna"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Ikram pensa alla casa della nonna, lontana, e sente la sua mancanza."
+     },
+     "giusta": {
+      "t": "nostalgia"
+     },
+     "sbagliate": [
+      {
+       "t": "disgusto"
+      },
+      {
+       "t": "orgoglio"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "emozioni"
+  }
+ },
+ {
+  "id": "litigio-in-ordine",
+  "materia": "Emozioni",
+  "livello": 2,
+  "titolo": "Quando litighiamo: facciamo pace",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine i passi per fare pace.",
+  "dati": {
+   "passi": [
+    {
+     "t": "Mi fermo e respiro."
+    },
+    {
+     "t": "Dico come mi sento."
+    },
+    {
+     "t": "Ascolto come si sente l'altro."
+    },
+    {
+     "t": "Cerchiamo insieme una soluzione."
+    },
+    {
+     "t": "Facciamo pace."
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "calmarsi"
+  }
+ },
+ {
+  "id": "scusarsi-bene",
+  "materia": "Emozioni",
+  "livello": 2,
+  "titolo": "Chiedere scusa davvero",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Una scusa vera ha tre parti. Mettile in ordine.",
+  "dati": {
+   "passi": [
+    {
+     "t": "Scusa per…  (dico che cosa ho fatto)"
+    },
+    {
+     "t": "Ho capito che ti ho fatto…  (dico come si è sentito)"
+    },
+    {
+     "t": "La prossima volta…  (dico che cosa farò)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "messaggio-io",
+  "materia": "Emozioni",
+  "livello": 3,
+  "titolo": "Dire come mi sento senza offendere",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Quale frase dice come mi sento, senza offendere? Si comincia con «io».",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Un compagno ti prende la gomma senza chiedere."
+     },
+     "giusta": {
+      "t": "Io mi arrabbio quando prendi le mie cose senza chiedere."
+     },
+     "sbagliate": [
+      {
+       "t": "Sei un ladro!"
+      },
+      {
+       "t": "Ti odio!"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Un amico non ti fa giocare."
+     },
+     "giusta": {
+      "t": "Io sono triste quando non mi fai giocare."
+     },
+     "sbagliate": [
+      {
+       "t": "Sei cattivo e antipatico!"
+      },
+      {
+       "t": "Non sei più mio amico, mai più!"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "La sorella entra in camera senza bussare."
+     },
+     "giusta": {
+      "t": "Io mi sento a disagio quando entri senza bussare."
+     },
+     "sbagliate": [
+      {
+       "t": "Vattene, sei insopportabile!"
+      },
+      {
+       "t": "Fai sempre così!"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Un compagno ti interrompe sempre."
+     },
+     "giusta": {
+      "t": "Io mi innervosisco quando non mi lasci finire."
+     },
+     "sbagliate": [
+      {
+       "t": "Stai zitto!"
+      },
+      {
+       "t": "Parli troppo, sei noioso!"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "brano-bolla-lia",
+  "titolo": "Livello 2 · La bolla di Lia",
+  "scrittura": "doppio",
+  "tipo": "brano",
+  "gioco": "brano",
+  "consegna": "Leggi con calma, poi rispondi alle domande.",
+  "materia": "Emozioni",
+  "livello": 2,
+  "dati": {
+   "livello": 2,
+   "testo": [
+    "Lia ha un'amica del cuore, Nina. Nina è affettuosa: abbraccia sempre tutti, anche forte, anche all'improvviso.",
+    "Un giorno Lia ha mal di pancia e non ha voglia di abbracci. Nina corre e la stringe forte. Lia si sente schiacciata e si arrabbia.",
+    "La maestra le chiama tutte e due. Disegna per terra un grande cerchio intorno a Lia. «Questa è la bolla di Lia» dice. «Ognuno ha la sua.»",
+    "«Prima di entrare nella bolla di qualcuno, si chiede: posso abbracciarti?» spiega la maestra. «E se l'altro dice di no, va bene così.»",
+    "Nina ci prova: «Lia, posso abbracciarti?» «Oggi no, grazie» risponde Lia. «Però possiamo darci il cinque!»",
+    "Si danno il cinque e ridono. Il giorno dopo è Lia a chiedere: «Nina, posso abbracciarti?» E questa volta l'abbraccio piace a tutte e due."
+   ],
+   "domande": [
+    {
+     "d": "Perché Lia non voleva l'abbraccio?",
+     "giusta": "Aveva mal di pancia.",
+     "sbagliate": [
+      "Era arrabbiata con Nina.",
+      "Doveva andare via."
+     ]
+    },
+    {
+     "d": "Che cosa disegna la maestra intorno a Lia?",
+     "giusta": "un cerchio, la sua bolla",
+     "sbagliate": [
+      "un cuore",
+      "una casa"
+     ]
+    },
+    {
+     "d": "Che cosa si chiede prima di abbracciare?",
+     "giusta": "«Posso abbracciarti?»",
+     "sbagliate": [
+      "«Che ore sono?»",
+      "«Mi presti la gomma?»"
+     ]
+    },
+    {
+     "d": "Se l'altro dice di no, che cosa si fa?",
+     "giusta": "Si rispetta il suo no.",
+     "sbagliate": [
+      "Si abbraccia lo stesso.",
+      "Ci si offende per sempre."
+     ]
+    },
+    {
+     "d": "Che cosa fanno Lia e Nina al posto dell'abbraccio?",
+     "giusta": "Si danno il cinque.",
+     "sbagliate": [
+      "Litigano.",
+      "Vanno a casa."
+     ]
+    }
+   ],
+   "autore": "Lavagna Amica",
+   "anno": "2026",
+   "nota": "Racconto originale di Lavagna Amica."
+  },
+  "scopri": {
+   "animazione": "confini"
+  }
+ },
+ {
+  "id": "brano-matita-omar",
+  "titolo": "Livello 3 · Il termometro di Omar",
+  "scrittura": "doppio",
+  "tipo": "brano",
+  "gioco": "brano",
+  "consegna": "Leggi con calma, poi rispondi alle domande.",
+  "materia": "Emozioni",
+  "livello": 3,
+  "dati": {
+   "livello": 3,
+   "testo": [
+    "Omar sta disegnando un drago. Gli manca solo il fuoco, ma il pennarello rosso non c'è: lo ha preso Teo, senza chiedere.",
+    "«Ridammelo» dice Omar. Teo fa finta di non sentire. Omar sente un po' di fastidio, poi la rabbia sale, sale, come il rosso in un termometro.",
+    "Quando Teo ride, Omar sente le orecchie calde e le mani strette a pugno. Vorrebbe strappargli il pennarello e magari dargli uno spintone.",
+    "Invece si ricorda del termometro delle emozioni. Si ferma, chiude gli occhi e respira piano: prende aria contando fino a quattro, poi la butta fuori. Una volta, due volte, tre volte.",
+    "Il rosso scende. Ora Omar riesce a parlare: «Teo, io mi arrabbio quando prendi le mie cose senza chiedere. Me lo ridai, per favore?»",
+    "Teo smette di ridere. «Scusa, lo volevo solo provare.» Gli ridà il pennarello e chiede: «Dopo me lo presti?»",
+    "Omar sorride. Il drago ha il suo fuoco, e Teo ha il pennarello per colorare il suo castello."
+   ],
+   "domande": [
+    {
+     "d": "Perché Omar si arrabbia?",
+     "giusta": "Teo ha preso il suo pennarello senza chiedere.",
+     "sbagliate": [
+      "Il disegno è venuto male.",
+      "La maestra lo sgrida."
+     ]
+    },
+    {
+     "d": "Che cosa sente Omar nel corpo quando la rabbia è grande?",
+     "giusta": "orecchie calde e mani strette a pugno",
+     "sbagliate": [
+      "freddo ai piedi",
+      "sonno e fame"
+     ]
+    },
+    {
+     "d": "Che cosa fa Omar per calmarsi?",
+     "giusta": "Si ferma e respira piano.",
+     "sbagliate": [
+      "Dà uno spintone a Teo.",
+      "Strappa il disegno."
+     ]
+    },
+    {
+     "d": "Che frase usa Omar per dire come si sente?",
+     "giusta": "«Io mi arrabbio quando prendi le mie cose senza chiedere.»",
+     "sbagliate": [
+      "«Sei un ladro!»",
+      "«Non ti parlo più!»"
+     ]
+    },
+    {
+     "d": "Come finisce la storia?",
+     "giusta": "Teo chiede scusa e i due si prestano i pennarelli.",
+     "sbagliate": [
+      "Litigano e piangono.",
+      "Omar va dalla preside."
+     ]
+    },
+    {
+     "d": "Perché è utile fermarsi quando la rabbia è grande?",
+     "giusta": "Perché con la rabbia piccola si pensa meglio.",
+     "sbagliate": [
+      "Perché così si vince.",
+      "Perché la rabbia è vietata."
+     ]
+    }
+   ],
+   "autore": "Lavagna Amica",
+   "anno": "2026",
+   "nota": "Racconto originale di Lavagna Amica."
+  },
+  "scopri": {
+   "animazione": "termometro-emozioni"
+  }
  }
 ]
