@@ -2704,6 +2704,90 @@ const EMPATIA = scenaVisi([
   }
 });
 
+/* ---------- i confini: lo spazio personale, il permesso, il corpo è mio ---------- */
+function fumetto(x, y, w, testo, corpo, coda) {
+  // coda: -1 a sinistra in basso, 1 a destra in basso
+  const h = 64, cx = coda < 0 ? x + 40 : x + w - 40;
+  return nascosto(s("g", {}, s("path", { d: "M" + (x + 16) + "," + y + " h" + (w - 32) + " a16,16 0 0 1 16,16 v" + (h - 32) + " a16,16 0 0 1 -16,16 H" + (cx + 14) +
+    " l" + (-coda * 26) + ",26 l" + (coda * 6) + ",-26 H" + (x + 16) + " a16,16 0 0 1 -16,-16 v" + (-(h - 32)) + " a16,16 0 0 1 16,-16 Z", fill: "#fff", stroke: INCHIOSTRO, "stroke-width": 3 }),
+    etichetta(x + w / 2, y + h / 2 + 9, testo, corpo)));
+}
+const CONFINI = scenaVisi([
+  "Intorno a ognuno di noi c'è uno spazio invisibile, come una bolla. Si chiama spazio personale.",
+  "Se qualcuno entra nella bolla all'improvviso, senza chiedere, possiamo sentirci a disagio.",
+  "Prima di abbracciare o toccare qualcuno, si chiede il permesso: «Posso abbracciarti?»",
+  "Si può rispondere sì oppure no. Anche no va bene, e chi ha chiesto lo rispetta: fa un passo indietro.",
+  "Il tuo corpo è tuo. Le parti coperte dal costume da bagno sono private: nessuno le tocca e nessuno chiede di vederle. Solo il dottore, per curarti, con la mamma o il papà vicino.",
+  "Se qualcuno non rispetta i tuoi confini, dici NO, ti allontani e lo racconti a un adulto di cui ti fidi. Non è mai colpa tua."
+], [[260, 250, 0.62], [640, 250, 0.62]], {
+  visi: k => [["calma", "calma"], ["paura", "gioia"], ["calma", "gioia"], ["calma", "calma"], ["calma", "calma"], ["rabbia", "calma"]][k],
+  nome: k => ["lo spazio personale", "troppo vicino", "chiedo il permesso", "anche no va bene", "il mio corpo è mio", "no, vado via, lo racconto"][k],
+  crea(svg) {
+    const bolla = s("circle", { cx: 260, cy: 250, r: 140, fill: "#DDEFFF", stroke: "#2F6FD6", "stroke-width": 5, "stroke-dasharray": "14 10" });
+    svg.append(bolla);
+    return { bolla };
+  },
+  sopra(svg) {
+    const posso = fumetto(470, 40, 300, "Posso abbracciarti?", 24, -1);
+    const no = fumetto(40, 40, 250, "No, grazie.", 26, 1);
+    const via = fumetto(40, 40, 250, "NO! Smetti!", 28, 1);
+    const scudo = nascosto(s("g", {}, s("rect", { x: 470, y: 120, width: 310, height: 130, rx: 20, fill: "#fff", stroke: "#2E9E5B", "stroke-width": 6 }),
+      etichetta(625, 175, "IL MIO CORPO", 30), etichetta(625, 220, "È MIO", 34)));
+    svg.append(posso, no, via, scudo);
+    return { posso, no, via, scudo };
+  },
+  vai(k, v, so, o) {
+    vedi(o.posso, k === 2); vedi(o.no, k === 3); vedi(o.via, k === 5); vedi(o.scudo, k === 4);
+    vedi(v[1].g, k !== 4);
+    so.bolla.setAttribute("fill", k === 1 || k === 5 ? "#FFE1DC" : "#DDEFFF");
+    so.bolla.setAttribute("stroke", k === 1 || k === 5 ? "#E0332B" : "#2F6FD6");
+  },
+  anima(k, t, v) {
+    const x = [640, 405, 450, 640, 640, 680][k];
+    const g = v[1].g, ora = Number(g.dataset.x || 640), nuovo = movimentoRidotto() ? x : ora + (x - ora) * 0.05;
+    g.dataset.x = nuovo;
+    g.setAttribute("transform", "translate(" + nuovo.toFixed(1) + ",250) scale(0.62)");
+  }
+});
+
+/* ---------- il termometro delle emozioni: piccole, medie, grandi ---------- */
+const LIVELLI_TERMO = [0.12, 0.35, 0.62, 0.92, 0.6, 0.3, 0.12];
+const TERMOMETRO_EMOZIONI = scenaVisi([
+  "Le emozioni possono essere piccole, medie o grandi. Il termometro delle emozioni ci aiuta a misurarle.",
+  "Un compagno mi prende la matita: sento un po' di fastidio. È un'emozione piccola.",
+  "Me la prende ancora e non me la ridà: sono arrabbiato. È un'emozione media.",
+  "Poi ride di me: la rabbia diventa grandissima, è furia. Quando il termometro è rosso, è difficile pensare.",
+  "Mi fermo. Faccio respiri lenti e conto fino a 10: il termometro scende.",
+  "Ora riesco a parlare: «Mi dai la matita, per favore? Non mi piace quando ridi di me.»",
+  "Quando l'emozione è piccola è più facile trovare una soluzione. Se resta grande, chiedo aiuto a un adulto."
+], [[230, 235, 0.9]], {
+  visi: k => [["calma", "calma", "rabbia", "rabbia", "tristezza", "calma", "gioia"][k]],
+  nome: k => ["", "fastidio", "rabbia", "furia", "mi fermo e respiro", "dico come mi sento", ""][k],
+  crea(svg) {
+    const g = s("g", {});
+    g.append(s("rect", { x: 560, y: 40, width: 70, height: 320, rx: 35, fill: "#fff", stroke: INCHIOSTRO, "stroke-width": 5 }),
+      s("circle", { cx: 595, cy: 380, r: 50, fill: "#E0332B", stroke: INCHIOSTRO, "stroke-width": 5 }));
+    const colonna = s("rect", { x: 575, width: 40, rx: 18, fill: "#E0332B" });
+    g.append(colonna);
+    [["furia", 90, "#E0332B"], ["rabbia", 190, "#F28C28"], ["fastidio", 290, "#E2B100"]].forEach(([t, y, c]) => {
+      g.append(s("line", { x1: 630, x2: 660, y1: y, y2: y, stroke: INCHIOSTRO, "stroke-width": 4 }));
+      const e = etichetta(720, y + 9, t, 26);
+      e.setAttribute("fill", c);
+      g.append(e);
+    });
+    svg.append(g);
+    return { colonna, h: 0.1 };
+  },
+  anima(k, t, v, o) {
+    const meta = LIVELLI_TERMO[k];
+    o.h = movimentoRidotto() ? meta : o.h + (meta - o.h) * 0.04;
+    const alto = 20 + o.h * 300;
+    o.colonna.setAttribute("y", (360 - alto).toFixed(1));
+    o.colonna.setAttribute("height", (alto + 20).toFixed(1));
+    o.colonna.setAttribute("fill", o.h > 0.75 ? "#E0332B" : o.h > 0.45 ? "#F28C28" : "#E2B100");
+  }
+});
+
 /* ---------- analisi grammaticale e analisi logica ---------- */
 // La frase in riquadri; a ogni passo alcune parole (o gruppi) si colorano e ricevono il loro nome sotto.
 function fraseAnalizzata(pezzi, colori) {
@@ -3485,7 +3569,7 @@ const MOLTIPLICAZIONE_DUE_CIFRE = {
   }
 };
 
-const SPIEGAZIONI = { "stati-materia": STATI, "moltiplicazione-due-cifre": MOLTIPLICAZIONE_DUE_CIFRE, cambio: CAMBIO, "salti-numeri": SALTI_NUMERI, raddoppi: RADDOPPI, "per-10": PER_DIECI, "divisione-pezzi": DIVISIONE_PEZZI, misure: MISURE, equivalenze: EQUIVALENZE, tastiera: TASTIERA, suona: SUONA, "a-an": A_AN, "pronomi-inglese": PRONOMI_EN, "ing-inglese": ING_EN, "maiuscolo-minuscolo": MAIUSCOLO_MINUSCOLO, quadrilinea: QUADRILINEA, "togliere-10": TOGLIERE_10, "moltiplicazione-colonna": MOLTIPLICAZIONE_COLONNA, "fare-10": FARE_10, "linea-vuota": LINEA_VUOTA, "moltiplicazione-giapponese": GIAPPONESE, divisione: DIVISIONE, "divisione-colonna": DIVISIONE_COLONNA, emozioni: EMOZIONI, "analisi-grammaticale": ANALISI_GRAMMATICALE, "facce-emozioni": FACCE_EMOZIONI, "corpo-emozioni": CORPO_EMOZIONI, calmarsi: CALMARSI, empatia: EMPATIA, "analisi-logica": ANALISI_LOGICA, barre: BARRE, "linee-rette": LINEE_RETTE, angoli: ANGOLI, simmetria: SIMMETRIA, perimetro: PERIMETRO, "valore-posizionale": VALORE, frazioni: FRAZIONI, "pari-dispari": PARI, "retta-numeri": RETTA, riporto: RIPORTO, prestito: PRESTITO, "tavola-pitagorica": TAVOLA,
+const SPIEGAZIONI = { "stati-materia": STATI, "moltiplicazione-due-cifre": MOLTIPLICAZIONE_DUE_CIFRE, cambio: CAMBIO, "salti-numeri": SALTI_NUMERI, raddoppi: RADDOPPI, "per-10": PER_DIECI, "divisione-pezzi": DIVISIONE_PEZZI, misure: MISURE, equivalenze: EQUIVALENZE, tastiera: TASTIERA, suona: SUONA, "a-an": A_AN, "pronomi-inglese": PRONOMI_EN, "ing-inglese": ING_EN, "maiuscolo-minuscolo": MAIUSCOLO_MINUSCOLO, quadrilinea: QUADRILINEA, "togliere-10": TOGLIERE_10, "moltiplicazione-colonna": MOLTIPLICAZIONE_COLONNA, "fare-10": FARE_10, "linea-vuota": LINEA_VUOTA, "moltiplicazione-giapponese": GIAPPONESE, divisione: DIVISIONE, "divisione-colonna": DIVISIONE_COLONNA, emozioni: EMOZIONI, "analisi-grammaticale": ANALISI_GRAMMATICALE, "facce-emozioni": FACCE_EMOZIONI, "corpo-emozioni": CORPO_EMOZIONI, calmarsi: CALMARSI, empatia: EMPATIA, confini: CONFINI, "termometro-emozioni": TERMOMETRO_EMOZIONI, "analisi-logica": ANALISI_LOGICA, barre: BARRE, "linee-rette": LINEE_RETTE, angoli: ANGOLI, simmetria: SIMMETRIA, perimetro: PERIMETRO, "valore-posizionale": VALORE, frazioni: FRAZIONI, "pari-dispari": PARI, "retta-numeri": RETTA, riporto: RIPORTO, prestito: PRESTITO, "tavola-pitagorica": TAVOLA,
   moltiplicazione: MOLTIPLICAZIONE, tabelline: insieme(MOLTIPLICAZIONE, TAVOLA), "ciclo-acqua": ACQUA, pianta: PIANTA, "sistema-solare": SISTEMA, universo: UNIVERSO, vita: VITA, dinosauri: DINOSAURI, "paleolitico-neolitico": PALEOLITICO,
   fonti: FONTI, "linea-del-tempo": LINEA, "punti-cardinali": PUNTI, carte: CARTE,
   "proprieta-addizione": insieme(COMMUTATIVA_ADD, ASSOCIATIVA_ADD, DISSOCIATIVA_ADD), "proprieta-sottrazione": INVARIANTIVA,
