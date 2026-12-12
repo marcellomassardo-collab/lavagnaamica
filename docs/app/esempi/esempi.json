@@ -32690,5 +32690,785 @@
     }
    ]
   }
+ },
+ {
+  "id": "universo-indirizzo",
+  "materia": "Scienze",
+  "livello": 2,
+  "titolo": "Il nostro indirizzo nell'universo",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine, dal più piccolo al più grande.",
+  "dati": {
+   "passi": [
+    {
+     "t": "la Terra"
+    },
+    {
+     "t": "il Sistema solare"
+    },
+    {
+     "t": "la Via Lattea"
+    },
+    {
+     "t": "il Gruppo Locale"
+    },
+    {
+     "t": "Laniakea"
+    },
+    {
+     "t": "l'Universo"
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "zoom-universo"
+  }
+ },
+ {
+  "id": "universo-grandezze",
+  "materia": "Scienze",
+  "livello": 3,
+  "titolo": "Quanto è grande?",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Leggi e scegli.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Che cos'è la Via Lattea?"
+     },
+     "giusta": {
+      "t": "la nostra galassia"
+     },
+     "sbagliate": [
+      {
+       "t": "un pianeta"
+      },
+      {
+       "t": "una stella"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Che cos'è un anno luce?"
+     },
+     "giusta": {
+      "t": "la strada che fa la luce in un anno"
+     },
+     "sbagliate": [
+      {
+       "t": "un anno molto luminoso"
+      },
+      {
+       "t": "il tempo di un giro della Terra"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Il Sole è…"
+     },
+     "giusta": {
+      "t": "una stella"
+     },
+     "sbagliate": [
+      {
+       "t": "un pianeta"
+      },
+      {
+       "t": "una galassia"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Qual è la galassia grande più vicina alla nostra?"
+     },
+     "giusta": {
+      "t": "Andromeda"
+     },
+     "sbagliate": [
+      {
+       "t": "Laniakea"
+      },
+      {
+       "t": "Marte"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Quante galassie ci sono nell'universo che possiamo osservare?"
+     },
+     "giusta": {
+      "t": "centinaia di miliardi"
+     },
+     "sbagliate": [
+      {
+       "t": "una sola"
+      },
+      {
+       "t": "otto"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Come si chiama il gruppo di più di 80 galassie in cui c'è la Via Lattea?"
+     },
+     "giusta": {
+      "t": "il Gruppo Locale"
+     },
+     "sbagliate": [
+      {
+       "t": "il Sistema solare"
+      },
+      {
+       "t": "la Luna"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "zoom-universo"
+  }
+ },
+ {
+  "id": "materia-dentro",
+  "materia": "Scienze",
+  "livello": 2,
+  "titolo": "Dentro la materia",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine, dal più grande al più piccolo.",
+  "dati": {
+   "passi": [
+    {
+     "t": "la mano"
+    },
+    {
+     "t": "la cellula"
+    },
+    {
+     "t": "la molecola"
+    },
+    {
+     "t": "l'atomo"
+    },
+    {
+     "t": "il nucleo"
+    },
+    {
+     "t": "il protone"
+    },
+    {
+     "t": "il quark"
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "zoom-materia"
+  }
+ },
+ {
+  "id": "atomo-parti",
+  "materia": "Scienze",
+  "livello": 3,
+  "titolo": "Le parti dell'atomo",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Abbina ogni nome alla sua spiegazione.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "molecola"
+     },
+     {
+      "t": "un gruppetto di atomi legati"
+     }
+    ],
+    [
+     {
+      "t": "nucleo"
+     },
+     {
+      "t": "il centro dell'atomo"
+     }
+    ],
+    [
+     {
+      "t": "protone"
+     },
+     {
+      "t": "sta nel nucleo, ha la carica positiva"
+     }
+    ],
+    [
+     {
+      "t": "neutrone"
+     },
+     {
+      "t": "sta nel nucleo, senza carica"
+     }
+    ],
+    [
+     {
+      "t": "elettrone"
+     },
+     {
+      "t": "forma la nuvola intorno al nucleo"
+     }
+    ],
+    [
+     {
+      "t": "quark"
+     },
+     {
+      "t": "un pezzetto del protone e del neutrone"
+     }
+    ]
+   ]
+  },
+  "scopri": {
+   "animazione": "zoom-materia"
+  }
+ },
+ {
+  "id": "acqua-molecola",
+  "materia": "Scienze",
+  "livello": 2,
+  "titolo": "La molecola dell'acqua",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Leggi e scegli.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Come si scrive la molecola dell'acqua?"
+     },
+     "giusta": {
+      "t": "H₂O"
+     },
+     "sbagliate": [
+      {
+       "t": "CO₂"
+      },
+      {
+       "t": "O₃"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Quanti atomi di idrogeno ci sono in una molecola d'acqua?"
+     },
+     "giusta": {
+      "t": "2"
+     },
+     "sbagliate": [
+      {
+       "t": "1"
+      },
+      {
+       "t": "3"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Quanti atomi di ossigeno ci sono in una molecola d'acqua?"
+     },
+     "giusta": {
+      "t": "1"
+     },
+     "sbagliate": [
+      {
+       "t": "2"
+      },
+      {
+       "t": "0"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Quanti atomi in fila fanno circa un millimetro?"
+     },
+     "giusta": {
+      "t": "10 milioni"
+     },
+     "sbagliate": [
+      {
+       "t": "10"
+      },
+      {
+       "t": "1000"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "zoom-materia"
+  }
+ },
+ {
+  "id": "quanti-domande",
+  "materia": "Scienze",
+  "livello": 3,
+  "titolo": "La meccanica quantistica",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Leggi e scegli.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Che cosa studia la meccanica quantistica?"
+     },
+     "giusta": {
+      "t": "le cose piccolissime, come atomi ed elettroni"
+     },
+     "sbagliate": [
+      {
+       "t": "le montagne"
+      },
+      {
+       "t": "le stelle cadenti"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Come si chiamano i pacchetti di energia?"
+     },
+     "giusta": {
+      "t": "quanti"
+     },
+     "sbagliate": [
+      {
+       "t": "pacchi"
+      },
+      {
+       "t": "gradi"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "L'energia nell'atomo è come…"
+     },
+     "giusta": {
+      "t": "una scala a gradini"
+     },
+     "sbagliate": [
+      {
+       "t": "una rampa liscia"
+      },
+      {
+       "t": "un fiume"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Che cosa succede quando l'elettrone scende di un gradino?"
+     },
+     "giusta": {
+      "t": "manda fuori un lampo di luce"
+     },
+     "sbagliate": [
+      {
+       "t": "si rompe"
+      },
+      {
+       "t": "diventa un protone"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Come si chiamano i pacchetti di luce?"
+     },
+     "giusta": {
+      "t": "fotoni"
+     },
+     "sbagliate": [
+      {
+       "t": "elettroni"
+      },
+      {
+       "t": "neutroni"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Che cosa funziona grazie alla meccanica quantistica?"
+     },
+     "giusta": {
+      "t": "i LED, i laser, i computer"
+     },
+     "sbagliate": [
+      {
+       "t": "le biciclette"
+      },
+      {
+       "t": "gli ombrelli"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "quanti"
+  }
+ },
+ {
+  "id": "computer-ingresso-uscita",
+  "materia": "Informatica",
+  "livello": 1,
+  "titolo": "Ingresso o uscita?",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "I dati entrano nel computer o escono? Raggruppa.",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "ingresso: i dati entrano",
+     "elementi": [
+      {
+       "t": "tastiera"
+      },
+      {
+       "t": "mouse"
+      },
+      {
+       "t": "microfono"
+      },
+      {
+       "t": "fotocamera"
+      },
+      {
+       "t": "scanner"
+      }
+     ]
+    },
+    {
+     "nome": "uscita: i dati escono",
+     "elementi": [
+      {
+       "t": "schermo"
+      },
+      {
+       "t": "stampante"
+      },
+      {
+       "t": "casse"
+      },
+      {
+       "t": "cuffie"
+      },
+      {
+       "t": "proiettore"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "computer"
+  }
+ },
+ {
+  "id": "computer-parti",
+  "materia": "Informatica",
+  "livello": 2,
+  "titolo": "Com'è fatto un computer",
+  "scrittura": "doppio",
+  "tipo": "coppie",
+  "gioco": "abbina",
+  "consegna": "Abbina ogni parte a quello che fa.",
+  "dati": {
+   "coppie": [
+    [
+     {
+      "t": "processore (CPU)"
+     },
+     {
+      "t": "fa i calcoli: è il cervello"
+     }
+    ],
+    [
+     {
+      "t": "RAM"
+     },
+     {
+      "t": "ricorda i dati mentre lavori"
+     }
+    ],
+    [
+     {
+      "t": "disco"
+     },
+     {
+      "t": "conserva i dati anche da spento"
+     }
+    ],
+    [
+     {
+      "t": "tastiera"
+     },
+     {
+      "t": "fa entrare le lettere"
+     }
+    ],
+    [
+     {
+      "t": "schermo"
+     },
+     {
+      "t": "fa vedere il risultato"
+     }
+    ]
+   ]
+  },
+  "scopri": {
+   "animazione": "computer"
+  }
+ },
+ {
+  "id": "binario-domande",
+  "materia": "Informatica",
+  "livello": 3,
+  "titolo": "Il codice binario",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Leggi e scegli.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Quali cifre usa il codice binario?"
+     },
+     "giusta": {
+      "t": "solo 0 e 1"
+     },
+     "sbagliate": [
+      {
+       "t": "da 0 a 9"
+      },
+      {
+       "t": "solo 1"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Un singolo 0 o 1 si chiama…"
+     },
+     "giusta": {
+      "t": "bit"
+     },
+     "sbagliate": [
+      {
+       "t": "byte"
+      },
+      {
+       "t": "pixel"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Quanti bit fanno un byte?"
+     },
+     "giusta": {
+      "t": "8"
+     },
+     "sbagliate": [
+      {
+       "t": "2"
+      },
+      {
+       "t": "10"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Le lampadine valgono 8, 4, 2, 1. Sono accese 4 e 1: che numero è?"
+     },
+     "giusta": {
+      "t": "5"
+     },
+     "sbagliate": [
+      {
+       "t": "41"
+      },
+      {
+       "t": "3"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Le lampadine valgono 8, 4, 2, 1. Sono accese 8 e 2: che numero è?"
+     },
+     "giusta": {
+      "t": "10"
+     },
+     "sbagliate": [
+      {
+       "t": "82"
+      },
+      {
+       "t": "6"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Che numero è 0011?"
+     },
+     "giusta": {
+      "t": "3"
+     },
+     "sbagliate": [
+      {
+       "t": "11"
+      },
+      {
+       "t": "2"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "binario"
+  }
+ },
+ {
+  "id": "algoritmo-denti",
+  "materia": "Informatica",
+  "livello": 1,
+  "titolo": "Un algoritmo: lavarsi i denti",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Un algoritmo è una lista di istruzioni in ordine. Riordina.",
+  "dati": {
+   "passi": [
+    {
+     "t": "Prendo lo spazzolino."
+    },
+    {
+     "t": "Metto il dentifricio."
+    },
+    {
+     "t": "Spazzolo i denti."
+    },
+    {
+     "t": "Sciacquo la bocca."
+    },
+    {
+     "t": "Lavo lo spazzolino."
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "algoritmo"
+  }
+ },
+ {
+  "id": "algoritmo-parole",
+  "materia": "Informatica",
+  "livello": 2,
+  "titolo": "Le parole del coding",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Metti ogni parola al suo posto.",
+  "dati": {
+   "frasi": [
+    "Una lista di istruzioni in ordine si chiama [algoritmo].",
+    "Un errore nel programma si chiama [bug].",
+    "Correggere gli errori si chiama [debug].",
+    "Un algoritmo scritto per il computer è un [programma].",
+    "Scrivere programmi si chiama [coding]."
+   ],
+   "extra": [
+    "mouse"
+   ]
+  },
+  "scopri": {
+   "animazione": "algoritmo"
+  }
+ },
+ {
+  "id": "internet-sicuro",
+  "materia": "Informatica",
+  "livello": 1,
+  "titolo": "Su internet: va bene o non va bene?",
+  "scrittura": "doppio",
+  "tipo": "gruppi",
+  "gioco": "raggruppa",
+  "consegna": "Metti ogni azione nel gruppo giusto.",
+  "dati": {
+   "gruppi": [
+    {
+     "nome": "va bene",
+     "elementi": [
+      {
+       "t": "tengo segreta la password"
+      },
+      {
+       "t": "chiedo a un adulto prima di scaricare"
+      },
+      {
+       "t": "dico a un adulto se vedo qualcosa che mi fa paura"
+      },
+      {
+       "t": "sono gentile nei messaggi"
+      }
+     ]
+    },
+    {
+     "nome": "non va bene",
+     "elementi": [
+      {
+       "t": "do il mio indirizzo a uno sconosciuto"
+      },
+      {
+       "t": "mando foto a chi non conosco"
+      },
+      {
+       "t": "dico la password agli amici"
+      },
+      {
+       "t": "accetto di incontrare chi ho conosciuto online"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "computer"
+  }
  }
 ]
