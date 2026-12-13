@@ -1,6 +1,6 @@
 // Le pagine dell'app e il passaggio dall'una all'altra (tutto dopo il # dell'indirizzo).
 
-import { GIOCHI, TIPI, MOTIVI, MATERIE, giochiPer, consegnaDi, valida } from "./modello.js";
+import { GIOCHI, TIPI, MOTIVI, MATERIE, ANIMAZIONI, giochiPer, consegnaDi, valida } from "./modello.js";
 import { caricaEsempi, elencoMiei, trovaMio, salvaMio, eliminaMio, inLink, daLink, scaricaFile, apriFile } from "./dati.js";
 import { impostazioni, applica, cambia, LIMITI, VELOCITA, TEMI } from "./impostazioni.js";
 import { parla, zitto, voceDisponibile, soloVociVecchie, vociDelDispositivo, vociInglesiDelDispositivo, impostaLingua, quandoCambianoLeVoci } from "./voce.js";
@@ -223,7 +223,9 @@ async function vistaMateria(m) {
       el("button", { type: "button", class: "tasto-piccolo", on: { click: () => document.getElementById("livello-" + n).scrollIntoView({ behavior: "smooth" }) } },
         n ? "Livello " + n : "Altri", el("span", { class: "tenue", text: " · " + qui.filter(e => livelloDi(e) === n).length })))) : null,
     m === "Arte e immagine" ? el("a", { class: "tasto-piccolo", href: "#/materia/" + encodeURIComponent(m), on: { click: e => { e.preventDefault(); document.getElementById("lavoretti").scrollIntoView({ behavior: "smooth" }); } } }, "✂️ Lavoretti da stampare") : null,
+    spiegazioniDi(qui, m).length ? el("a", { class: "tasto-piccolo", href: "#/materia/" + encodeURIComponent(m), on: { click: e => { e.preventDefault(); document.getElementById("spiegazioni").scrollIntoView({ behavior: "smooth" }); } } }, "🎬 Spiegazioni") : null,
     sezioni,
+    sezioneSpiegazioni(qui, m),
     m === "Arte e immagine" ? sezioneLavoretti() : null)));
   const ultimo = ultimoGiocato && document.querySelector('.livello a[href="#/gioca/es/' + ultimoGiocato + '"]');
   if (ultimo) ultimo.scrollIntoView({ block: "center" });
@@ -315,6 +317,7 @@ async function casa() {
       el("p", { text: "Per la LIM, il tablet e il telefono. Gratis, senza pubblicità, senza account." }),
       el("div", { class: "azioni" },
         el("a", { class: "pulsante", href: "#/crea", text: "＋ Crea un esercizio" }),
+        el("a", { class: "pulsante secondario", href: "#/spiegazioni", text: "🎬 Spiegazioni" }),
         el("a", { class: "pulsante secondario", href: "#/strumenti", text: "🧰 Strumenti per la LIM" }),
         el("button", { type: "button", class: "pulsante secondario", text: "📂 Apri un file", on: { click: () => file.click() } }),
         file)),
@@ -709,6 +712,68 @@ function info() {
       el("a", { href: "https://www.paypal.com/paypalme/marcellomassardo", rel: "noopener", target: "_blank", text: "PayPal" }), ".")));
 }
 
+/* ---------- le spiegazioni animate, da sole ---------- */
+// Tutte le spiegazioni in una pagina, divise per materia (la materia degli esercizi che le usano).
+// Aperta una spiegazione, alla fine si scelgono gli esercizi che la usano.
+// Il percorso delle spiegazioni di una materia: tappe in ordine di livello, dal più facile al più difficile.
+// Una spiegazione già vista su questo dispositivo ha la spunta.
+const VISTE = "la.spiegazioniViste";
+const viste = () => { try { return JSON.parse(localStorage.getItem(VISTE) || "[]"); } catch { return []; } };
+function segnaVista(k) { const v = viste(); if (!v.includes(k)) { v.push(k); try { localStorage.setItem(VISTE, JSON.stringify(v)); } catch { /* niente memoria: pazienza */ } } }
+function spiegazioniDi(esempi, m) {
+  const tappe = [];
+  esempi.filter(e => materiaDi(e) === m).sort((a, b) => livelloDi(a) - livelloDi(b))
+    .forEach(e => { const k = e.scopri && e.scopri.animazione; if (k && ANIMAZIONI[k] && !tappe.some(t => t.k === k)) tappe.push({ k, livello: livelloDi(e) }); });
+  return tappe;
+}
+function sezioneSpiegazioni(esempi, m, conId = true) {
+  const tappe = spiegazioniDi(esempi, m), v = viste();
+  if (!tappe.length) return null;
+  const fatte = tappe.filter(t => v.includes(t.k)).length;
+  let livello = -1;
+  return el("section", conId ? { id: "spiegazioni" } : {},
+    el("h2", {}, el("span", { "aria-hidden": "true", text: (conId ? "🎬" : ICONE_MATERIE[m] || "") + " " }), conId ? "Il percorso delle spiegazioni" : m,
+      el("span", { class: "tenue", text: "  · " + fatte + " su " + tappe.length + " viste" })),
+    el("ol", { class: "percorso", style: "--colore:var(--m-" + MATERIE.indexOf(m) + ")" }, tappe.flatMap((t, i) => {
+      const cartello = t.livello !== livello ? el("li", { class: "percorso-livello", "aria-hidden": "true", text: t.livello ? "Livello " + t.livello : "Altre" }) : null;
+      livello = t.livello;
+      const vista = v.includes(t.k);
+      return [cartello, el("li", { class: "percorso-tappa" + (vista ? " vista" : "") },
+        el("span", { class: "percorso-numero", "aria-hidden": "true", text: vista ? "✓" : String(i + 1) }),
+        el("a", { class: "tasto", href: "#/spiegazioni/" + encodeURIComponent(t.k), text: ANIMAZIONI[t.k] + (vista ? " (vista)" : "") }))];
+    }).filter(Boolean)));
+}
+async function vistaSpiegazioni(chiave) {
+  const esempi = await caricaEsempi();
+  const usi = {};
+  esempi.forEach(e => { const k = e.scopri && e.scopri.animazione; if (k && ANIMAZIONI[k]) (usi[k] = usi[k] || []).push(e); });
+  if (chiave && ANIMAZIONI[chiave]) {
+    const esercizi = usi[chiave] || [];
+    const area = el("div", { class: "area-gioco" });
+    const sp = spiegazione({ animazione: chiave }, () => {
+      segnaVista(chiave);
+      area.replaceChildren(el("section", {},
+        el("h2", { text: esercizi.length ? "Gli esercizi su questo argomento" : "Fine" }),
+        el("ul", { class: "schede" }, esercizi.map(e => schedaEsercizio(e, "es"))),
+        el("div", { class: "azioni" },
+          el("button", { type: "button", class: "pulsante", text: "↺ Rivedi la spiegazione", on: { click: () => vistaSpiegazioni(chiave) } }),
+          el("a", { class: "pulsante secondario", href: "#/spiegazioni", text: "🎬 Tutte le spiegazioni" }))));
+    });
+    area.append(sp.el);
+    vista(el("div", { class: "pagina" }, intestazione(), el("main", { class: "contenuto" },
+      el("a", { class: "tasto-piccolo indietro", href: "#/spiegazioni", text: "⟵ Tutte le spiegazioni" }),
+      el("h1", { text: ANIMAZIONI[chiave] }), area)));
+    quandoSiEsce(sp.ferma);
+    sp.parti();
+    return;
+  }
+  vista(el("div", { class: "pagina" }, intestazione(), el("main", { class: "contenuto" },
+    el("a", { class: "tasto-piccolo indietro", href: "#/", text: "⟵ Home" }),
+    el("h1", { text: "🎬 Spiegazioni" }),
+    el("p", { class: "tenue", text: "Le spiegazioni animate da guardare insieme alla LIM, passo dopo passo. Alla fine trovi gli esercizi sullo stesso argomento." }),
+    ...MATERIE.map(m => sezioneSpiegazioni(esempi, m, false)))));
+}
+
 /* ---------- strada ---------- */
 
 async function instrada() {
@@ -726,6 +791,7 @@ async function instrada() {
     }
     else if (pagina1 === "insegnanti" && catalogoAttivo) await vistaInsegnanti();
     else if (pagina1 === "moderazione" && catalogoAttivo) await vistaModerazione();
+    else if (pagina1 === "spiegazioni") await vistaSpiegazioni(a ? decodeURIComponent(a) : "");
     else if (pagina1 === "strumenti") vistaStrumenti(a);
     else if (pagina1 === "impostazioni") vistaImpostazioni();
     else if (pagina1 === "info") info();
