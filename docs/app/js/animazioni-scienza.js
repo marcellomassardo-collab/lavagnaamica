@@ -430,5 +430,89 @@ export function animazioniScienza({ s, scritta, vedi, ciclo, dado, movimentoRido
     }
   };
 
-  return { "zoom-universo": ZOOM_FUORI, "zoom-materia": ZOOM_DENTRO, quanti: QUANTI, computer: COMPUTER, binario: BINARIO, algoritmo: ALGORITMO };
+
+  // ----- la bussola: la calamita, la storia, come si usa, come costruirne una -----
+  const BUSSOLA = {
+    passi: [
+      "La BUSSOLA è uno strumento che ci dice dov'è il nord. Ha un ago che si gira da solo e una scatola con scritti i punti cardinali.",
+      "Tutto comincia da una pietra speciale, la MAGNETITE: è una calamita naturale e attira il ferro. In Cina la conoscevano già più di duemila anni fa.",
+      "Se strofino un ago di ferro sulla calamita, l'ago diventa anche lui una piccola calamita. Se lo lascio girare libero, per esempio su un sughero nell'acqua, si mette sempre nella stessa direzione: verso nord. Il primo a scriverlo chiaramente fu lo scienziato cinese Shen Kuo, nel 1088.",
+      "I marinai cinesi usavano l'ago calamitato per navigare intorno all'anno 1100. Poco dopo arrivò anche nel Mediterraneo: in Europa se ne scrive intorno al 1190. I marinai chiusero l'ago in una scatoletta, il «bossolo»: da qui il nome BUSSOLA. Ad Amalfi si racconta di un inventore, Flavio Gioia, ma è solo una leggenda.",
+      "Perché l'ago indica il nord? Perché la Terra stessa è come una grande calamita! L'ago punta verso il polo nord magnetico, che è vicino al Polo Nord, ma non proprio nello stesso posto.",
+      "Come si usa: tengo la bussola piatta sulla mano, lontana da oggetti di ferro, calamite e telefoni, che ingannano l'ago. Aspetto che l'ago stia fermo.",
+      "Poi giro piano la scatola finché la N è sotto la punta colorata dell'ago. Ora so dove sono il nord, l'est, il sud e l'ovest.",
+      "Proviamo a costruirne una in classe: strofino un ago sulla calamita, sempre nello stesso verso, una ventina di volte. Lo appoggio su un tappo di sughero che galleggia in una ciotola d'acqua. Quando si ferma, l'ago indica il nord!"
+    ],
+    crea(svg) {
+      svg.append(s("rect", { width: 800, height: 450, fill: "#F5F0E4" }));
+      const CX = 250, CY = 225, R = 150;
+      // la bussola: scatola, quadrante che gira, ago
+      const quadrante = s("g", {});
+      quadrante.append(s("circle", { r: R - 16, fill: "#FFFDF6", stroke: NERO, "stroke-width": 3 }));
+      for (let i = 0; i < 36; i++) { const a = i * Math.PI / 18, l = i % 9 === 0 ? 22 : i % 3 === 0 ? 14 : 8;
+        quadrante.append(s("line", { x1: Math.sin(a) * (R - 18), y1: -Math.cos(a) * (R - 18), x2: Math.sin(a) * (R - 18 - l), y2: -Math.cos(a) * (R - 18 - l), stroke: NERO, "stroke-width": i % 9 ? 2 : 4 })); }
+      [["N", 0, ROSSO], ["E", 90, NERO], ["S", 180, NERO], ["O", 270, NERO]].forEach(([l, g, c]) => {
+        const a = g * Math.PI / 180; quadrante.append(testo(Math.sin(a) * (R - 62), -Math.cos(a) * (R - 62) + 13, l, 38, c)); });
+      const ago = s("g", {}, s("path", { d: "M0,-112 L16,0 L-16,0 Z", fill: ROSSO, stroke: NERO, "stroke-width": 3 }),
+        s("path", { d: "M0,112 L16,0 L-16,0 Z", fill: "#fff", stroke: NERO, "stroke-width": 3 }), s("circle", { r: 9, fill: GIALLO, stroke: NERO, "stroke-width": 3 }));
+      const bussola = s("g", { transform: `translate(${CX} ${CY})` }, s("circle", { r: R + 8, fill: "#B8862F", stroke: NERO, "stroke-width": 5 }), s("circle", { r: R - 6, fill: "#D9B26A" }), quadrante, ago);
+      const nordVero = s("g", {}, s("path", { d: `M${CX},${CY - R - 60} l-14,26 h28 Z`, fill: BLU }), testo(CX + 70, CY - R - 34, "nord", 22, BLU));
+      const titolo = s("g", {}, testo(590, 170, "LA BUSSOLA", 46, BLU), testo(590, 220, "indica il nord", 28), testo(590, 300, "ago + scatola", 24, "#6B5A3A"));
+      const consigli = s("g", {}, testo(590, 130, "piatta sulla mano", 26, VERDE), testo(590, 190, "lontana da ferro,", 24, ROSSO), testo(590, 222, "calamite e telefoni", 24, ROSSO), testo(590, 290, "aspetto che si fermi", 26, VERDE));
+      const allinea = s("g", {}, testo(590, 160, "giro la scatola:", 28), testo(590, 205, "la N sotto la punta", 28, ROSSO), testo(590, 240, "colorata dell'ago", 28, ROSSO));
+      // la magnetite con i chiodi
+      const pietra = s("g", {}, s("path", { d: "M300,250 C300,170 420,150 480,190 C560,200 560,300 500,320 C430,350 320,330 300,250 Z", fill: "#4A4A52", stroke: NERO, "stroke-width": 5 }),
+        ...[[310, 220, -60], [380, 175, -15], [470, 185, 20], [540, 250, 75], [470, 325, 150], [360, 315, -150]].map(([x, y, r]) =>
+          s("g", { transform: `translate(${x} ${y}) rotate(${r})` }, s("rect", { x: -4, y: -70, width: 8, height: 70, fill: "#A8AFB6", stroke: NERO, "stroke-width": 2 }), s("rect", { x: -11, y: -76, width: 22, height: 8, rx: 2, fill: "#A8AFB6", stroke: NERO, "stroke-width": 2 }))),
+        testo(420, 432, "magnetite: una calamita naturale", 28), testo(650, 90, "attira il ferro", 24, ROSSO));
+      // l'ago sul sughero nell'acqua (passi 2 e 7)
+      const agoAcqua = s("g", { transform: "rotate(0)" }, s("rect", { x: -120, y: -5, width: 240, height: 10, rx: 5, fill: "#A8AFB6", stroke: NERO, "stroke-width": 2 }), s("path", { d: "M120,-5 L136,0 L120,5 Z", fill: ROSSO }));
+      const sughero = s("g", { transform: "translate(400 215)" }, s("circle", { r: 40, fill: "#C8925A", stroke: NERO, "stroke-width": 4 }), agoAcqua);
+      const ciotola = s("g", {}, s("ellipse", { cx: 400, cy: 215, rx: 230, ry: 150, fill: "#BFE3F5", stroke: NERO, "stroke-width": 6 }), sughero,
+        s("path", { d: "M720,90 l-14,26 h28 Z", fill: BLU }), testo(720, 145, "nord", 22, BLU), testo(400, 420, "ago calamitato su un tappo di sughero", 26));
+      // il viaggio dalla Cina al Mediterraneo
+      const nave = (x, y, c) => s("g", { transform: `translate(${x} ${y})` }, s("path", { d: "M-60,0 L60,0 L42,26 L-42,26 Z", fill: "#8A5A2B", stroke: NERO, "stroke-width": 3 }),
+        s("line", { x1: 0, y1: 0, x2: 0, y2: -80, stroke: NERO, "stroke-width": 4 }), s("path", { d: "M4,-76 L52,-14 L4,-14 Z", fill: c, stroke: NERO, "stroke-width": 3 }));
+      const viaggio = s("g", {}, s("rect", { y: 300, width: 800, height: 150, fill: "#9FCDEB" }), nave(630, 310, "#E9C46A"), nave(170, 310, "#fff"),
+        testo(630, 120, "CINA", 34, ROSSO), testo(630, 160, "verso il 1100", 24), testo(170, 120, "MEDITERRANEO", 30, BLU), testo(170, 160, "verso il 1190", 24),
+        s("path", { d: "M540,200 C450,150 350,150 260,200", fill: "none", stroke: NERO, "stroke-width": 4, "stroke-dasharray": "10 8" }), s("path", { d: "M276,184 L258,202 L283,206", fill: "none", stroke: NERO, "stroke-width": 4 }),
+        testo(400, 420, "bossolo = scatoletta → BUSSOLA", 28, NERO));
+      // la Terra calamita
+      const linee = s("g", {});
+      [60, 110, 160].forEach(w => [-1, 1].forEach(lato => linee.append(s("path", { d: `M400,95 C${400 + lato * (w * 2.2)},40 ${400 + lato * (w * 2.2)},410 400,355`, fill: "none", stroke: "#E07A5F", "stroke-width": 3, "stroke-dasharray": "6 6" }))));
+      const piccoli = [[180, 225], [620, 225], [300, 70], [500, 70], [300, 380], [500, 380]].map(([x, y]) => s("g", { transform: `translate(${x} ${y})` },
+        s("path", { d: "M0,-22 L7,0 L-7,0 Z", fill: ROSSO }), s("path", { d: "M0,22 L7,0 L-7,0 Z", fill: "#fff", stroke: NERO, "stroke-width": 1 })));
+      const terra = s("g", {}, linee, s("circle", { cx: 400, cy: 225, r: 130, fill: "#2A6FBF", stroke: NERO, "stroke-width": 4 }),
+        s("ellipse", { cx: 370, cy: 190, rx: 60, ry: 40, fill: "#5BA35B" }), s("ellipse", { cx: 450, cy: 280, rx: 40, ry: 55, fill: "#5BA35B" }),
+        s("circle", { cx: 386, cy: 100, r: 7, fill: ROSSO }), testo(300, 30, "polo nord magnetico", 20, ROSSO), s("line", { x1: 330, y1: 38, x2: 382, y2: 94, stroke: ROSSO, "stroke-width": 2 }),
+        s("circle", { cx: 400, cy: 95, r: 6, fill: BLU }), testo(520, 30, "Polo Nord", 20, BLU), s("line", { x1: 500, y1: 38, x2: 405, y2: 92, stroke: BLU, "stroke-width": 2 }),
+        ...piccoli, testo(400, 440, "la Terra è come una grande calamita", 24));
+      const vai = scene(svg, [[bussola, [0, 5, 6]], [nordVero, [0, 5, 6]], [titolo, [0]], [consigli, [5]], [allinea, [6]], [pietra, [1]], [ciotola, [2, 7]], [viaggio, [3]], [terra, [4]]]);
+      // l'ago oscilla e si ferma verso il nord vero (in alto); il quadrante gira solo al passo 6
+      let k = 0, a = 70, v = 0, d = 0, dVerso = 0, ult = -1, aw = 80, vw = 0;
+      const ferma = ciclo(t => {
+        const dt = ult < 0 ? 0 : Math.min(.05, (t - ult) / 1000); ult = t;
+        if (movimentoRidotto()) { a = 0; aw = 0; d = dVerso; }
+        v += (-a * 9 - v * 1.6) * dt; a += v * dt;
+        vw += (-aw * 4 - vw * 2.4) * dt; aw += vw * dt;
+        d += (dVerso - d) * Math.min(1, dt * 1.5);
+        ago.setAttribute("transform", `rotate(${a.toFixed(2)})`);
+        quadrante.setAttribute("transform", `rotate(${d.toFixed(2)})`);
+        agoAcqua.setAttribute("transform", `rotate(${(aw - 90).toFixed(2)})`);
+      });
+      return {
+        vai(n) {
+          k = n; vai(n);
+          if (n === 0 || n === 5) { a = 75; v = 0; }
+          if (n === 2 || n === 7) { aw = 80; vw = 0; }
+          dVerso = n === 5 ? 50 : 0;
+          if (n === 6) d = 50;
+          if (n === 5) d = 50;
+        },
+        ferma
+      };
+    }
+  };
+
+  return { bussola: BUSSOLA, "zoom-universo": ZOOM_FUORI, "zoom-materia": ZOOM_DENTRO, quanti: QUANTI, computer: COMPUTER, binario: BINARIO, algoritmo: ALGORITMO };
 }

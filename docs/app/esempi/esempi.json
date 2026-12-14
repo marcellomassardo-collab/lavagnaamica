@@ -33470,5 +33470,207 @@
   "scopri": {
    "animazione": "computer"
   }
+ },
+ {
+  "id": "bussola-storia",
+  "materia": "Scienze",
+  "livello": 2,
+  "titolo": "La storia della bussola",
+  "scrittura": "doppio",
+  "tipo": "domande",
+  "gioco": "scelta",
+  "consegna": "Leggi e scegli.",
+  "dati": {
+   "domande": [
+    {
+     "d": {
+      "t": "Che cosa indica l'ago della bussola?"
+     },
+     "giusta": {
+      "t": "il nord"
+     },
+     "sbagliate": [
+      {
+       "t": "il sud"
+      },
+      {
+       "t": "l'ora"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Come si chiama la pietra che è una calamita naturale?"
+     },
+     "giusta": {
+      "t": "magnetite"
+     },
+     "sbagliate": [
+      {
+       "t": "marmo"
+      },
+      {
+       "t": "selce"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Dove si scoprì per primo che l'ago calamitato indica il nord?"
+     },
+     "giusta": {
+      "t": "in Cina"
+     },
+     "sbagliate": [
+      {
+       "t": "in Egitto"
+      },
+      {
+       "t": "in America"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Chi la usava per primo per navigare?"
+     },
+     "giusta": {
+      "t": "i marinai"
+     },
+     "sbagliate": [
+      {
+       "t": "i contadini"
+      },
+      {
+       "t": "i pastori"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Da che parola viene il nome «bussola»?"
+     },
+     "giusta": {
+      "t": "bossolo, una scatoletta"
+     },
+     "sbagliate": [
+      {
+       "t": "bussare alla porta"
+      },
+      {
+       "t": "bosco"
+      }
+     ]
+    },
+    {
+     "d": {
+      "t": "Flavio Gioia di Amalfi inventò la bussola?"
+     },
+     "giusta": {
+      "t": "no, è una leggenda"
+     },
+     "sbagliate": [
+      {
+       "t": "sì, nel 1088"
+      },
+      {
+       "t": "sì, in Cina"
+      }
+     ]
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "bussola"
+  }
+ },
+ {
+  "id": "bussola-come-si-usa",
+  "materia": "Scienze",
+  "livello": 2,
+  "titolo": "Come si usa la bussola",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine.",
+  "dati": {
+   "passi": [
+    {
+     "t": "Tengo la bussola piatta sulla mano."
+    },
+    {
+     "t": "Mi allontano da ferro, calamite e telefoni."
+    },
+    {
+     "t": "Aspetto che l'ago stia fermo."
+    },
+    {
+     "t": "Giro la scatola finché la N è sotto la punta colorata dell'ago."
+    },
+    {
+     "t": "Leggo dove sono nord, est, sud e ovest."
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "bussola"
+  }
+ },
+ {
+  "id": "bussola-parole",
+  "materia": "Scienze",
+  "livello": 3,
+  "titolo": "Le parole della bussola",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Metti ogni parola al suo posto.",
+  "dati": {
+   "frasi": [
+    "La [magnetite] è una pietra che attira il ferro.",
+    "L'ago della bussola è una piccola [calamita].",
+    "La Terra è come una grande calamita: per questo l'ago indica il [nord].",
+    "Il nome bussola viene da bossolo, una piccola [scatola].",
+    "Per usare la bussola la tengo [piatta] e ferma."
+   ],
+   "extra": [
+    "sud"
+   ]
+  },
+  "scopri": {
+   "animazione": "bussola"
+  }
+ },
+ {
+  "id": "bussola-costruiamo",
+  "materia": "Scienze",
+  "livello": 3,
+  "titolo": "Costruiamo una bussola",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Un esperimento da fare in classe. Metti in ordine.",
+  "dati": {
+   "passi": [
+    {
+     "t": "Strofino l'ago sulla calamita, sempre nello stesso verso."
+    },
+    {
+     "t": "Appoggio l'ago su un tappo di sughero."
+    },
+    {
+     "t": "Metto il tappo in una ciotola d'acqua."
+    },
+    {
+     "t": "Aspetto che il tappo smetta di girare."
+    },
+    {
+     "t": "Controllo con una bussola vera: l'ago indica il nord."
+    }
+   ]
+  },
+  "scopri": {
+   "animazione": "bussola"
+  }
  }
 ]
