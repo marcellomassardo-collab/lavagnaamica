@@ -64,6 +64,7 @@ export const ANIMAZIONI = {
   pianta: "Dal seme al frutto",
   "sistema-solare": "Il sistema solare",
   universo: "Dove siamo nell'universo",
+  bussola: "La bussola: chi l'ha inventata e come si usa",
   "zoom-universo": "Dallo zoom su di te all'universo intero",
   "zoom-materia": "Dentro la materia: cellule, molecole, atomi, quark",
   quanti: "La meccanica quantistica per bambini",
