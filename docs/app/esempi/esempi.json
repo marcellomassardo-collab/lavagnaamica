@@ -33672,5 +33672,134 @@
   "scopri": {
    "animazione": "bussola"
   }
+ },
+ {
+  "id": "lettura-ibn-battuta",
+  "titolo": "Storia vera · Il viaggio di Ibn Battuta",
+  "scrittura": "doppio",
+  "tipo": "brano",
+  "gioco": "brano",
+  "consegna": "Leggi con calma, poi rispondi alle domande.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "livello": 3,
+   "testo": [
+    "Ibn Battuta nacque nel 1304 a Tangeri, una città del Marocco sul mare, vicino allo stretto di Gibilterra.",
+    "A 21 anni partì da solo per andare fino in Arabia. Pensava di tornare presto: invece viaggiò per quasi trent'anni!",
+    "Attraversò il deserto con le carovane di cammelli e navigò sul mar Rosso e sull'oceano Indiano.",
+    "Visitò l'Egitto, la Siria, la Persia, l'India e le isole Maldive, e arrivò fino in Cina.",
+    "Poi tornò in Africa e attraversò il deserto del Sahara fino a Timbuctù, nel regno del Mali.",
+    "In tutto percorse circa 120.000 chilometri: è come fare tre volte il giro della Terra.",
+    "Tornato in Marocco, nella città di Fez, raccontò tutto quello che aveva visto a uno scrittore, che lo mise in un libro: «Il viaggio», in arabo Rihla. Grazie a quel libro oggi sappiamo com'era il mondo quasi 700 anni fa."
+   ],
+   "domande": [
+    {
+     "d": "Dove nacque Ibn Battuta?",
+     "giusta": "a Tangeri, in Marocco",
+     "sbagliate": [
+      "a Roma, in Italia",
+      "a Parigi, in Francia"
+     ]
+    },
+    {
+     "d": "Quanti anni aveva quando partì?",
+     "giusta": "21 anni",
+     "sbagliate": [
+      "7 anni",
+      "60 anni"
+     ]
+    },
+    {
+     "d": "Per quanto tempo viaggiò?",
+     "giusta": "quasi trent'anni",
+     "sbagliate": [
+      "due settimane",
+      "un anno"
+     ]
+    },
+    {
+     "d": "Come attraversò il deserto?",
+     "giusta": "con le carovane di cammelli",
+     "sbagliate": [
+      "in treno",
+      "in aereo"
+     ]
+    },
+    {
+     "d": "Fin dove arrivò, verso est?",
+     "giusta": "in Cina",
+     "sbagliate": [
+      "in America",
+      "in Australia"
+     ]
+    },
+    {
+     "d": "Come sappiamo del suo viaggio?",
+     "giusta": "dal suo libro, «Il viaggio»",
+     "sbagliate": [
+      "da un film",
+      "da una fotografia"
+     ]
+    }
+   ],
+   "autore": "Ibn Battuta e Ibn Juzayy",
+   "opera": "Rihla (Il viaggio)",
+   "anno": "1355",
+   "nota": "Racconto di Lavagna Amica.",
+   "f": "lettura-ibn-battuta.jpg",
+   "didascalia": "I viaggi di Ibn Battuta, cartina con i nomi in arabo: Michel Bakni, CC BY-SA 4.0 (Wikimedia Commons)."
+  }
+ },
+ {
+  "id": "riordina-ibn-battuta",
+  "titolo": "Il viaggio di Ibn Battuta: riordina la storia",
+  "scrittura": "doppio",
+  "tipo": "sequenza",
+  "gioco": "sequenza",
+  "consegna": "Metti in ordine la storia.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "passi": [
+    {
+     "t": "Ibn Battuta nasce a Tangeri."
+    },
+    {
+     "t": "A 21 anni parte per l'Arabia."
+    },
+    {
+     "t": "Arriva fino in Cina."
+    },
+    {
+     "t": "Attraversa il Sahara fino a Timbuctù."
+    },
+    {
+     "t": "A Fez racconta il viaggio per un libro."
+    }
+   ]
+  }
+ },
+ {
+  "id": "parole-ibn-battuta",
+  "titolo": "Il viaggio di Ibn Battuta: la parola che manca",
+  "scrittura": "doppio",
+  "tipo": "frasi",
+  "gioco": "completa",
+  "consegna": "Scegli dalla lista la parola che manca.",
+  "materia": "Italiano",
+  "livello": 3,
+  "dati": {
+   "frasi": [
+    "Ibn Battuta nacque in [Marocco].",
+    "Nel deserto viaggiava con i [cammelli].",
+    "Verso est arrivò fino in [Cina].",
+    "Timbuctù era nel regno del [Mali].",
+    "Il suo libro si chiama «Il [viaggio]»."
+   ],
+   "extra": [
+    "treno"
+   ]
+  }
  }
 ]
