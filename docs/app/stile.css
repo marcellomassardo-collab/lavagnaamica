@@ -801,7 +801,8 @@ input[type="text"], input[type="search"], select {
 .brano-testo .fr.tocca { background: var(--lavagna-chiaro); box-shadow: 0 0 0 2px var(--lavagna); }
 .brano-testo .fr.tocca::after { content: " 🗣"; }
 .brano-testo .basso .fr.tocca::after { content: none; }
-.brano-testo .pa.detta { background: var(--evidenzia); color: #1D2329; border-radius: 4px; box-shadow: 0 0 0 2px var(--evidenzia); }
+.brano-testo .pa.detta { background: var(--evidenzia-chiaro); color: #1D2329; border-radius: 4px; box-shadow: 0 0 0 2px var(--evidenzia-chiaro); }
+.brano-testo .si.sil-ora { background: var(--evidenzia); border-radius: 4px; box-shadow: 0 0 0 2px var(--evidenzia); text-decoration: underline 3px; text-underline-offset: 4px; }
 .brano-testo .pa.detta :is(.sil-a, .sil-b) { color: inherit; }
 .brano-testo.con-righello p:hover { background: none; }
 .brano-testo.con-righello :is(.pa, .sep) { opacity: .2; transition: opacity .15s; }

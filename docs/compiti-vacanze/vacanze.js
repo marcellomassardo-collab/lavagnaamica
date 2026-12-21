@@ -280,6 +280,9 @@
         const box = el("section", "lettura", `<h3>${T(b.titolo)} <span class="fig">${b.emoji}</span></h3>` + b.frasi.map(f => `<p>${T(f)}</p>`).join(""));
         box.insertBefore(bottoneVoce(b.titolo + ". " + b.frasi.join(" ")), box.children[1]);
         corpo.appendChild(box);
+      } else if (b.tipo === "foto") {
+        const box = el("section", "galleria", b.voci.map(v => `<figure><img src="${v.img}" alt="" loading="lazy"><figcaption>${T(v.did)}</figcaption></figure>`).join(""));
+        corpo.appendChild(box);
       } else if (b.tipo === "tappe") {
         const box = el("section", "ricorda tappe", `<h3>${T("Dai dinosauri all'uomo")}</h3>`);
         box.appendChild(bottoneVoce(TAPPE.map(t => t.titolo + ". " + t.testo).join(" ")));
@@ -310,7 +313,7 @@
     schede.appendChild(b);
   });
   // tutti gli esercizi di tutte le materie, per il riassunto
-  C.materie.forEach(m => { let n = 1; m.blocchi.forEach((b, k) => { if (!["ricorda", "lettura"].includes(b.tipo)) { if (b.tipo !== "tappe") tutti.push({ m: m.id, n, id: m.id + "-" + k, b }); n++; } }); });
+  C.materie.forEach(m => { let n = 1; m.blocchi.forEach((b, k) => { if (!["ricorda", "lettura", "foto"].includes(b.tipo)) { if (b.tipo !== "tappe") tutti.push({ m: m.id, n, id: m.id + "-" + k, b }); n++; } }); });
 
   function aggiorna() {
     let g = 0, t = 0;

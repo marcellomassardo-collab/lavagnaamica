@@ -74,8 +74,8 @@ export function avvia(area, es, ctx) {
     let i = 0, quante = 0;
     const parolaEl = (w, k) => {
       const s = el("span", { class: "pa", "data-i": k });
-      if (colori) sillabeParola(w).forEach((x, j) => s.append(el("span", { class: j % 2 ? "sil-b" : "sil-a", text: x })));
-      else s.textContent = w;
+      // sempre divisa in sillabe (colorate solo se si chiede): la voce le accende una alla volta, come al karaoke
+      sillabeParola(w).forEach((x, j) => s.append(el("span", { class: "si" + (colori ? (j % 2 ? " sil-b" : " sil-a") : ""), text: x })));
       return s;
     };
     const righe = d.testo.map(r => {
@@ -103,6 +103,23 @@ export function avvia(area, es, ctx) {
   const accendi = (sel, classe) => tutte(sel).forEach(x => x.classList.add(classe));
   const spegni = classe => tutte("." + classe).forEach(x => x.classList.remove(classe));
 
+  // karaoke: la voce dice solo dove comincia la parola; le sillabe avanzano a tempo, ognuna lunga quanto le sue lettere
+  let karaoke = null;
+  function sillabeAvanti(i) {
+    clearTimeout(karaoke);
+    spegni("sil-ora");
+    const copie = [...tutte('.pa[data-i="' + i + '"]')].map(p => [...p.querySelectorAll(".si")]);
+    if (!copie.length) return;
+    const n = copie[0].length;
+    const vel = impostazioni.velocita || 1;
+    const passo = j => {
+      copie.forEach(c => { c.forEach(x => x.classList.remove("sil-ora")); if (c[j]) c[j].classList.add("sil-ora"); });
+      if (j + 1 < n) karaoke = setTimeout(() => passo(j + 1), (90 + 45 * copie[0][j].textContent.length) / vel);
+    };
+    passo(0);
+  }
+  function sillabeFerme() { clearTimeout(karaoke); spegni("sil-ora"); }
+
   // ---------- la voce che legge e segue le parole ----------
   let corsa = 0;
   let svegliati = null;
@@ -114,6 +131,7 @@ export function avvia(area, es, ctx) {
     zitto();
     if (svegliati) svegliati();
     quale = "";
+    sillabeFerme();
     ["ora", "detta", "tocca"].forEach(spegni);
     if (bottoni.tutto) bottoni.tutto.textContent = "🔊 Leggimelo";
     if (bottoni.eco) bottoni.eco.textContent = "🗣 Leggi dopo di me";
@@ -136,9 +154,11 @@ export function avvia(area, es, ctx) {
         const i = x.i0 + Math.min(k, x.n - 1);
         spegni("detta");
         accendi('.pa[data-i="' + i + '"]', "detta");
+        sillabeAvanti(i);
         if (righello) vaiAllaParola(i);
       });
       if (mia !== corsa) return;
+      sillabeFerme();
       spegni("detta");
       if (eco) {
         // il tempo per ripetere: un secondo, più un po' per ogni parola
