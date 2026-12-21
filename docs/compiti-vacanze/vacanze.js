@@ -16,7 +16,8 @@
     m = m || modo;
     if (m === "solo_min") return `<span class="min">${esc(s)}</span>`;
     if (m === "solo_maiu") return `<span class="maiu">${esc(String(s).toUpperCase())}</span>`;
-    if (m === "ita") return `<span class="doppia"><span class="min">${esc(s)}</span><span class="sotto">${esc(String(s).toUpperCase())}</span></span>`;
+    // scrittura doppia riga per riga: ogni parola ha sotto il suo maiuscolo, così ogni riga si legge nei due modi
+    if (m === "ita") return String(s).split(/\s+/).filter(Boolean).map(w => `<span class="doppia"><span class="min">${esc(w)}</span><span class="sotto">${esc(w.toUpperCase())}</span></span>`).join(" ");
     return `<span class="maiu">${esc(s)}</span>`;
   };
   const parla = testo => {

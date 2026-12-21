@@ -775,7 +775,7 @@ input[type="text"], input[type="search"], select {
 .brano-testo.poesia p { margin: 0 0 .1em; }
 .brano-testo .stacco { height: .8em; cursor: default; }
 .brano-testo .due { display: inline; }
-.s-doppio .brano-testo .due { display: inline-flex; align-items: flex-start; }
+.s-doppio .brano-testo .due { display: inline-flex; flex-direction: column; align-items: flex-start; vertical-align: top; margin-bottom: .35em; }
 .brano-fonte { color: var(--testo); font-weight: 600; margin: .8em 0 0; }
 .brano-nota { color: var(--tenue); font-size: .85em; margin: .3em 0 0; }
 .brano-comandi { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 16px; }

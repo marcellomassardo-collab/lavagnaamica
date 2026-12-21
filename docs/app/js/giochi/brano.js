@@ -89,11 +89,25 @@ export function avvia(area, es, ctx) {
         i += n;
         return x;
       });
-      const copia = classe => el("span", { class: classe }, fr.map(x => {
+      // scrittura doppia RIGA PER RIGA: ogni parola (con la sua punteggiatura) ha sopra una scrittura e sotto l'altra,
+      // così ogni riga sullo schermo si legge nei due modi, qualunque sia la larghezza
+      return el("p", {}, fr.map(x => {
         let k = x.i0;
-        return el("span", { class: "fr", "data-f": x.f }, x.ps.map(p => (p.parola ? parolaEl(p.t, k++) : el("span", { class: "sep", text: p.t }))));
+        const dentro = [];
+        let gruppo = null;
+        const chiudi = () => { if (gruppo) dentro.push(el("span", { class: "due" }, el("span", { class: "alto" }, gruppo.a), el("span", { class: "basso" }, gruppo.b))); gruppo = null; };
+        const metti = (a, b) => { if (!gruppo) gruppo = { a: [], b: [] }; gruppo.a.push(a); gruppo.b.push(b); };
+        x.ps.forEach(p => {
+          if (p.parola) { metti(parolaEl(p.t, k), parolaEl(p.t, k)); k++; return; }
+          p.t.split(/(\s+)/).forEach(t => {
+            if (!t) return;
+            if (/^\s+$/.test(t)) { chiudi(); dentro.push(document.createTextNode(" ")); }
+            else metti(el("span", { class: "sep", text: t }), el("span", { class: "sep", text: t }));
+          });
+        });
+        chiudi();
+        return el("span", { class: "fr", "data-f": x.f }, dentro);
       }));
-      return el("p", {}, el("span", { class: "due" }, copia("alto"), copia("basso")));
     });
     const nodo = el("div", { class: "brano-testo" + (d.poesia ? " poesia" : "") + (modo === "tempo" ? " a-tempo" : "") }, righe);
     return { nodo, frasi: elenco, parole: i, sillabe: quante };
