@@ -43,3 +43,7 @@ Per un uso didattico dovrebbero essere di tutti.
 
 - **Codice:** [GNU AGPL-3.0](LICENSE). Chi mette online una versione modificata deve condividerne il codice.
 - **Esercizi pubblicati:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it).
+
+---
+
+Fatto con l'aiuto di [Claude Code](https://claude.com/claude-code) (Claude Opus) :)
